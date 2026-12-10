@@ -1,0 +1,5474 @@
+[
+{
+"lang": "en",
+"id": "d01",
+"group": "basic",
+"query": "cat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "en",
+"id": "d02",
+"group": "basic",
+"query": "horse",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "en",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "en",
+"id": "d04",
+"group": "basic",
+"query": "lighthouse",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "en",
+"id": "d05",
+"group": "basic",
+"query": "train",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "en",
+"id": "d06",
+"group": "basic",
+"query": "bird",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "en",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "en",
+"id": "d08",
+"group": "basic",
+"query": "baby",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "en",
+"id": "d09",
+"group": "phrase",
+"query": "a cup of hot coffee",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "en",
+"id": "d10",
+"group": "phrase",
+"query": "a red sports car on the street",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "en",
+"id": "d11",
+"group": "phrase",
+"query": "a glass of cold beer",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "en",
+"id": "d12",
+"group": "phrase",
+"query": "a castle on a hill",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "en",
+"id": "d05t",
+"group": "typo",
+"query": "tran",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "en",
+"id": "d03t",
+"group": "typo",
+"query": "pizzza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "en",
+"id": "d10t",
+"group": "typo",
+"query": "a red spoorts car on the street",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "en",
+"id": "d04t",
+"group": "typo",
+"query": "lgihthouse",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "fi",
+"id": "d01",
+"group": "basic",
+"query": "kissa",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "fi",
+"id": "d02",
+"group": "basic",
+"query": "hevonen",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "fi",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "fi",
+"id": "d04",
+"group": "basic",
+"query": "majakka",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "fi",
+"id": "d05",
+"group": "basic",
+"query": "juna",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "fi",
+"id": "d06",
+"group": "basic",
+"query": "lintu",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "fi",
+"id": "d07",
+"group": "basic",
+"query": "kannettava tietokone",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "fi",
+"id": "d08",
+"group": "basic",
+"query": "vauva",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "fi",
+"id": "d09",
+"group": "phrase",
+"query": "kuppi kuumaa kahvia",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "fi",
+"id": "d10",
+"group": "phrase",
+"query": "punainen urheiluauto kadulla",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "fi",
+"id": "d11",
+"group": "phrase",
+"query": "lasi kylmää olutta",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "fi",
+"id": "d12",
+"group": "phrase",
+"query": "linna mäen päällä",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "fi",
+"id": "d03t",
+"group": "typo",
+"query": "pziza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "fi",
+"id": "d02t",
+"group": "typo",
+"query": "heovnen",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "fi",
+"id": "d06t",
+"group": "typo",
+"query": "linntu",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "fi",
+"id": "d01t",
+"group": "typo",
+"query": "kisssa",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sv",
+"id": "d01",
+"group": "basic",
+"query": "katt",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sv",
+"id": "d02",
+"group": "basic",
+"query": "häst",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "sv",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sv",
+"id": "d04",
+"group": "basic",
+"query": "fyr",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sv",
+"id": "d05",
+"group": "basic",
+"query": "tåg",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "sv",
+"id": "d06",
+"group": "basic",
+"query": "fågel",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sv",
+"id": "d07",
+"group": "basic",
+"query": "bärbar dator",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sv",
+"id": "d08",
+"group": "basic",
+"query": "bebis",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sv",
+"id": "d09",
+"group": "phrase",
+"query": "en kopp varmt kaffe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sv",
+"id": "d10",
+"group": "phrase",
+"query": "en röd sportbil på gatan",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sv",
+"id": "d11",
+"group": "phrase",
+"query": "ett glas kall öl",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sv",
+"id": "d12",
+"group": "phrase",
+"query": "ett slott på en kulle",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sv",
+"id": "d06t",
+"group": "typo",
+"query": "fåegl",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sv",
+"id": "d10t",
+"group": "typo",
+"query": "en röd spotbil på gatan",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sv",
+"id": "d07t",
+"group": "typo",
+"query": "bärbbar dator",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sv",
+"id": "d09t",
+"group": "typo",
+"query": "en kopp vart kaffe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "da",
+"id": "d01",
+"group": "basic",
+"query": "kat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "da",
+"id": "d02",
+"group": "basic",
+"query": "hest",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "da",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "da",
+"id": "d04",
+"group": "basic",
+"query": "fyrtårn",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "da",
+"id": "d05",
+"group": "basic",
+"query": "tog",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "da",
+"id": "d06",
+"group": "basic",
+"query": "fugl",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "da",
+"id": "d07",
+"group": "basic",
+"query": "bærbar computer",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "da",
+"id": "d08",
+"group": "basic",
+"query": "baby",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "da",
+"id": "d09",
+"group": "phrase",
+"query": "en kop varm kaffe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "da",
+"id": "d10",
+"group": "phrase",
+"query": "en rød sportsvogn på gaden",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "da",
+"id": "d11",
+"group": "phrase",
+"query": "et glas kold øl",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "da",
+"id": "d12",
+"group": "phrase",
+"query": "et slot på en bakke",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "da",
+"id": "d04t",
+"group": "typo",
+"query": "fyrårn",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "da",
+"id": "d09t",
+"group": "typo",
+"query": "en kop varm kfafe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "da",
+"id": "d07t",
+"group": "typo",
+"query": "bærbar computre",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "da",
+"id": "d12t",
+"group": "typo",
+"query": "et slot på en bkake",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "no",
+"id": "d01",
+"group": "basic",
+"query": "katt",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "no",
+"id": "d02",
+"group": "basic",
+"query": "hest",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "no",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "no",
+"id": "d04",
+"group": "basic",
+"query": "fyrtårn",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "no",
+"id": "d05",
+"group": "basic",
+"query": "tog",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "no",
+"id": "d06",
+"group": "basic",
+"query": "fugl",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "no",
+"id": "d07",
+"group": "basic",
+"query": "bærbar datamaskin",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "no",
+"id": "d08",
+"group": "basic",
+"query": "baby",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "no",
+"id": "d09",
+"group": "phrase",
+"query": "en kopp varm kaffe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "no",
+"id": "d10",
+"group": "phrase",
+"query": "en rød sportsbil på gaten",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "no",
+"id": "d11",
+"group": "phrase",
+"query": "et glass kald øl",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "no",
+"id": "d12",
+"group": "phrase",
+"query": "et slott på en høyde",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "no",
+"id": "d12t",
+"group": "typo",
+"query": "et sltt på en høyde",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "no",
+"id": "d07t",
+"group": "typo",
+"query": "bærbar datamaskkin",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "no",
+"id": "d09t",
+"group": "typo",
+"query": "en kopp varm kafe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "no",
+"id": "d10t",
+"group": "typo",
+"query": "en rød sportsbiil på gaten",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "is",
+"id": "d01",
+"group": "basic",
+"query": "köttur",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "is",
+"id": "d02",
+"group": "basic",
+"query": "hestur",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "is",
+"id": "d03",
+"group": "basic",
+"query": "pítsa",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "is",
+"id": "d04",
+"group": "basic",
+"query": "viti",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "is",
+"id": "d05",
+"group": "basic",
+"query": "lest",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "is",
+"id": "d06",
+"group": "basic",
+"query": "fugl",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "is",
+"id": "d07",
+"group": "basic",
+"query": "fartölva",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "is",
+"id": "d08",
+"group": "basic",
+"query": "ungabarn",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "is",
+"id": "d09",
+"group": "phrase",
+"query": "bolli af heitu kaffi",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "is",
+"id": "d10",
+"group": "phrase",
+"query": "rauður sportbíll á götunni",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "is",
+"id": "d11",
+"group": "phrase",
+"query": "glas af köldum bjór",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "is",
+"id": "d12",
+"group": "phrase",
+"query": "kastali á hæð",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "is",
+"id": "d10t",
+"group": "typo",
+"query": "rauður sportíbll á götunni",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "is",
+"id": "d08t",
+"group": "typo",
+"query": "unabarn",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "is",
+"id": "d03t",
+"group": "typo",
+"query": "písta",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "is",
+"id": "d09t",
+"group": "typo",
+"query": "blli af heitu kaffi",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "de",
+"id": "d01",
+"group": "basic",
+"query": "Katze",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "de",
+"id": "d02",
+"group": "basic",
+"query": "Pferd",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "de",
+"id": "d03",
+"group": "basic",
+"query": "Pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "de",
+"id": "d04",
+"group": "basic",
+"query": "Leuchtturm",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "de",
+"id": "d05",
+"group": "basic",
+"query": "Zug",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "de",
+"id": "d06",
+"group": "basic",
+"query": "Vogel",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "de",
+"id": "d07",
+"group": "basic",
+"query": "Laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "de",
+"id": "d08",
+"group": "basic",
+"query": "Baby",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "de",
+"id": "d09",
+"group": "phrase",
+"query": "eine Tasse heißer Kaffee",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "de",
+"id": "d10",
+"group": "phrase",
+"query": "ein roter Sportwagen auf der Straße",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "de",
+"id": "d11",
+"group": "phrase",
+"query": "ein Glas kaltes Bier",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "de",
+"id": "d12",
+"group": "phrase",
+"query": "eine Burg auf einem Hügel",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "de",
+"id": "d02t",
+"group": "typo",
+"query": "Pfferd",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "de",
+"id": "d10t",
+"group": "typo",
+"query": "ein roter Sportwaen auf der Straße",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "de",
+"id": "d03t",
+"group": "typo",
+"query": "Pzza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "de",
+"id": "d04t",
+"group": "typo",
+"query": "Leuchttturm",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "nl",
+"id": "d01",
+"group": "basic",
+"query": "kat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "nl",
+"id": "d02",
+"group": "basic",
+"query": "paard",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "nl",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "nl",
+"id": "d04",
+"group": "basic",
+"query": "vuurtoren",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "nl",
+"id": "d05",
+"group": "basic",
+"query": "trein",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "nl",
+"id": "d06",
+"group": "basic",
+"query": "vogel",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "nl",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "nl",
+"id": "d08",
+"group": "basic",
+"query": "baby",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "nl",
+"id": "d09",
+"group": "phrase",
+"query": "een kop hete koffie",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "nl",
+"id": "d10",
+"group": "phrase",
+"query": "een rode sportauto op straat",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "nl",
+"id": "d11",
+"group": "phrase",
+"query": "een glas koud bier",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "nl",
+"id": "d12",
+"group": "phrase",
+"query": "een kasteel op een heuvel",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "nl",
+"id": "d10t",
+"group": "typo",
+"query": "een rode sprtauto op straat",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "nl",
+"id": "d09t",
+"group": "typo",
+"query": "een kop hete kofffie",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "nl",
+"id": "d12t",
+"group": "typo",
+"query": "een kastel op een heuvel",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "nl",
+"id": "d04t",
+"group": "typo",
+"query": "vuurtoreen",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "lb",
+"id": "d01",
+"group": "basic",
+"query": "Kaz",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "lb",
+"id": "d02",
+"group": "basic",
+"query": "Päerd",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "lb",
+"id": "d03",
+"group": "basic",
+"query": "Pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "lb",
+"id": "d04",
+"group": "basic",
+"query": "Liichttuerm",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "lb",
+"id": "d05",
+"group": "basic",
+"query": "Zuch",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "lb",
+"id": "d06",
+"group": "basic",
+"query": "Vugel",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "lb",
+"id": "d07",
+"group": "basic",
+"query": "Laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "lb",
+"id": "d08",
+"group": "basic",
+"query": "Puppelchen",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "lb",
+"id": "d09",
+"group": "phrase",
+"query": "eng Taass waarme Kaffi",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "lb",
+"id": "d10",
+"group": "phrase",
+"query": "e roude Sportsauto op der Strooss",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "lb",
+"id": "d11",
+"group": "phrase",
+"query": "e Glas kaalt Béier",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "lb",
+"id": "d12",
+"group": "phrase",
+"query": "e Schlass op engem Hiwwel",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "lb",
+"id": "d02t",
+"group": "typo",
+"query": "Pärd",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "lb",
+"id": "d10t",
+"group": "typo",
+"query": "e roude Sportsautto op der Strooss",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "lb",
+"id": "d04t",
+"group": "typo",
+"query": "Liicthtuerm",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "lb",
+"id": "d07t",
+"group": "typo",
+"query": "Laaptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "fr",
+"id": "d01",
+"group": "basic",
+"query": "chat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "fr",
+"id": "d02",
+"group": "basic",
+"query": "cheval",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "fr",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "fr",
+"id": "d04",
+"group": "basic",
+"query": "phare",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "fr",
+"id": "d05",
+"group": "basic",
+"query": "train",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "fr",
+"id": "d06",
+"group": "basic",
+"query": "oiseau",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "fr",
+"id": "d07",
+"group": "basic",
+"query": "ordinateur portable",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "fr",
+"id": "d08",
+"group": "basic",
+"query": "bébé",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "fr",
+"id": "d09",
+"group": "phrase",
+"query": "une tasse de café chaud",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "fr",
+"id": "d10",
+"group": "phrase",
+"query": "une voiture de sport rouge dans la rue",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "fr",
+"id": "d11",
+"group": "phrase",
+"query": "un verre de bière fraîche",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "fr",
+"id": "d12",
+"group": "phrase",
+"query": "un château sur une colline",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "fr",
+"id": "d11t",
+"group": "typo",
+"query": "un verre de bière frache",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "fr",
+"id": "d03t",
+"group": "typo",
+"query": "piza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "fr",
+"id": "d12t",
+"group": "typo",
+"query": "un châteu sur une colline",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "fr",
+"id": "d05t",
+"group": "typo",
+"query": "traiin",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "es",
+"id": "d01",
+"group": "basic",
+"query": "gato",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "es",
+"id": "d02",
+"group": "basic",
+"query": "caballo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "es",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "es",
+"id": "d04",
+"group": "basic",
+"query": "faro",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "es",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "es",
+"id": "d06",
+"group": "basic",
+"query": "pájaro",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "es",
+"id": "d07",
+"group": "basic",
+"query": "ordenador portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "es",
+"id": "d08",
+"group": "basic",
+"query": "bebé",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "es",
+"id": "d09",
+"group": "phrase",
+"query": "una taza de café caliente",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "es",
+"id": "d10",
+"group": "phrase",
+"query": "un deportivo rojo en la calle",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "es",
+"id": "d11",
+"group": "phrase",
+"query": "un vaso de cerveza fría",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "es",
+"id": "d12",
+"group": "phrase",
+"query": "un castillo en una colina",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "es",
+"id": "d07t",
+"group": "typo",
+"query": "ordendaor portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "es",
+"id": "d02t",
+"group": "typo",
+"query": "caballlo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "es",
+"id": "d10t",
+"group": "typo",
+"query": "un deporitvo rojo en la calle",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "es",
+"id": "d03t",
+"group": "typo",
+"query": "piza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "pt",
+"id": "d01",
+"group": "basic",
+"query": "gato",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "pt",
+"id": "d02",
+"group": "basic",
+"query": "cavalo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "pt",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "pt",
+"id": "d04",
+"group": "basic",
+"query": "farol",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "pt",
+"id": "d05",
+"group": "basic",
+"query": "comboio",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "pt",
+"id": "d06",
+"group": "basic",
+"query": "pássaro",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "pt",
+"id": "d07",
+"group": "basic",
+"query": "computador portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "pt",
+"id": "d08",
+"group": "basic",
+"query": "bebé",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "pt",
+"id": "d09",
+"group": "phrase",
+"query": "uma chávena de café quente",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "pt",
+"id": "d10",
+"group": "phrase",
+"query": "um carro desportivo vermelho na rua",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "pt",
+"id": "d11",
+"group": "phrase",
+"query": "um copo de cerveja fresca",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "pt",
+"id": "d12",
+"group": "phrase",
+"query": "um castelo numa colina",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "pt",
+"id": "d07t",
+"group": "typo",
+"query": "computdor portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "pt",
+"id": "d02t",
+"group": "typo",
+"query": "caalo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "pt",
+"id": "d09t",
+"group": "typo",
+"query": "uma cháveena de café quente",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "pt",
+"id": "d04t",
+"group": "typo",
+"query": "farlo",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "it",
+"id": "d01",
+"group": "basic",
+"query": "gatto",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "it",
+"id": "d02",
+"group": "basic",
+"query": "cavallo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "it",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "it",
+"id": "d04",
+"group": "basic",
+"query": "faro",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "it",
+"id": "d05",
+"group": "basic",
+"query": "treno",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "it",
+"id": "d06",
+"group": "basic",
+"query": "uccello",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "it",
+"id": "d07",
+"group": "basic",
+"query": "computer portatile",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "it",
+"id": "d08",
+"group": "basic",
+"query": "neonato",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "it",
+"id": "d09",
+"group": "phrase",
+"query": "una tazza di caffè caldo",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "it",
+"id": "d10",
+"group": "phrase",
+"query": "un'auto sportiva rossa per strada",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "it",
+"id": "d11",
+"group": "phrase",
+"query": "un bicchiere di birra fresca",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "it",
+"id": "d12",
+"group": "phrase",
+"query": "un castello su una collina",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "it",
+"id": "d05t",
+"group": "typo",
+"query": "trreno",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "it",
+"id": "d09t",
+"group": "typo",
+"query": "una taza di caffè caldo",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "it",
+"id": "d01t",
+"group": "typo",
+"query": "gato",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "it",
+"id": "d06t",
+"group": "typo",
+"query": "ucello",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ro",
+"id": "d01",
+"group": "basic",
+"query": "pisică",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "ro",
+"id": "d02",
+"group": "basic",
+"query": "cal",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "ro",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ro",
+"id": "d04",
+"group": "basic",
+"query": "far",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "ro",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ro",
+"id": "d06",
+"group": "basic",
+"query": "pasăre",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ro",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ro",
+"id": "d08",
+"group": "basic",
+"query": "bebeluș",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ro",
+"id": "d09",
+"group": "phrase",
+"query": "o ceașcă de cafea fierbinte",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "ro",
+"id": "d10",
+"group": "phrase",
+"query": "o mașină sport roșie pe stradă",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ro",
+"id": "d11",
+"group": "phrase",
+"query": "un pahar de bere rece",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "ro",
+"id": "d12",
+"group": "phrase",
+"query": "un castel pe un deal",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "ro",
+"id": "d07t",
+"group": "typo",
+"query": "latop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ro",
+"id": "d06t",
+"group": "typo",
+"query": "paasăre",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ro",
+"id": "d08t",
+"group": "typo",
+"query": "beebeluș",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ro",
+"id": "d10t",
+"group": "typo",
+"query": "o mașiă sport roșie pe stradă",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ca",
+"id": "d01",
+"group": "basic",
+"query": "gat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "ca",
+"id": "d02",
+"group": "basic",
+"query": "cavall",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "ca",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ca",
+"id": "d04",
+"group": "basic",
+"query": "far",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "ca",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ca",
+"id": "d06",
+"group": "basic",
+"query": "ocell",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ca",
+"id": "d07",
+"group": "basic",
+"query": "ordinador portàtil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ca",
+"id": "d08",
+"group": "basic",
+"query": "nadó",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ca",
+"id": "d09",
+"group": "phrase",
+"query": "una tassa de cafè calent",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "ca",
+"id": "d10",
+"group": "phrase",
+"query": "un cotxe esportiu vermell al carrer",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ca",
+"id": "d11",
+"group": "phrase",
+"query": "un got de cervesa freda",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "ca",
+"id": "d12",
+"group": "phrase",
+"query": "un castell dalt d'un turó",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "ca",
+"id": "d07t",
+"group": "typo",
+"query": "ordiador portàtil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ca",
+"id": "d02t",
+"group": "typo",
+"query": "cavalll",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "ca",
+"id": "d03t",
+"group": "typo",
+"query": "pziza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ca",
+"id": "d11t",
+"group": "typo",
+"query": "un got de cevresa freda",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "gl",
+"id": "d01",
+"group": "basic",
+"query": "gato",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "gl",
+"id": "d02",
+"group": "basic",
+"query": "cabalo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "gl",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "gl",
+"id": "d04",
+"group": "basic",
+"query": "faro",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "gl",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "gl",
+"id": "d06",
+"group": "basic",
+"query": "paxaro",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "gl",
+"id": "d07",
+"group": "basic",
+"query": "ordenador portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "gl",
+"id": "d08",
+"group": "basic",
+"query": "bebé",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "gl",
+"id": "d09",
+"group": "phrase",
+"query": "unha cunca de café quente",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "gl",
+"id": "d10",
+"group": "phrase",
+"query": "un coche deportivo vermello na rúa",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "gl",
+"id": "d11",
+"group": "phrase",
+"query": "un vaso de cervexa fría",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "gl",
+"id": "d12",
+"group": "phrase",
+"query": "un castelo nun outeiro",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "gl",
+"id": "d10t",
+"group": "typo",
+"query": "un coche deprtivo vermello na rúa",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "gl",
+"id": "d02t",
+"group": "typo",
+"query": "caballo",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "gl",
+"id": "d07t",
+"group": "typo",
+"query": "orddenador portátil",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "gl",
+"id": "d12t",
+"group": "typo",
+"query": "un csatelo nun outeiro",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "eu",
+"id": "d01",
+"group": "basic",
+"query": "katua",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "eu",
+"id": "d02",
+"group": "basic",
+"query": "zaldia",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "eu",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "eu",
+"id": "d04",
+"group": "basic",
+"query": "itsasargia",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "eu",
+"id": "d05",
+"group": "basic",
+"query": "trena",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "eu",
+"id": "d06",
+"group": "basic",
+"query": "txoria",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "eu",
+"id": "d07",
+"group": "basic",
+"query": "ordenagailu eramangarria",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "eu",
+"id": "d08",
+"group": "basic",
+"query": "haurtxoa",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "eu",
+"id": "d09",
+"group": "phrase",
+"query": "kafe bero kikara bat",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "eu",
+"id": "d10",
+"group": "phrase",
+"query": "kirol auto gorri bat kalean",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "eu",
+"id": "d11",
+"group": "phrase",
+"query": "garagardo hotz baso bat",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "eu",
+"id": "d12",
+"group": "phrase",
+"query": "gaztelu bat muino batean",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "eu",
+"id": "d04t",
+"group": "typo",
+"query": "itsasragia",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "eu",
+"id": "d10t",
+"group": "typo",
+"query": "kirol auto gorri bat klaean",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "eu",
+"id": "d09t",
+"group": "typo",
+"query": "kafe bero kikaara bat",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "eu",
+"id": "d06t",
+"group": "typo",
+"query": "txroia",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ga",
+"id": "d01",
+"group": "basic",
+"query": "cat",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "ga",
+"id": "d02",
+"group": "basic",
+"query": "capall",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "ga",
+"id": "d03",
+"group": "basic",
+"query": "píotsa",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ga",
+"id": "d04",
+"group": "basic",
+"query": "teach solais",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "ga",
+"id": "d05",
+"group": "basic",
+"query": "traein",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ga",
+"id": "d06",
+"group": "basic",
+"query": "éan",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ga",
+"id": "d07",
+"group": "basic",
+"query": "ríomhaire glúine",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ga",
+"id": "d08",
+"group": "basic",
+"query": "leanbh",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ga",
+"id": "d09",
+"group": "phrase",
+"query": "cupán caife te",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "ga",
+"id": "d10",
+"group": "phrase",
+"query": "carr spóirt dearg ar an tsráid",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ga",
+"id": "d11",
+"group": "phrase",
+"query": "gloine beorach fhuar",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "ga",
+"id": "d12",
+"group": "phrase",
+"query": "caisleán ar chnoc",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "ga",
+"id": "d08t",
+"group": "typo",
+"query": "lenabh",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ga",
+"id": "d10t",
+"group": "typo",
+"query": "carr spóóirt dearg ar an tsráid",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ga",
+"id": "d03t",
+"group": "typo",
+"query": "potsa",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ga",
+"id": "d12t",
+"group": "typo",
+"query": "caisleeán ar chnoc",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "mt",
+"id": "d01",
+"group": "basic",
+"query": "qattus",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "mt",
+"id": "d02",
+"group": "basic",
+"query": "żiemel",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "mt",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "mt",
+"id": "d04",
+"group": "basic",
+"query": "fanal",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "mt",
+"id": "d05",
+"group": "basic",
+"query": "ferrovija",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "mt",
+"id": "d06",
+"group": "basic",
+"query": "għasfur",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "mt",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "mt",
+"id": "d08",
+"group": "basic",
+"query": "tarbija",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "mt",
+"id": "d09",
+"group": "phrase",
+"query": "kikkra kafè sħun",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "mt",
+"id": "d10",
+"group": "phrase",
+"query": "karozza sportiva ħamra fit-triq",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "mt",
+"id": "d11",
+"group": "phrase",
+"query": "tazza birra kiesħa",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "mt",
+"id": "d12",
+"group": "phrase",
+"query": "kastell fuq għolja",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "mt",
+"id": "d06t",
+"group": "typo",
+"query": "għaasfur",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "mt",
+"id": "d04t",
+"group": "typo",
+"query": "fannal",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "mt",
+"id": "d03t",
+"group": "typo",
+"query": "piza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "mt",
+"id": "d07t",
+"group": "typo",
+"query": "laaptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "et",
+"id": "d01",
+"group": "basic",
+"query": "kass",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "et",
+"id": "d02",
+"group": "basic",
+"query": "hobune",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "et",
+"id": "d03",
+"group": "basic",
+"query": "pitsa",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "et",
+"id": "d04",
+"group": "basic",
+"query": "majakas",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "et",
+"id": "d05",
+"group": "basic",
+"query": "rong",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "et",
+"id": "d06",
+"group": "basic",
+"query": "lind",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "et",
+"id": "d07",
+"group": "basic",
+"query": "sülearvuti",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "et",
+"id": "d08",
+"group": "basic",
+"query": "beebi",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "et",
+"id": "d09",
+"group": "phrase",
+"query": "tass kuuma kohvi",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "et",
+"id": "d10",
+"group": "phrase",
+"query": "punane sportauto tänaval",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "et",
+"id": "d11",
+"group": "phrase",
+"query": "klaas külma õlut",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "et",
+"id": "d12",
+"group": "phrase",
+"query": "loss mäe otsas",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "et",
+"id": "d08t",
+"group": "typo",
+"query": "beebbi",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "et",
+"id": "d04t",
+"group": "typo",
+"query": "majkas",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "et",
+"id": "d02t",
+"group": "typo",
+"query": "hobunne",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "et",
+"id": "d03t",
+"group": "typo",
+"query": "pista",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "lv",
+"id": "d01",
+"group": "basic",
+"query": "kaķis",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "lv",
+"id": "d02",
+"group": "basic",
+"query": "zirgs",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "lv",
+"id": "d03",
+"group": "basic",
+"query": "pica",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "lv",
+"id": "d04",
+"group": "basic",
+"query": "bāka",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "lv",
+"id": "d05",
+"group": "basic",
+"query": "vilciens",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "lv",
+"id": "d06",
+"group": "basic",
+"query": "putns",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "lv",
+"id": "d07",
+"group": "basic",
+"query": "klēpjdators",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "lv",
+"id": "d08",
+"group": "basic",
+"query": "mazulis",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "lv",
+"id": "d09",
+"group": "phrase",
+"query": "tase karstas kafijas",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "lv",
+"id": "d10",
+"group": "phrase",
+"query": "sarkana sporta mašīna uz ielas",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "lv",
+"id": "d11",
+"group": "phrase",
+"query": "glāze auksta alus",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "lv",
+"id": "d12",
+"group": "phrase",
+"query": "pils uz kalna",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "lv",
+"id": "d11t",
+"group": "typo",
+"query": "glāze aukstta alus",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "lv",
+"id": "d06t",
+"group": "typo",
+"query": "putsn",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "lv",
+"id": "d08t",
+"group": "typo",
+"query": "mazuils",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "lv",
+"id": "d07t",
+"group": "typo",
+"query": "klēpjdatosr",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "lt",
+"id": "d01",
+"group": "basic",
+"query": "katė",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "lt",
+"id": "d02",
+"group": "basic",
+"query": "arklys",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "lt",
+"id": "d03",
+"group": "basic",
+"query": "pica",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "lt",
+"id": "d04",
+"group": "basic",
+"query": "švyturys",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "lt",
+"id": "d05",
+"group": "basic",
+"query": "traukinys",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "lt",
+"id": "d06",
+"group": "basic",
+"query": "paukštis",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "lt",
+"id": "d07",
+"group": "basic",
+"query": "nešiojamas kompiuteris",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "lt",
+"id": "d08",
+"group": "basic",
+"query": "kūdikis",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "lt",
+"id": "d09",
+"group": "phrase",
+"query": "puodelis karštos kavos",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "lt",
+"id": "d10",
+"group": "phrase",
+"query": "raudonas sportinis automobilis gatvėje",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "lt",
+"id": "d11",
+"group": "phrase",
+"query": "stiklinė šalto alaus",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "lt",
+"id": "d12",
+"group": "phrase",
+"query": "pilis ant kalvos",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "lt",
+"id": "d09t",
+"group": "typo",
+"query": "puodels karštos kavos",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "lt",
+"id": "d02t",
+"group": "typo",
+"query": "arklyys",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "lt",
+"id": "d05t",
+"group": "typo",
+"query": "trraukinys",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "lt",
+"id": "d10t",
+"group": "typo",
+"query": "raudonas sportinis automboilis gatvėje",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "pl",
+"id": "d01",
+"group": "basic",
+"query": "kot",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "pl",
+"id": "d02",
+"group": "basic",
+"query": "koń",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "pl",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "pl",
+"id": "d04",
+"group": "basic",
+"query": "latarnia morska",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "pl",
+"id": "d05",
+"group": "basic",
+"query": "pociąg",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "pl",
+"id": "d06",
+"group": "basic",
+"query": "ptak",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "pl",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "pl",
+"id": "d08",
+"group": "basic",
+"query": "niemowlę",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "pl",
+"id": "d09",
+"group": "phrase",
+"query": "filiżanka gorącej kawy",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "pl",
+"id": "d10",
+"group": "phrase",
+"query": "czerwony samochód sportowy na ulicy",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "pl",
+"id": "d11",
+"group": "phrase",
+"query": "szklanka zimnego piwa",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "pl",
+"id": "d12",
+"group": "phrase",
+"query": "zamek na wzgórzu",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "pl",
+"id": "d08t",
+"group": "typo",
+"query": "niemolę",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "pl",
+"id": "d03t",
+"group": "typo",
+"query": "piza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "pl",
+"id": "d11t",
+"group": "typo",
+"query": "szklaka zimnego piwa",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "pl",
+"id": "d09t",
+"group": "typo",
+"query": "filiżanak gorącej kawy",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "cs",
+"id": "d01",
+"group": "basic",
+"query": "kočka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "cs",
+"id": "d02",
+"group": "basic",
+"query": "kůň",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "cs",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "cs",
+"id": "d04",
+"group": "basic",
+"query": "maják",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "cs",
+"id": "d05",
+"group": "basic",
+"query": "vlak",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "cs",
+"id": "d06",
+"group": "basic",
+"query": "pták",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "cs",
+"id": "d07",
+"group": "basic",
+"query": "notebook",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "cs",
+"id": "d08",
+"group": "basic",
+"query": "miminko",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "cs",
+"id": "d09",
+"group": "phrase",
+"query": "šálek horké kávy",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "cs",
+"id": "d10",
+"group": "phrase",
+"query": "červené sportovní auto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "cs",
+"id": "d11",
+"group": "phrase",
+"query": "sklenice studeného piva",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "cs",
+"id": "d12",
+"group": "phrase",
+"query": "hrad na kopci",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "cs",
+"id": "d12t",
+"group": "typo",
+"query": "hrad na kopcci",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "cs",
+"id": "d10t",
+"group": "typo",
+"query": "červené sprotovní auto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "cs",
+"id": "d03t",
+"group": "typo",
+"query": "pzza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "cs",
+"id": "d09t",
+"group": "typo",
+"query": "šáek horké kávy",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sk",
+"id": "d01",
+"group": "basic",
+"query": "mačka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sk",
+"id": "d02",
+"group": "basic",
+"query": "kôň",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "sk",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sk",
+"id": "d04",
+"group": "basic",
+"query": "maják",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sk",
+"id": "d05",
+"group": "basic",
+"query": "vlak",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "sk",
+"id": "d06",
+"group": "basic",
+"query": "vták",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sk",
+"id": "d07",
+"group": "basic",
+"query": "notebook",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sk",
+"id": "d08",
+"group": "basic",
+"query": "bábätko",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sk",
+"id": "d09",
+"group": "phrase",
+"query": "šálka horúcej kávy",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sk",
+"id": "d10",
+"group": "phrase",
+"query": "červené športové auto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sk",
+"id": "d11",
+"group": "phrase",
+"query": "pohár studeného piva",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sk",
+"id": "d12",
+"group": "phrase",
+"query": "hrad na kopci",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sk",
+"id": "d03t",
+"group": "typo",
+"query": "pizaz",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sk",
+"id": "d10t",
+"group": "typo",
+"query": "červené špotové auto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sk",
+"id": "d04t",
+"group": "typo",
+"query": "mják",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sk",
+"id": "d08t",
+"group": "typo",
+"query": "bbáätko",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "hu",
+"id": "d01",
+"group": "basic",
+"query": "macska",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "hu",
+"id": "d02",
+"group": "basic",
+"query": "ló",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "hu",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "hu",
+"id": "d04",
+"group": "basic",
+"query": "világítótorony",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "hu",
+"id": "d05",
+"group": "basic",
+"query": "vonat",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "hu",
+"id": "d06",
+"group": "basic",
+"query": "madár",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "hu",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "hu",
+"id": "d08",
+"group": "basic",
+"query": "kisbaba",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "hu",
+"id": "d09",
+"group": "phrase",
+"query": "egy csésze forró kávé",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "hu",
+"id": "d10",
+"group": "phrase",
+"query": "egy piros sportautó az utcán",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "hu",
+"id": "d11",
+"group": "phrase",
+"query": "egy pohár hideg sör",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "hu",
+"id": "d12",
+"group": "phrase",
+"query": "egy vár egy dombon",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "hu",
+"id": "d05t",
+"group": "typo",
+"query": "vnoat",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "hu",
+"id": "d01t",
+"group": "typo",
+"query": "maacska",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "hu",
+"id": "d12t",
+"group": "typo",
+"query": "egy vár egy dombbon",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "hu",
+"id": "d11t",
+"group": "typo",
+"query": "egy poohár hideg sör",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sl",
+"id": "d01",
+"group": "basic",
+"query": "mačka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sl",
+"id": "d02",
+"group": "basic",
+"query": "konj",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "sl",
+"id": "d03",
+"group": "basic",
+"query": "pica",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sl",
+"id": "d04",
+"group": "basic",
+"query": "svetilnik",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sl",
+"id": "d05",
+"group": "basic",
+"query": "vlak",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "sl",
+"id": "d06",
+"group": "basic",
+"query": "ptica",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sl",
+"id": "d07",
+"group": "basic",
+"query": "prenosni računalnik",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sl",
+"id": "d08",
+"group": "basic",
+"query": "dojenček",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sl",
+"id": "d09",
+"group": "phrase",
+"query": "skodelica vroče kave",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sl",
+"id": "d10",
+"group": "phrase",
+"query": "rdeč športni avto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sl",
+"id": "d11",
+"group": "phrase",
+"query": "kozarec hladnega piva",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sl",
+"id": "d12",
+"group": "phrase",
+"query": "grad na hribu",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sl",
+"id": "d04t",
+"group": "typo",
+"query": "svetilnki",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sl",
+"id": "d01t",
+"group": "typo",
+"query": "mača",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sl",
+"id": "d08t",
+"group": "typo",
+"query": "dojennček",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sl",
+"id": "d12t",
+"group": "typo",
+"query": "grad na hribbu",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "hr",
+"id": "d01",
+"group": "basic",
+"query": "mačka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "hr",
+"id": "d02",
+"group": "basic",
+"query": "konj",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "hr",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "hr",
+"id": "d04",
+"group": "basic",
+"query": "svjetionik",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "hr",
+"id": "d05",
+"group": "basic",
+"query": "vlak",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "hr",
+"id": "d06",
+"group": "basic",
+"query": "ptica",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "hr",
+"id": "d07",
+"group": "basic",
+"query": "prijenosno računalo",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "hr",
+"id": "d08",
+"group": "basic",
+"query": "beba",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "hr",
+"id": "d09",
+"group": "phrase",
+"query": "šalica vruće kave",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "hr",
+"id": "d10",
+"group": "phrase",
+"query": "crveni sportski auto na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "hr",
+"id": "d11",
+"group": "phrase",
+"query": "čaša hladnog piva",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "hr",
+"id": "d12",
+"group": "phrase",
+"query": "dvorac na brdu",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "hr",
+"id": "d07t",
+"group": "typo",
+"query": "pirjenosno računalo",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "hr",
+"id": "d06t",
+"group": "typo",
+"query": "ptiica",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "hr",
+"id": "d04t",
+"group": "typo",
+"query": "svjetionnik",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "hr",
+"id": "d01t",
+"group": "typo",
+"query": "mčka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "bs",
+"id": "d01",
+"group": "basic",
+"query": "mačka",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "bs",
+"id": "d02",
+"group": "basic",
+"query": "konj",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "bs",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "bs",
+"id": "d04",
+"group": "basic",
+"query": "svjetionik",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "bs",
+"id": "d05",
+"group": "basic",
+"query": "voz",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "bs",
+"id": "d06",
+"group": "basic",
+"query": "ptica",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "bs",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "bs",
+"id": "d08",
+"group": "basic",
+"query": "beba",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "bs",
+"id": "d09",
+"group": "phrase",
+"query": "šolja vruće kafe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "bs",
+"id": "d10",
+"group": "phrase",
+"query": "crveni sportski automobil na ulici",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "bs",
+"id": "d11",
+"group": "phrase",
+"query": "čaša hladnog piva",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "bs",
+"id": "d12",
+"group": "phrase",
+"query": "dvorac na brdu",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "bs",
+"id": "d06t",
+"group": "typo",
+"query": "pitca",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "bs",
+"id": "d09t",
+"group": "typo",
+"query": "šola vruće kafe",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "bs",
+"id": "d01t",
+"group": "typo",
+"query": "mača",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "bs",
+"id": "d07t",
+"group": "typo",
+"query": "laptoop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sr",
+"id": "d01",
+"group": "basic",
+"query": "мачка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sr",
+"id": "d02",
+"group": "basic",
+"query": "коњ",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "sr",
+"id": "d03",
+"group": "basic",
+"query": "пица",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sr",
+"id": "d04",
+"group": "basic",
+"query": "светионик",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sr",
+"id": "d05",
+"group": "basic",
+"query": "воз",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "sr",
+"id": "d06",
+"group": "basic",
+"query": "птица",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sr",
+"id": "d07",
+"group": "basic",
+"query": "лаптоп",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sr",
+"id": "d08",
+"group": "basic",
+"query": "беба",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sr",
+"id": "d09",
+"group": "phrase",
+"query": "шоља вруће кафе",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sr",
+"id": "d10",
+"group": "phrase",
+"query": "црвени спортски аутомобил на улици",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sr",
+"id": "d11",
+"group": "phrase",
+"query": "чаша хладног пива",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sr",
+"id": "d12",
+"group": "phrase",
+"query": "замак на брду",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sr",
+"id": "d01t",
+"group": "typo",
+"query": "маачка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sr",
+"id": "d11t",
+"group": "typo",
+"query": "чаша хладонг пива",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sr",
+"id": "d06t",
+"group": "typo",
+"query": "птицца",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sr",
+"id": "d10t",
+"group": "typo",
+"query": "црвени спортски ауутомобил на улици",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "mk",
+"id": "d01",
+"group": "basic",
+"query": "мачка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "mk",
+"id": "d02",
+"group": "basic",
+"query": "коњ",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "mk",
+"id": "d03",
+"group": "basic",
+"query": "пица",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "mk",
+"id": "d04",
+"group": "basic",
+"query": "светилник",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "mk",
+"id": "d05",
+"group": "basic",
+"query": "воз",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "mk",
+"id": "d06",
+"group": "basic",
+"query": "птица",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "mk",
+"id": "d07",
+"group": "basic",
+"query": "лаптоп",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "mk",
+"id": "d08",
+"group": "basic",
+"query": "бебе",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "mk",
+"id": "d09",
+"group": "phrase",
+"query": "шолја топло кафе",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "mk",
+"id": "d10",
+"group": "phrase",
+"query": "црвен спортски автомобил на улица",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "mk",
+"id": "d11",
+"group": "phrase",
+"query": "чаша ладно пиво",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "mk",
+"id": "d12",
+"group": "phrase",
+"query": "замок на рид",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "mk",
+"id": "d10t",
+"group": "typo",
+"query": "црвен спортски автомоббил на улица",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "mk",
+"id": "d12t",
+"group": "typo",
+"query": "заомк на рид",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "mk",
+"id": "d07t",
+"group": "typo",
+"query": "лаптпо",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "mk",
+"id": "d06t",
+"group": "typo",
+"query": "птицца",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "bg",
+"id": "d01",
+"group": "basic",
+"query": "котка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "bg",
+"id": "d02",
+"group": "basic",
+"query": "кон",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "bg",
+"id": "d03",
+"group": "basic",
+"query": "пица",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "bg",
+"id": "d04",
+"group": "basic",
+"query": "фар",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "bg",
+"id": "d05",
+"group": "basic",
+"query": "влак",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "bg",
+"id": "d06",
+"group": "basic",
+"query": "птица",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "bg",
+"id": "d07",
+"group": "basic",
+"query": "лаптоп",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "bg",
+"id": "d08",
+"group": "basic",
+"query": "бебе",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "bg",
+"id": "d09",
+"group": "phrase",
+"query": "чаша горещо кафе",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "bg",
+"id": "d10",
+"group": "phrase",
+"query": "червена спортна кола на улицата",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "bg",
+"id": "d11",
+"group": "phrase",
+"query": "чаша студена бира",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "bg",
+"id": "d12",
+"group": "phrase",
+"query": "замък на хълм",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "bg",
+"id": "d06t",
+"group": "typo",
+"query": "птиа",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "bg",
+"id": "d10t",
+"group": "typo",
+"query": "червеа спортна кола на улицата",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "bg",
+"id": "d01t",
+"group": "typo",
+"query": "кокта",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "bg",
+"id": "d07t",
+"group": "typo",
+"query": "лааптоп",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sq",
+"id": "d01",
+"group": "basic",
+"query": "mace",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "sq",
+"id": "d02",
+"group": "basic",
+"query": "kalë",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "sq",
+"id": "d03",
+"group": "basic",
+"query": "pica",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "sq",
+"id": "d04",
+"group": "basic",
+"query": "far",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "sq",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "sq",
+"id": "d06",
+"group": "basic",
+"query": "zog",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "sq",
+"id": "d07",
+"group": "basic",
+"query": "laptop",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "sq",
+"id": "d08",
+"group": "basic",
+"query": "foshnjë",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "sq",
+"id": "d09",
+"group": "phrase",
+"query": "një filxhan kafe të nxehtë",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sq",
+"id": "d10",
+"group": "phrase",
+"query": "një makinë sportive e kuqe në rrugë",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sq",
+"id": "d11",
+"group": "phrase",
+"query": "një gotë birrë e ftohtë",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "sq",
+"id": "d12",
+"group": "phrase",
+"query": "një kështjellë mbi një kodër",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sq",
+"id": "d09t",
+"group": "typo",
+"query": "një filhxan kafe të nxehtë",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "sq",
+"id": "d12t",
+"group": "typo",
+"query": "një kështjelë mbi një kodër",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "sq",
+"id": "d10t",
+"group": "typo",
+"query": "një makinë spportive e kuqe në rrugë",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "sq",
+"id": "d08t",
+"group": "typo",
+"query": "fshnjë",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "el",
+"id": "d01",
+"group": "basic",
+"query": "γάτα",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "el",
+"id": "d02",
+"group": "basic",
+"query": "άλογο",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "el",
+"id": "d03",
+"group": "basic",
+"query": "πίτσα",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "el",
+"id": "d04",
+"group": "basic",
+"query": "φάρος",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "el",
+"id": "d05",
+"group": "basic",
+"query": "τρένο",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "el",
+"id": "d06",
+"group": "basic",
+"query": "πουλί",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "el",
+"id": "d07",
+"group": "basic",
+"query": "λάπτοπ",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "el",
+"id": "d08",
+"group": "basic",
+"query": "μωρό",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "el",
+"id": "d09",
+"group": "phrase",
+"query": "ένα φλιτζάνι ζεστό καφέ",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "el",
+"id": "d10",
+"group": "phrase",
+"query": "ένα κόκκινο σπορ αυτοκίνητο στον δρόμο",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "el",
+"id": "d11",
+"group": "phrase",
+"query": "ένα ποτήρι κρύα μπίρα",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "el",
+"id": "d12",
+"group": "phrase",
+"query": "ένα κάστρο σε έναν λόφο",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "el",
+"id": "d06t",
+"group": "typo",
+"query": "πυολί",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "el",
+"id": "d05t",
+"group": "typo",
+"query": "τρνο",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "el",
+"id": "d02t",
+"group": "typo",
+"query": "άογο",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "el",
+"id": "d11t",
+"group": "typo",
+"query": "ένα ποτρήι κρύα μπίρα",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "uk",
+"id": "d01",
+"group": "basic",
+"query": "кіт",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "uk",
+"id": "d02",
+"group": "basic",
+"query": "кінь",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "uk",
+"id": "d03",
+"group": "basic",
+"query": "піца",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "uk",
+"id": "d04",
+"group": "basic",
+"query": "маяк",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "uk",
+"id": "d05",
+"group": "basic",
+"query": "потяг",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "uk",
+"id": "d06",
+"group": "basic",
+"query": "птах",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "uk",
+"id": "d07",
+"group": "basic",
+"query": "ноутбук",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "uk",
+"id": "d08",
+"group": "basic",
+"query": "немовля",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "uk",
+"id": "d09",
+"group": "phrase",
+"query": "чашка гарячої кави",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "uk",
+"id": "d10",
+"group": "phrase",
+"query": "червоний спортивний автомобіль на вулиці",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "uk",
+"id": "d11",
+"group": "phrase",
+"query": "склянка холодного пива",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "uk",
+"id": "d12",
+"group": "phrase",
+"query": "замок на пагорбі",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "uk",
+"id": "d11t",
+"group": "typo",
+"query": "склянка холоного пива",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "uk",
+"id": "d07t",
+"group": "typo",
+"query": "нооутбук",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "uk",
+"id": "d05t",
+"group": "typo",
+"query": "поятг",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "uk",
+"id": "d09t",
+"group": "typo",
+"query": "чашка гаряочї кави",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "be",
+"id": "d01",
+"group": "basic",
+"query": "кот",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "be",
+"id": "d02",
+"group": "basic",
+"query": "конь",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "be",
+"id": "d03",
+"group": "basic",
+"query": "піца",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "be",
+"id": "d04",
+"group": "basic",
+"query": "маяк",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "be",
+"id": "d05",
+"group": "basic",
+"query": "цягнік",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "be",
+"id": "d06",
+"group": "basic",
+"query": "птушка",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "be",
+"id": "d07",
+"group": "basic",
+"query": "ноўтбук",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "be",
+"id": "d08",
+"group": "basic",
+"query": "немаўля",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "be",
+"id": "d09",
+"group": "phrase",
+"query": "кубак гарачай кавы",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "be",
+"id": "d10",
+"group": "phrase",
+"query": "чырвоны спартыўны аўтамабіль на вуліцы",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "be",
+"id": "d11",
+"group": "phrase",
+"query": "шклянка халоднага піва",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "be",
+"id": "d12",
+"group": "phrase",
+"query": "замак на пагорку",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "be",
+"id": "d09t",
+"group": "typo",
+"query": "кубак гаарчай кавы",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "be",
+"id": "d08t",
+"group": "typo",
+"query": "немаўя",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "be",
+"id": "d06t",
+"group": "typo",
+"query": "птушкка",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "be",
+"id": "d05t",
+"group": "typo",
+"query": "цягннік",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ru",
+"id": "d01",
+"group": "basic",
+"query": "кошка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "ru",
+"id": "d02",
+"group": "basic",
+"query": "лошадь",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "ru",
+"id": "d03",
+"group": "basic",
+"query": "пицца",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "ru",
+"id": "d04",
+"group": "basic",
+"query": "маяк",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "ru",
+"id": "d05",
+"group": "basic",
+"query": "поезд",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ru",
+"id": "d06",
+"group": "basic",
+"query": "птица",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "ru",
+"id": "d07",
+"group": "basic",
+"query": "ноутбук",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ru",
+"id": "d08",
+"group": "basic",
+"query": "младенец",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "ru",
+"id": "d09",
+"group": "phrase",
+"query": "чашка горячего кофе",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "ru",
+"id": "d10",
+"group": "phrase",
+"query": "красный спортивный автомобиль на улице",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ru",
+"id": "d11",
+"group": "phrase",
+"query": "стакан холодного пива",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "ru",
+"id": "d12",
+"group": "phrase",
+"query": "замок на холме",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "ru",
+"id": "d10t",
+"group": "typo",
+"query": "красный спортивнный автомобиль на улице",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "ru",
+"id": "d05t",
+"group": "typo",
+"query": "поедз",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "ru",
+"id": "d07t",
+"group": "typo",
+"query": "ноутук",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "ru",
+"id": "d01t",
+"group": "typo",
+"query": "коошка",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "tr",
+"id": "d01",
+"group": "basic",
+"query": "kedi",
+"relevant": [
+"cat"
+]
+},
+{
+"lang": "tr",
+"id": "d02",
+"group": "basic",
+"query": "at",
+"relevant": [
+"horse"
+]
+},
+{
+"lang": "tr",
+"id": "d03",
+"group": "basic",
+"query": "pizza",
+"relevant": [
+"pizza"
+]
+},
+{
+"lang": "tr",
+"id": "d04",
+"group": "basic",
+"query": "deniz feneri",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "tr",
+"id": "d05",
+"group": "basic",
+"query": "tren",
+"relevant": [
+"train"
+]
+},
+{
+"lang": "tr",
+"id": "d06",
+"group": "basic",
+"query": "kuş",
+"relevant": [
+"bird"
+]
+},
+{
+"lang": "tr",
+"id": "d07",
+"group": "basic",
+"query": "dizüstü bilgisayar",
+"relevant": [
+"laptop computer"
+]
+},
+{
+"lang": "tr",
+"id": "d08",
+"group": "basic",
+"query": "bebek",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "tr",
+"id": "d09",
+"group": "phrase",
+"query": "bir fincan sıcak kahve",
+"relevant": [
+"cup of coffee"
+]
+},
+{
+"lang": "tr",
+"id": "d10",
+"group": "phrase",
+"query": "sokakta kırmızı bir spor araba",
+"relevant": [
+"red sports car"
+]
+},
+{
+"lang": "tr",
+"id": "d11",
+"group": "phrase",
+"query": "bir bardak soğuk bira",
+"relevant": [
+"glass of beer"
+]
+},
+{
+"lang": "tr",
+"id": "d12",
+"group": "phrase",
+"query": "tepedeki bir kale",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "tr",
+"id": "d12t",
+"group": "typo",
+"query": "tepedeeki bir kale",
+"relevant": [
+"castle"
+]
+},
+{
+"lang": "tr",
+"id": "d04t",
+"group": "typo",
+"query": "deniz fenrei",
+"relevant": [
+"lighthouse"
+]
+},
+{
+"lang": "tr",
+"id": "d08t",
+"group": "typo",
+"query": "beebk",
+"relevant": [
+"baby"
+]
+},
+{
+"lang": "tr",
+"id": "d07t",
+"group": "typo",
+"query": "dizüstü bilgisyar",
+"relevant": [
+"laptop computer"
+]
+}
+]

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+models/
+benchmark/results/raw/
+.DS_Store

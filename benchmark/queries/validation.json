@@ -1,0 +1,13394 @@
+[
+{
+"lang": "en",
+"id": "b01",
+"group": "basic",
+"query": "dog on the beach",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "en",
+"id": "b02",
+"group": "basic",
+"query": "cow",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "en",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "en",
+"id": "b04",
+"group": "basic",
+"query": "motorcycle",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "en",
+"id": "b05",
+"group": "basic",
+"query": "sailboat",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "en",
+"id": "b06",
+"group": "basic",
+"query": "airplane",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "en",
+"id": "b07",
+"group": "basic",
+"query": "bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "en",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "en",
+"id": "b09",
+"group": "basic",
+"query": "bonfire",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "en",
+"id": "b10",
+"group": "basic",
+"query": "rainbow",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "en",
+"id": "b11",
+"group": "basic",
+"query": "mountains",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "en",
+"id": "b12",
+"group": "basic",
+"query": "bouquet of flowers",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "en",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "en",
+"id": "b14",
+"group": "basic",
+"query": "birthday cake",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "en",
+"id": "b15",
+"group": "basic",
+"query": "ice cream",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "en",
+"id": "b16",
+"group": "basic",
+"query": "christmas tree",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "en",
+"id": "p01",
+"group": "phrase",
+"query": "a dog playing in the snow",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "en",
+"id": "p02",
+"group": "phrase",
+"query": "cows grazing in a meadow",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "en",
+"id": "p03",
+"group": "phrase",
+"query": "the sun setting over a lake",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "en",
+"id": "p04",
+"group": "phrase",
+"query": "northern lights in the night sky",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "en",
+"id": "p05",
+"group": "phrase",
+"query": "a wooden cabin by the lake",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "en",
+"id": "p06",
+"group": "phrase",
+"query": "inside a church",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "en",
+"id": "p07",
+"group": "phrase",
+"query": "skiing in a snowy forest",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "en",
+"id": "p08",
+"group": "phrase",
+"query": "children playing ice hockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "en",
+"id": "p09",
+"group": "phrase",
+"query": "bride and groom at their wedding",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "en",
+"id": "p10",
+"group": "phrase",
+"query": "trees in autumn colours",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "en",
+"id": "m01",
+"group": "model",
+"query": "red ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "en",
+"id": "m02",
+"group": "model",
+"query": "old volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "en",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 on the road",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "en",
+"id": "b05t",
+"group": "typo",
+"query": "saiboat",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "en",
+"id": "p03t",
+"group": "typo",
+"query": "the sun settting over a lake",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "en",
+"id": "b03t",
+"group": "typo",
+"query": "tractro",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "en",
+"id": "b04t",
+"group": "typo",
+"query": "motorrcycle",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "en",
+"id": "b10t",
+"group": "typo",
+"query": "rianbow",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "en",
+"id": "b15t",
+"group": "typo",
+"query": "ice crema",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "en",
+"id": "b09t",
+"group": "typo",
+"query": "bonfiire",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "en",
+"id": "p02t",
+"group": "typo",
+"query": "cows graing in a meadow",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "en",
+"id": "b08t",
+"group": "typo",
+"query": "sauan",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "en",
+"id": "b14t",
+"group": "typo",
+"query": "birthdya cake",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "fi",
+"id": "b01",
+"group": "basic",
+"query": "koira rannalla",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "fi",
+"id": "b02",
+"group": "basic",
+"query": "lehmä",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fi",
+"id": "b03",
+"group": "basic",
+"query": "traktori",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "fi",
+"id": "b04",
+"group": "basic",
+"query": "moottoripyörä",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "fi",
+"id": "b05",
+"group": "basic",
+"query": "purjevene",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "fi",
+"id": "b06",
+"group": "basic",
+"query": "lentokone",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "fi",
+"id": "b07",
+"group": "basic",
+"query": "bussi",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "fi",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "fi",
+"id": "b09",
+"group": "basic",
+"query": "nuotio",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "fi",
+"id": "b10",
+"group": "basic",
+"query": "sateenkaari",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "fi",
+"id": "b11",
+"group": "basic",
+"query": "vuoret",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "fi",
+"id": "b12",
+"group": "basic",
+"query": "kukkakimppu",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "fi",
+"id": "b13",
+"group": "basic",
+"query": "hampurilainen",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "fi",
+"id": "b14",
+"group": "basic",
+"query": "syntymäpäiväkakku",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "fi",
+"id": "b15",
+"group": "basic",
+"query": "jäätelö",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "fi",
+"id": "b16",
+"group": "basic",
+"query": "joulukuusi",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "fi",
+"id": "p01",
+"group": "phrase",
+"query": "koira leikkii lumessa",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "fi",
+"id": "p02",
+"group": "phrase",
+"query": "lehmät laiduntavat niityllä",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fi",
+"id": "p03",
+"group": "phrase",
+"query": "aurinko laskee järven ylle",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "fi",
+"id": "p04",
+"group": "phrase",
+"query": "revontulet yötaivaalla",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "fi",
+"id": "p05",
+"group": "phrase",
+"query": "puinen mökki järven rannalla",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "fi",
+"id": "p06",
+"group": "phrase",
+"query": "kirkon sisällä",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "fi",
+"id": "p07",
+"group": "phrase",
+"query": "hiihtoa lumisessa metsässä",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "fi",
+"id": "p08",
+"group": "phrase",
+"query": "lapset pelaavat jääkiekkoa",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "fi",
+"id": "p09",
+"group": "phrase",
+"query": "morsian ja sulhanen häissään",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "fi",
+"id": "p10",
+"group": "phrase",
+"query": "puut ruskan väreissä",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "fi",
+"id": "m01",
+"group": "model",
+"query": "punainen ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "fi",
+"id": "m02",
+"group": "model",
+"query": "vanha volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "fi",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 tiellä",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "fi",
+"id": "p07t",
+"group": "typo",
+"query": "hiihtoa lumsiessa metsässä",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "fi",
+"id": "p02t",
+"group": "typo",
+"query": "lehmät laidduntavat niityllä",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fi",
+"id": "b10t",
+"group": "typo",
+"query": "sateenkaair",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "fi",
+"id": "b15t",
+"group": "typo",
+"query": "jääätelö",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "fi",
+"id": "p09t",
+"group": "typo",
+"query": "morsian ja sulanen häissään",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "fi",
+"id": "p01t",
+"group": "typo",
+"query": "koira leikki lumessa",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "fi",
+"id": "b14t",
+"group": "typo",
+"query": "syntymääpiväkakku",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "fi",
+"id": "b02t",
+"group": "typo",
+"query": "lehä",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fi",
+"id": "b08t",
+"group": "typo",
+"query": "sana",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "fi",
+"id": "b07t",
+"group": "typo",
+"query": "bsusi",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sv",
+"id": "b01",
+"group": "basic",
+"query": "hund på stranden",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sv",
+"id": "b02",
+"group": "basic",
+"query": "ko",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sv",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sv",
+"id": "b04",
+"group": "basic",
+"query": "motorcykel",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sv",
+"id": "b05",
+"group": "basic",
+"query": "segelbåt",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sv",
+"id": "b06",
+"group": "basic",
+"query": "flygplan",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sv",
+"id": "b07",
+"group": "basic",
+"query": "buss",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sv",
+"id": "b08",
+"group": "basic",
+"query": "bastu",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sv",
+"id": "b09",
+"group": "basic",
+"query": "lägereld",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sv",
+"id": "b10",
+"group": "basic",
+"query": "regnbåge",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sv",
+"id": "b11",
+"group": "basic",
+"query": "berg",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "sv",
+"id": "b12",
+"group": "basic",
+"query": "blombukett",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sv",
+"id": "b13",
+"group": "basic",
+"query": "hamburgare",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sv",
+"id": "b14",
+"group": "basic",
+"query": "födelsedagstårta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sv",
+"id": "b15",
+"group": "basic",
+"query": "glass",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sv",
+"id": "b16",
+"group": "basic",
+"query": "julgran",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sv",
+"id": "p01",
+"group": "phrase",
+"query": "en hund som leker i snön",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sv",
+"id": "p02",
+"group": "phrase",
+"query": "kor som betar på en äng",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sv",
+"id": "p03",
+"group": "phrase",
+"query": "solen går ner över en sjö",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sv",
+"id": "p04",
+"group": "phrase",
+"query": "norrsken på natthimlen",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sv",
+"id": "p05",
+"group": "phrase",
+"query": "en stuga av trä vid sjön",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sv",
+"id": "p06",
+"group": "phrase",
+"query": "inne i en kyrka",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sv",
+"id": "p07",
+"group": "phrase",
+"query": "skidåkning i en snöig skog",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sv",
+"id": "p08",
+"group": "phrase",
+"query": "barn som spelar ishockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sv",
+"id": "p09",
+"group": "phrase",
+"query": "brud och brudgum på sitt bröllop",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sv",
+"id": "p10",
+"group": "phrase",
+"query": "träd i höstfärger",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sv",
+"id": "m01",
+"group": "model",
+"query": "röd ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "sv",
+"id": "m02",
+"group": "model",
+"query": "gammal volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "sv",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 på vägen",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "sv",
+"id": "b01t",
+"group": "typo",
+"query": "hund på standen",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sv",
+"id": "b05t",
+"group": "typo",
+"query": "segelbååt",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sv",
+"id": "p07t",
+"group": "typo",
+"query": "skidåknnig i en snöig skog",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sv",
+"id": "p08t",
+"group": "typo",
+"query": "barn som spelar ishoceky",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sv",
+"id": "p01t",
+"group": "typo",
+"query": "en hund som lker i snön",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sv",
+"id": "b16t",
+"group": "typo",
+"query": "juglran",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sv",
+"id": "p10t",
+"group": "typo",
+"query": "träd i höstfrger",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sv",
+"id": "b12t",
+"group": "typo",
+"query": "blmobukett",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sv",
+"id": "b10t",
+"group": "typo",
+"query": "regnnbåge",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sv",
+"id": "b08t",
+"group": "typo",
+"query": "bstu",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "da",
+"id": "b01",
+"group": "basic",
+"query": "hund på stranden",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "da",
+"id": "b02",
+"group": "basic",
+"query": "ko",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "da",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "da",
+"id": "b04",
+"group": "basic",
+"query": "motorcykel",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "da",
+"id": "b05",
+"group": "basic",
+"query": "sejlbåd",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "da",
+"id": "b06",
+"group": "basic",
+"query": "flyvemaskine",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "da",
+"id": "b07",
+"group": "basic",
+"query": "bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "da",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "da",
+"id": "b09",
+"group": "basic",
+"query": "bål",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "da",
+"id": "b10",
+"group": "basic",
+"query": "regnbue",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "da",
+"id": "b11",
+"group": "basic",
+"query": "bjerge",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "da",
+"id": "b12",
+"group": "basic",
+"query": "blomsterbuket",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "da",
+"id": "b13",
+"group": "basic",
+"query": "burger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "da",
+"id": "b14",
+"group": "basic",
+"query": "fødselsdagskage",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "da",
+"id": "b15",
+"group": "basic",
+"query": "is",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "da",
+"id": "b16",
+"group": "basic",
+"query": "juletræ",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "da",
+"id": "p01",
+"group": "phrase",
+"query": "en hund der leger i sneen",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "da",
+"id": "p02",
+"group": "phrase",
+"query": "køer der græsser på en eng",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "da",
+"id": "p03",
+"group": "phrase",
+"query": "solen går ned over en sø",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "da",
+"id": "p04",
+"group": "phrase",
+"query": "nordlys på nattehimlen",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "da",
+"id": "p05",
+"group": "phrase",
+"query": "en træhytte ved søen",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "da",
+"id": "p06",
+"group": "phrase",
+"query": "inde i en kirke",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "da",
+"id": "p07",
+"group": "phrase",
+"query": "skiløb i en snedækket skov",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "da",
+"id": "p08",
+"group": "phrase",
+"query": "børn der spiller ishockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "da",
+"id": "p09",
+"group": "phrase",
+"query": "brud og gom til deres bryllup",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "da",
+"id": "p10",
+"group": "phrase",
+"query": "træer i efterårsfarver",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "da",
+"id": "m01",
+"group": "model",
+"query": "rød ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "da",
+"id": "m02",
+"group": "model",
+"query": "gammel volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "da",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 på vejen",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "da",
+"id": "b14t",
+"group": "typo",
+"query": "fødsesdagskage",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "da",
+"id": "b03t",
+"group": "typo",
+"query": "taktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "da",
+"id": "p01t",
+"group": "typo",
+"query": "en hund der legre i sneen",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "da",
+"id": "b12t",
+"group": "typo",
+"query": "blomsetrbuket",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "da",
+"id": "b04t",
+"group": "typo",
+"query": "mootrcykel",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "da",
+"id": "b16t",
+"group": "typo",
+"query": "juetræ",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "da",
+"id": "p05t",
+"group": "typo",
+"query": "en træhyte ved søen",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "da",
+"id": "p07t",
+"group": "typo",
+"query": "skiløb i en snedæket skov",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "da",
+"id": "b01t",
+"group": "typo",
+"query": "hund på starnden",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "da",
+"id": "p04t",
+"group": "typo",
+"query": "nordlys på natttehimlen",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "no",
+"id": "b01",
+"group": "basic",
+"query": "hund på stranden",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "no",
+"id": "b02",
+"group": "basic",
+"query": "ku",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "no",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "no",
+"id": "b04",
+"group": "basic",
+"query": "motorsykkel",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "no",
+"id": "b05",
+"group": "basic",
+"query": "seilbåt",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "no",
+"id": "b06",
+"group": "basic",
+"query": "fly",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "no",
+"id": "b07",
+"group": "basic",
+"query": "buss",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "no",
+"id": "b08",
+"group": "basic",
+"query": "badstue",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "no",
+"id": "b09",
+"group": "basic",
+"query": "bål",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "no",
+"id": "b10",
+"group": "basic",
+"query": "regnbue",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "no",
+"id": "b11",
+"group": "basic",
+"query": "fjell",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "no",
+"id": "b12",
+"group": "basic",
+"query": "blomsterbukett",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "no",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "no",
+"id": "b14",
+"group": "basic",
+"query": "bursdagskake",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "no",
+"id": "b15",
+"group": "basic",
+"query": "is",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "no",
+"id": "b16",
+"group": "basic",
+"query": "juletre",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "no",
+"id": "p01",
+"group": "phrase",
+"query": "en hund som leker i snøen",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "no",
+"id": "p02",
+"group": "phrase",
+"query": "kyr som beiter på en eng",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "no",
+"id": "p03",
+"group": "phrase",
+"query": "solen går ned over et vann",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "no",
+"id": "p04",
+"group": "phrase",
+"query": "nordlys på nattehimmelen",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "no",
+"id": "p05",
+"group": "phrase",
+"query": "en tømmerhytte ved vannet",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "no",
+"id": "p06",
+"group": "phrase",
+"query": "inne i en kirke",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "no",
+"id": "p07",
+"group": "phrase",
+"query": "skigåing i en snødekt skog",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "no",
+"id": "p08",
+"group": "phrase",
+"query": "barn som spiller ishockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "no",
+"id": "p09",
+"group": "phrase",
+"query": "brud og brudgom i bryllupet sitt",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "no",
+"id": "p10",
+"group": "phrase",
+"query": "trær i høstfarger",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "no",
+"id": "m01",
+"group": "model",
+"query": "rød ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "no",
+"id": "m02",
+"group": "model",
+"query": "gammel volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "no",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 på veien",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "no",
+"id": "p03t",
+"group": "typo",
+"query": "solne går ned over et vann",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "no",
+"id": "b11t",
+"group": "typo",
+"query": "fjelll",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "no",
+"id": "b05t",
+"group": "typo",
+"query": "seilbååt",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "no",
+"id": "b04t",
+"group": "typo",
+"query": "motorskykel",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "no",
+"id": "p06t",
+"group": "typo",
+"query": "inne i en kirkke",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "no",
+"id": "b01t",
+"group": "typo",
+"query": "hund på strnaden",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "no",
+"id": "b03t",
+"group": "typo",
+"query": "trakor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "no",
+"id": "p09t",
+"group": "typo",
+"query": "brud og brudgom i brylllupet sitt",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "no",
+"id": "p07t",
+"group": "typo",
+"query": "skigånig i en snødekt skog",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "no",
+"id": "p05t",
+"group": "typo",
+"query": "en tømmerhyttte ved vannet",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "is",
+"id": "b01",
+"group": "basic",
+"query": "hundur á ströndinni",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "is",
+"id": "b02",
+"group": "basic",
+"query": "kýr",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "is",
+"id": "b03",
+"group": "basic",
+"query": "dráttarvél",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "is",
+"id": "b04",
+"group": "basic",
+"query": "mótorhjól",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "is",
+"id": "b05",
+"group": "basic",
+"query": "seglbátur",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "is",
+"id": "b06",
+"group": "basic",
+"query": "flugvél",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "is",
+"id": "b07",
+"group": "basic",
+"query": "strætó",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "is",
+"id": "b08",
+"group": "basic",
+"query": "gufubað",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "is",
+"id": "b09",
+"group": "basic",
+"query": "bál",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "is",
+"id": "b10",
+"group": "basic",
+"query": "regnbogi",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "is",
+"id": "b11",
+"group": "basic",
+"query": "fjöll",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "is",
+"id": "b12",
+"group": "basic",
+"query": "blómvöndur",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "is",
+"id": "b13",
+"group": "basic",
+"query": "hamborgari",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "is",
+"id": "b14",
+"group": "basic",
+"query": "afmæliskaka",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "is",
+"id": "b15",
+"group": "basic",
+"query": "ís",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "is",
+"id": "b16",
+"group": "basic",
+"query": "jólatré",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "is",
+"id": "p01",
+"group": "phrase",
+"query": "hundur að leika sér í snjónum",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "is",
+"id": "p02",
+"group": "phrase",
+"query": "kýr á beit á engi",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "is",
+"id": "p03",
+"group": "phrase",
+"query": "sólin sest yfir vatni",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "is",
+"id": "p04",
+"group": "phrase",
+"query": "norðurljós á næturhimninum",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "is",
+"id": "p05",
+"group": "phrase",
+"query": "timburkofi við vatnið",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "is",
+"id": "p06",
+"group": "phrase",
+"query": "inni í kirkju",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "is",
+"id": "p07",
+"group": "phrase",
+"query": "á skíðum í snævi þöktum skógi",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "is",
+"id": "p08",
+"group": "phrase",
+"query": "börn að spila íshokkí",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "is",
+"id": "p09",
+"group": "phrase",
+"query": "brúður og brúðgumi í brúðkaupinu sínu",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "is",
+"id": "p10",
+"group": "phrase",
+"query": "tré í haustlitum",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "is",
+"id": "m01",
+"group": "model",
+"query": "rauður ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "is",
+"id": "m02",
+"group": "model",
+"query": "gamall volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "is",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 á veginum",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "is",
+"id": "p10t",
+"group": "typo",
+"query": "tré í hautslitum",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "is",
+"id": "p07t",
+"group": "typo",
+"query": "á skðum í snævi þöktum skógi",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "is",
+"id": "b08t",
+"group": "typo",
+"query": "gufuubað",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "is",
+"id": "b13t",
+"group": "typo",
+"query": "hamborgair",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "is",
+"id": "p03t",
+"group": "typo",
+"query": "sólni sest yfir vatni",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "is",
+"id": "b10t",
+"group": "typo",
+"query": "regnbbogi",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "is",
+"id": "p08t",
+"group": "typo",
+"query": "börn að spila íshokí",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "is",
+"id": "b14t",
+"group": "typo",
+"query": "afmæliksaka",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "is",
+"id": "b03t",
+"group": "typo",
+"query": "dráttarévl",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "is",
+"id": "b06t",
+"group": "typo",
+"query": "fluggvél",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "de",
+"id": "b01",
+"group": "basic",
+"query": "Hund am Strand",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "de",
+"id": "b02",
+"group": "basic",
+"query": "Kuh",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "de",
+"id": "b03",
+"group": "basic",
+"query": "Traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "de",
+"id": "b04",
+"group": "basic",
+"query": "Motorrad",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "de",
+"id": "b05",
+"group": "basic",
+"query": "Segelboot",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "de",
+"id": "b06",
+"group": "basic",
+"query": "Flugzeug",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "de",
+"id": "b07",
+"group": "basic",
+"query": "Bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "de",
+"id": "b08",
+"group": "basic",
+"query": "Sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "de",
+"id": "b09",
+"group": "basic",
+"query": "Lagerfeuer",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "de",
+"id": "b10",
+"group": "basic",
+"query": "Regenbogen",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "de",
+"id": "b11",
+"group": "basic",
+"query": "Berge",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "de",
+"id": "b12",
+"group": "basic",
+"query": "Blumenstrauß",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "de",
+"id": "b13",
+"group": "basic",
+"query": "Hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "de",
+"id": "b14",
+"group": "basic",
+"query": "Geburtstagskuchen",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "de",
+"id": "b15",
+"group": "basic",
+"query": "Eis",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "de",
+"id": "b16",
+"group": "basic",
+"query": "Weihnachtsbaum",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "de",
+"id": "p01",
+"group": "phrase",
+"query": "ein Hund spielt im Schnee",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "de",
+"id": "p02",
+"group": "phrase",
+"query": "Kühe grasen auf einer Wiese",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "de",
+"id": "p03",
+"group": "phrase",
+"query": "die Sonne geht über einem See unter",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "de",
+"id": "p04",
+"group": "phrase",
+"query": "Nordlichter am Nachthimmel",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "de",
+"id": "p05",
+"group": "phrase",
+"query": "eine Holzhütte am See",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "de",
+"id": "p06",
+"group": "phrase",
+"query": "in einer Kirche",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "de",
+"id": "p07",
+"group": "phrase",
+"query": "Skifahren in einem verschneiten Wald",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "de",
+"id": "p08",
+"group": "phrase",
+"query": "Kinder spielen Eishockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "de",
+"id": "p09",
+"group": "phrase",
+"query": "Braut und Bräutigam bei ihrer Hochzeit",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "de",
+"id": "p10",
+"group": "phrase",
+"query": "Bäume in Herbstfarben",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "de",
+"id": "m01",
+"group": "model",
+"query": "roter Ferrari F40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "de",
+"id": "m02",
+"group": "model",
+"query": "alter Volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "de",
+"id": "m03",
+"group": "model",
+"query": "Porsche 911 auf der Straße",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "de",
+"id": "b08t",
+"group": "typo",
+"query": "Sana",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "de",
+"id": "p10t",
+"group": "typo",
+"query": "Bäume in Heerbstfarben",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "de",
+"id": "b14t",
+"group": "typo",
+"query": "Geurtstagskuchen",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "de",
+"id": "p03t",
+"group": "typo",
+"query": "die Sonnne geht über einem See unter",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "de",
+"id": "b04t",
+"group": "typo",
+"query": "Motorad",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "de",
+"id": "p04t",
+"group": "typo",
+"query": "Norldichter am Nachthimmel",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "de",
+"id": "b12t",
+"group": "typo",
+"query": "Bulmenstrauß",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "de",
+"id": "b09t",
+"group": "typo",
+"query": "Lagrefeuer",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "de",
+"id": "b05t",
+"group": "typo",
+"query": "Segelbot",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "de",
+"id": "p01t",
+"group": "typo",
+"query": "ein Hund sppielt im Schnee",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "nl",
+"id": "b01",
+"group": "basic",
+"query": "hond op het strand",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "nl",
+"id": "b02",
+"group": "basic",
+"query": "koe",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "nl",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "nl",
+"id": "b04",
+"group": "basic",
+"query": "motor",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "nl",
+"id": "b05",
+"group": "basic",
+"query": "zeilboot",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "nl",
+"id": "b06",
+"group": "basic",
+"query": "vliegtuig",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "nl",
+"id": "b07",
+"group": "basic",
+"query": "bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "nl",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "nl",
+"id": "b09",
+"group": "basic",
+"query": "kampvuur",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "nl",
+"id": "b10",
+"group": "basic",
+"query": "regenboog",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "nl",
+"id": "b11",
+"group": "basic",
+"query": "bergen",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "nl",
+"id": "b12",
+"group": "basic",
+"query": "boeket bloemen",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "nl",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "nl",
+"id": "b14",
+"group": "basic",
+"query": "verjaardagstaart",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "nl",
+"id": "b15",
+"group": "basic",
+"query": "ijsje",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "nl",
+"id": "b16",
+"group": "basic",
+"query": "kerstboom",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "nl",
+"id": "p01",
+"group": "phrase",
+"query": "een hond die in de sneeuw speelt",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "nl",
+"id": "p02",
+"group": "phrase",
+"query": "koeien die grazen in een weiland",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "nl",
+"id": "p03",
+"group": "phrase",
+"query": "de zon gaat onder boven een meer",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "nl",
+"id": "p04",
+"group": "phrase",
+"query": "noorderlicht aan de nachtelijke hemel",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "nl",
+"id": "p05",
+"group": "phrase",
+"query": "een houten hut aan het meer",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "nl",
+"id": "p06",
+"group": "phrase",
+"query": "binnen in een kerk",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "nl",
+"id": "p07",
+"group": "phrase",
+"query": "skiën in een besneeuwd bos",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "nl",
+"id": "p08",
+"group": "phrase",
+"query": "kinderen die ijshockey spelen",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "nl",
+"id": "p09",
+"group": "phrase",
+"query": "bruid en bruidegom op hun bruiloft",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "nl",
+"id": "p10",
+"group": "phrase",
+"query": "bomen in herfstkleuren",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "nl",
+"id": "m01",
+"group": "model",
+"query": "rode ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "nl",
+"id": "m02",
+"group": "model",
+"query": "oude volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "nl",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 op de weg",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "nl",
+"id": "p06t",
+"group": "typo",
+"query": "binneen in een kerk",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "nl",
+"id": "p08t",
+"group": "typo",
+"query": "kinderen die ijsockey spelen",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "nl",
+"id": "b10t",
+"group": "typo",
+"query": "regenbog",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "nl",
+"id": "b12t",
+"group": "typo",
+"query": "boeket blomeen",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "nl",
+"id": "b08t",
+"group": "typo",
+"query": "saunna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "nl",
+"id": "p05t",
+"group": "typo",
+"query": "een houtten hut aan het meer",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "nl",
+"id": "b03t",
+"group": "typo",
+"query": "tracctor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "nl",
+"id": "b05t",
+"group": "typo",
+"query": "zeliboot",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "nl",
+"id": "b16t",
+"group": "typo",
+"query": "kestboom",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "nl",
+"id": "p07t",
+"group": "typo",
+"query": "skiën in een beesneeuwd bos",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "lb",
+"id": "b01",
+"group": "basic",
+"query": "Hond um Strand",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "lb",
+"id": "b02",
+"group": "basic",
+"query": "Kou",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lb",
+"id": "b03",
+"group": "basic",
+"query": "Trakter",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "lb",
+"id": "b04",
+"group": "basic",
+"query": "Motorrad",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "lb",
+"id": "b05",
+"group": "basic",
+"query": "Segelboot",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "lb",
+"id": "b06",
+"group": "basic",
+"query": "Fliger",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "lb",
+"id": "b07",
+"group": "basic",
+"query": "Bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "lb",
+"id": "b08",
+"group": "basic",
+"query": "Sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lb",
+"id": "b09",
+"group": "basic",
+"query": "Lagerfeier",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "lb",
+"id": "b10",
+"group": "basic",
+"query": "Reebou",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "lb",
+"id": "b11",
+"group": "basic",
+"query": "Bierger",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "lb",
+"id": "b12",
+"group": "basic",
+"query": "Blummestrauss",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "lb",
+"id": "b13",
+"group": "basic",
+"query": "Hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "lb",
+"id": "b14",
+"group": "basic",
+"query": "Gebuertsdagskuch",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "lb",
+"id": "b15",
+"group": "basic",
+"query": "Glace",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "lb",
+"id": "b16",
+"group": "basic",
+"query": "Chrëschtbeemchen",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "lb",
+"id": "p01",
+"group": "phrase",
+"query": "en Hond spillt am Schnéi",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "lb",
+"id": "p02",
+"group": "phrase",
+"query": "Kéi graase op enger Wiss",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lb",
+"id": "p03",
+"group": "phrase",
+"query": "d'Sonn geet iwwer engem Séi ënner",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "lb",
+"id": "p04",
+"group": "phrase",
+"query": "Nordliichter um Nuetshimmel",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "lb",
+"id": "p05",
+"group": "phrase",
+"query": "eng Holzhütt um Séi",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "lb",
+"id": "p06",
+"group": "phrase",
+"query": "an enger Kierch",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "lb",
+"id": "p07",
+"group": "phrase",
+"query": "Skifueren an engem verschneite Bësch",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "lb",
+"id": "p08",
+"group": "phrase",
+"query": "Kanner spillen Äishockey",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "lb",
+"id": "p09",
+"group": "phrase",
+"query": "Braut a Bräitchemann op hirer Hochzäit",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "lb",
+"id": "p10",
+"group": "phrase",
+"query": "Beem an Hierschtfaarwen",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "lb",
+"id": "m01",
+"group": "model",
+"query": "rouden Ferrari F40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "lb",
+"id": "m02",
+"group": "model",
+"query": "alen Volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "lb",
+"id": "m03",
+"group": "model",
+"query": "Porsche 911 op der Strooss",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "lb",
+"id": "b04t",
+"group": "typo",
+"query": "Mtoorrad",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "lb",
+"id": "p06t",
+"group": "typo",
+"query": "an enger Kiierch",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "lb",
+"id": "p07t",
+"group": "typo",
+"query": "Skifueren an engem verrschneite Bësch",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "lb",
+"id": "p05t",
+"group": "typo",
+"query": "eng Holzhüttt um Séi",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "lb",
+"id": "p03t",
+"group": "typo",
+"query": "d'Sonn geet iwwwer engem Séi ënner",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "lb",
+"id": "b11t",
+"group": "typo",
+"query": "Biierger",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "lb",
+"id": "b13t",
+"group": "typo",
+"query": "Hambburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "lb",
+"id": "b08t",
+"group": "typo",
+"query": "Sauan",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lb",
+"id": "p04t",
+"group": "typo",
+"query": "Norddliichter um Nuetshimmel",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "lb",
+"id": "p09t",
+"group": "typo",
+"query": "Braut a Bräittchemann op hirer Hochzäit",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "fr",
+"id": "b01",
+"group": "basic",
+"query": "chien sur la plage",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "fr",
+"id": "b02",
+"group": "basic",
+"query": "vache",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fr",
+"id": "b03",
+"group": "basic",
+"query": "tracteur",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "fr",
+"id": "b04",
+"group": "basic",
+"query": "moto",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "fr",
+"id": "b05",
+"group": "basic",
+"query": "voilier",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "fr",
+"id": "b06",
+"group": "basic",
+"query": "avion",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "fr",
+"id": "b07",
+"group": "basic",
+"query": "bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "fr",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "fr",
+"id": "b09",
+"group": "basic",
+"query": "feu de camp",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "fr",
+"id": "b10",
+"group": "basic",
+"query": "arc-en-ciel",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "fr",
+"id": "b11",
+"group": "basic",
+"query": "montagnes",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "fr",
+"id": "b12",
+"group": "basic",
+"query": "bouquet de fleurs",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "fr",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "fr",
+"id": "b14",
+"group": "basic",
+"query": "gâteau d'anniversaire",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "fr",
+"id": "b15",
+"group": "basic",
+"query": "glace",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "fr",
+"id": "b16",
+"group": "basic",
+"query": "sapin de noël",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "fr",
+"id": "p01",
+"group": "phrase",
+"query": "un chien qui joue dans la neige",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "fr",
+"id": "p02",
+"group": "phrase",
+"query": "des vaches qui broutent dans un pré",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fr",
+"id": "p03",
+"group": "phrase",
+"query": "le soleil se couche sur un lac",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "fr",
+"id": "p04",
+"group": "phrase",
+"query": "aurores boréales dans le ciel nocturne",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "fr",
+"id": "p05",
+"group": "phrase",
+"query": "une cabane en bois au bord du lac",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "fr",
+"id": "p06",
+"group": "phrase",
+"query": "à l'intérieur d'une église",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "fr",
+"id": "p07",
+"group": "phrase",
+"query": "ski dans une forêt enneigée",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "fr",
+"id": "p08",
+"group": "phrase",
+"query": "des enfants qui jouent au hockey sur glace",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "fr",
+"id": "p09",
+"group": "phrase",
+"query": "les mariés à leur mariage",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "fr",
+"id": "p10",
+"group": "phrase",
+"query": "arbres aux couleurs d'automne",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "fr",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 rouge",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "fr",
+"id": "m02",
+"group": "model",
+"query": "vieille volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "fr",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 sur la route",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "fr",
+"id": "b06t",
+"group": "typo",
+"query": "aion",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "fr",
+"id": "p06t",
+"group": "typo",
+"query": "à l'intéreur d'une église",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "fr",
+"id": "b05t",
+"group": "typo",
+"query": "voillier",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "fr",
+"id": "b02t",
+"group": "typo",
+"query": "vahce",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fr",
+"id": "b03t",
+"group": "typo",
+"query": "trcteur",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "fr",
+"id": "p02t",
+"group": "typo",
+"query": "des vaches qui brotent dans un pré",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "fr",
+"id": "b11t",
+"group": "typo",
+"query": "mntagnes",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "fr",
+"id": "p04t",
+"group": "typo",
+"query": "aurores boréles dans le ciel nocturne",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "fr",
+"id": "b14t",
+"group": "typo",
+"query": "gâteau d'annivresaire",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "fr",
+"id": "b01t",
+"group": "typo",
+"query": "cihen sur la plage",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "es",
+"id": "b01",
+"group": "basic",
+"query": "perro en la playa",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "es",
+"id": "b02",
+"group": "basic",
+"query": "vaca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "es",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "es",
+"id": "b04",
+"group": "basic",
+"query": "moto",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "es",
+"id": "b05",
+"group": "basic",
+"query": "velero",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "es",
+"id": "b06",
+"group": "basic",
+"query": "avión",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "es",
+"id": "b07",
+"group": "basic",
+"query": "autobús",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "es",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "es",
+"id": "b09",
+"group": "basic",
+"query": "hoguera",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "es",
+"id": "b10",
+"group": "basic",
+"query": "arcoíris",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "es",
+"id": "b11",
+"group": "basic",
+"query": "montañas",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "es",
+"id": "b12",
+"group": "basic",
+"query": "ramo de flores",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "es",
+"id": "b13",
+"group": "basic",
+"query": "hamburguesa",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "es",
+"id": "b14",
+"group": "basic",
+"query": "tarta de cumpleaños",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "es",
+"id": "b15",
+"group": "basic",
+"query": "helado",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "es",
+"id": "b16",
+"group": "basic",
+"query": "árbol de navidad",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "es",
+"id": "p01",
+"group": "phrase",
+"query": "un perro jugando en la nieve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "es",
+"id": "p02",
+"group": "phrase",
+"query": "vacas pastando en un prado",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "es",
+"id": "p03",
+"group": "phrase",
+"query": "el sol poniéndose sobre un lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "es",
+"id": "p04",
+"group": "phrase",
+"query": "auroras boreales en el cielo nocturno",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "es",
+"id": "p05",
+"group": "phrase",
+"query": "una cabaña de madera junto al lago",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "es",
+"id": "p06",
+"group": "phrase",
+"query": "dentro de una iglesia",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "es",
+"id": "p07",
+"group": "phrase",
+"query": "esquiando en un bosque nevado",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "es",
+"id": "p08",
+"group": "phrase",
+"query": "niños jugando al hockey sobre hielo",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "es",
+"id": "p09",
+"group": "phrase",
+"query": "los novios en su boda",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "es",
+"id": "p10",
+"group": "phrase",
+"query": "árboles con colores de otoño",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "es",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 rojo",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "es",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 antiguo",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "es",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 en la carretera",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "es",
+"id": "p06t",
+"group": "typo",
+"query": "dentro de una iglessia",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "es",
+"id": "p09t",
+"group": "typo",
+"query": "los noviso en su boda",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "es",
+"id": "b11t",
+"group": "typo",
+"query": "monttañas",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "es",
+"id": "b01t",
+"group": "typo",
+"query": "prro en la playa",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "es",
+"id": "p07t",
+"group": "typo",
+"query": "esqiando en un bosque nevado",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "es",
+"id": "p01t",
+"group": "typo",
+"query": "un perro juagndo en la nieve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "es",
+"id": "b05t",
+"group": "typo",
+"query": "veleero",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "es",
+"id": "b06t",
+"group": "typo",
+"query": "avvión",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "es",
+"id": "p03t",
+"group": "typo",
+"query": "el sol poniénodse sobre un lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "es",
+"id": "b07t",
+"group": "typo",
+"query": "autboús",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "pt",
+"id": "b01",
+"group": "basic",
+"query": "cão na praia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "pt",
+"id": "b02",
+"group": "basic",
+"query": "vaca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "pt",
+"id": "b03",
+"group": "basic",
+"query": "trator",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "pt",
+"id": "b04",
+"group": "basic",
+"query": "mota",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "pt",
+"id": "b05",
+"group": "basic",
+"query": "veleiro",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "pt",
+"id": "b06",
+"group": "basic",
+"query": "avião",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "pt",
+"id": "b07",
+"group": "basic",
+"query": "autocarro",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "pt",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "pt",
+"id": "b09",
+"group": "basic",
+"query": "fogueira",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "pt",
+"id": "b10",
+"group": "basic",
+"query": "arco-íris",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "pt",
+"id": "b11",
+"group": "basic",
+"query": "montanhas",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "pt",
+"id": "b12",
+"group": "basic",
+"query": "ramo de flores",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "pt",
+"id": "b13",
+"group": "basic",
+"query": "hambúrguer",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "pt",
+"id": "b14",
+"group": "basic",
+"query": "bolo de aniversário",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "pt",
+"id": "b15",
+"group": "basic",
+"query": "gelado",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "pt",
+"id": "b16",
+"group": "basic",
+"query": "árvore de natal",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "pt",
+"id": "p01",
+"group": "phrase",
+"query": "um cão a brincar na neve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "pt",
+"id": "p02",
+"group": "phrase",
+"query": "vacas a pastar num prado",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "pt",
+"id": "p03",
+"group": "phrase",
+"query": "o sol a pôr-se sobre um lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "pt",
+"id": "p04",
+"group": "phrase",
+"query": "auroras boreais no céu noturno",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "pt",
+"id": "p05",
+"group": "phrase",
+"query": "uma cabana de madeira junto ao lago",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "pt",
+"id": "p06",
+"group": "phrase",
+"query": "dentro de uma igreja",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "pt",
+"id": "p07",
+"group": "phrase",
+"query": "a esquiar numa floresta com neve",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "pt",
+"id": "p08",
+"group": "phrase",
+"query": "crianças a jogar hóquei no gelo",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "pt",
+"id": "p09",
+"group": "phrase",
+"query": "noiva e noivo no casamento",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "pt",
+"id": "p10",
+"group": "phrase",
+"query": "árvores com cores de outono",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "pt",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 vermelho",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "pt",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 antigo",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "pt",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na estrada",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "pt",
+"id": "p04t",
+"group": "typo",
+"query": "auroas boreais no céu noturno",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "pt",
+"id": "p03t",
+"group": "typo",
+"query": "o sol a pôr-se sbre um lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "pt",
+"id": "b09t",
+"group": "typo",
+"query": "foueira",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "pt",
+"id": "b01t",
+"group": "typo",
+"query": "cão na prraia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "pt",
+"id": "p07t",
+"group": "typo",
+"query": "a esquiar numa flresta com neve",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "pt",
+"id": "p05t",
+"group": "typo",
+"query": "uma cabana de maeira junto ao lago",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "pt",
+"id": "b03t",
+"group": "typo",
+"query": "trrator",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "pt",
+"id": "p09t",
+"group": "typo",
+"query": "noiva e noivo no casamennto",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "pt",
+"id": "p10t",
+"group": "typo",
+"query": "árvorees com cores de outono",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "pt",
+"id": "b13t",
+"group": "typo",
+"query": "hambúrgure",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "it",
+"id": "b01",
+"group": "basic",
+"query": "cane sulla spiaggia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "it",
+"id": "b02",
+"group": "basic",
+"query": "mucca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "it",
+"id": "b03",
+"group": "basic",
+"query": "trattore",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "it",
+"id": "b04",
+"group": "basic",
+"query": "moto",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "it",
+"id": "b05",
+"group": "basic",
+"query": "barca a vela",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "it",
+"id": "b06",
+"group": "basic",
+"query": "aereo",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "it",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "it",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "it",
+"id": "b09",
+"group": "basic",
+"query": "falò",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "it",
+"id": "b10",
+"group": "basic",
+"query": "arcobaleno",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "it",
+"id": "b11",
+"group": "basic",
+"query": "montagne",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "it",
+"id": "b12",
+"group": "basic",
+"query": "mazzo di fiori",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "it",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "it",
+"id": "b14",
+"group": "basic",
+"query": "torta di compleanno",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "it",
+"id": "b15",
+"group": "basic",
+"query": "gelato",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "it",
+"id": "b16",
+"group": "basic",
+"query": "albero di natale",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "it",
+"id": "p01",
+"group": "phrase",
+"query": "un cane che gioca nella neve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "it",
+"id": "p02",
+"group": "phrase",
+"query": "mucche che pascolano in un prato",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "it",
+"id": "p03",
+"group": "phrase",
+"query": "il sole che tramonta su un lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "it",
+"id": "p04",
+"group": "phrase",
+"query": "aurora boreale nel cielo notturno",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "it",
+"id": "p05",
+"group": "phrase",
+"query": "una baita di legno sul lago",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "it",
+"id": "p06",
+"group": "phrase",
+"query": "all'interno di una chiesa",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "it",
+"id": "p07",
+"group": "phrase",
+"query": "sciare in un bosco innevato",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "it",
+"id": "p08",
+"group": "phrase",
+"query": "bambini che giocano a hockey su ghiaccio",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "it",
+"id": "p09",
+"group": "phrase",
+"query": "sposa e sposo al loro matrimonio",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "it",
+"id": "p10",
+"group": "phrase",
+"query": "alberi con i colori dell'autunno",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "it",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 rossa",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "it",
+"id": "m02",
+"group": "model",
+"query": "vecchia volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "it",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 sulla strada",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "it",
+"id": "b10t",
+"group": "typo",
+"query": "arcobalneo",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "it",
+"id": "p01t",
+"group": "typo",
+"query": "un cane che goica nella neve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "it",
+"id": "b13t",
+"group": "typo",
+"query": "hambugrer",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "it",
+"id": "b06t",
+"group": "typo",
+"query": "areeo",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "it",
+"id": "p03t",
+"group": "typo",
+"query": "il sole che trmonta su un lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "it",
+"id": "p08t",
+"group": "typo",
+"query": "bambini che giocano a hockey su ghiacio",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "it",
+"id": "b14t",
+"group": "typo",
+"query": "torta di compleano",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "it",
+"id": "b11t",
+"group": "typo",
+"query": "montange",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "it",
+"id": "b02t",
+"group": "typo",
+"query": "muca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "it",
+"id": "b01t",
+"group": "typo",
+"query": "cane sulla spiagia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ro",
+"id": "b01",
+"group": "basic",
+"query": "câine pe plajă",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ro",
+"id": "b02",
+"group": "basic",
+"query": "vacă",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ro",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ro",
+"id": "b04",
+"group": "basic",
+"query": "motocicletă",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ro",
+"id": "b05",
+"group": "basic",
+"query": "velier",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "ro",
+"id": "b06",
+"group": "basic",
+"query": "avion",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ro",
+"id": "b07",
+"group": "basic",
+"query": "autobuz",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "ro",
+"id": "b08",
+"group": "basic",
+"query": "saună",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ro",
+"id": "b09",
+"group": "basic",
+"query": "foc de tabără",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ro",
+"id": "b10",
+"group": "basic",
+"query": "curcubeu",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "ro",
+"id": "b11",
+"group": "basic",
+"query": "munți",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "ro",
+"id": "b12",
+"group": "basic",
+"query": "buchet de flori",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "ro",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "ro",
+"id": "b14",
+"group": "basic",
+"query": "tort aniversar",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ro",
+"id": "b15",
+"group": "basic",
+"query": "înghețată",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "ro",
+"id": "b16",
+"group": "basic",
+"query": "brad de crăciun",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ro",
+"id": "p01",
+"group": "phrase",
+"query": "un câine care se joacă în zăpadă",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ro",
+"id": "p02",
+"group": "phrase",
+"query": "vaci care pasc pe o pajiște",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ro",
+"id": "p03",
+"group": "phrase",
+"query": "soarele apune deasupra unui lac",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "ro",
+"id": "p04",
+"group": "phrase",
+"query": "aurora boreală pe cerul nopții",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ro",
+"id": "p05",
+"group": "phrase",
+"query": "o cabană de lemn lângă lac",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ro",
+"id": "p06",
+"group": "phrase",
+"query": "în interiorul unei biserici",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ro",
+"id": "p07",
+"group": "phrase",
+"query": "schi într-o pădure înzăpezită",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "ro",
+"id": "p08",
+"group": "phrase",
+"query": "copii care joacă hochei pe gheață",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ro",
+"id": "p09",
+"group": "phrase",
+"query": "mireasa și mirele la nunta lor",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ro",
+"id": "p10",
+"group": "phrase",
+"query": "copaci în culorile toamnei",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "ro",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 roșu",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "ro",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 vechi",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "ro",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 pe drum",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "ro",
+"id": "p08t",
+"group": "typo",
+"query": "copii care joacă hohei pe gheață",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ro",
+"id": "b04t",
+"group": "typo",
+"query": "mtocicletă",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ro",
+"id": "p09t",
+"group": "typo",
+"query": "mieasa și mirele la nunta lor",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ro",
+"id": "b06t",
+"group": "typo",
+"query": "avino",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ro",
+"id": "b11t",
+"group": "typo",
+"query": "munțți",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "ro",
+"id": "p04t",
+"group": "typo",
+"query": "aurora boreaă pe cerul nopții",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ro",
+"id": "b03t",
+"group": "typo",
+"query": "tractro",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ro",
+"id": "b16t",
+"group": "typo",
+"query": "brad de crăăciun",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ro",
+"id": "b09t",
+"group": "typo",
+"query": "foc de tabăăr",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ro",
+"id": "p01t",
+"group": "typo",
+"query": "un câine care se joacă în zăpaă",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ca",
+"id": "b01",
+"group": "basic",
+"query": "gos a la platja",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ca",
+"id": "b02",
+"group": "basic",
+"query": "vaca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ca",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ca",
+"id": "b04",
+"group": "basic",
+"query": "moto",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ca",
+"id": "b05",
+"group": "basic",
+"query": "veler",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "ca",
+"id": "b06",
+"group": "basic",
+"query": "avió",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ca",
+"id": "b07",
+"group": "basic",
+"query": "autobús",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "ca",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ca",
+"id": "b09",
+"group": "basic",
+"query": "foguera",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ca",
+"id": "b10",
+"group": "basic",
+"query": "arc de Sant Martí",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "ca",
+"id": "b11",
+"group": "basic",
+"query": "muntanyes",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "ca",
+"id": "b12",
+"group": "basic",
+"query": "ram de flors",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "ca",
+"id": "b13",
+"group": "basic",
+"query": "hamburguesa",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "ca",
+"id": "b14",
+"group": "basic",
+"query": "pastís d'aniversari",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ca",
+"id": "b15",
+"group": "basic",
+"query": "gelat",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "ca",
+"id": "b16",
+"group": "basic",
+"query": "arbre de nadal",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ca",
+"id": "p01",
+"group": "phrase",
+"query": "un gos jugant a la neu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ca",
+"id": "p02",
+"group": "phrase",
+"query": "vaques pasturant en un prat",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ca",
+"id": "p03",
+"group": "phrase",
+"query": "el sol que es pon sobre un llac",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "ca",
+"id": "p04",
+"group": "phrase",
+"query": "aurores boreals al cel nocturn",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ca",
+"id": "p05",
+"group": "phrase",
+"query": "una cabana de fusta vora el llac",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ca",
+"id": "p06",
+"group": "phrase",
+"query": "dins d'una església",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ca",
+"id": "p07",
+"group": "phrase",
+"query": "esquiant en un bosc nevat",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "ca",
+"id": "p08",
+"group": "phrase",
+"query": "nens jugant a hoquei sobre gel",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ca",
+"id": "p09",
+"group": "phrase",
+"query": "els nuvis al seu casament",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ca",
+"id": "p10",
+"group": "phrase",
+"query": "arbres amb colors de tardor",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "ca",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 vermell",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "ca",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 antic",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "ca",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 a la carretera",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "ca",
+"id": "p04t",
+"group": "typo",
+"query": "auroes boreals al cel nocturn",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ca",
+"id": "b13t",
+"group": "typo",
+"query": "hamburguuesa",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "ca",
+"id": "p06t",
+"group": "typo",
+"query": "dins d'una esgésia",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ca",
+"id": "p08t",
+"group": "typo",
+"query": "nens jgant a hoquei sobre gel",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ca",
+"id": "p09t",
+"group": "typo",
+"query": "els nuvis al seu caament",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ca",
+"id": "p05t",
+"group": "typo",
+"query": "una cabaana de fusta vora el llac",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ca",
+"id": "b03t",
+"group": "typo",
+"query": "tracctor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ca",
+"id": "p02t",
+"group": "typo",
+"query": "vaques pasturrant en un prat",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ca",
+"id": "b16t",
+"group": "typo",
+"query": "arbbre de nadal",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ca",
+"id": "b15t",
+"group": "typo",
+"query": "gelta",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "gl",
+"id": "b01",
+"group": "basic",
+"query": "can na praia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "gl",
+"id": "b02",
+"group": "basic",
+"query": "vaca",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "gl",
+"id": "b03",
+"group": "basic",
+"query": "tractor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "gl",
+"id": "b04",
+"group": "basic",
+"query": "moto",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "gl",
+"id": "b05",
+"group": "basic",
+"query": "veleiro",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "gl",
+"id": "b06",
+"group": "basic",
+"query": "avión",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "gl",
+"id": "b07",
+"group": "basic",
+"query": "autobús",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "gl",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "gl",
+"id": "b09",
+"group": "basic",
+"query": "fogueira",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "gl",
+"id": "b10",
+"group": "basic",
+"query": "arco da vella",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "gl",
+"id": "b11",
+"group": "basic",
+"query": "montañas",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "gl",
+"id": "b12",
+"group": "basic",
+"query": "ramo de flores",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "gl",
+"id": "b13",
+"group": "basic",
+"query": "hamburguesa",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "gl",
+"id": "b14",
+"group": "basic",
+"query": "torta de aniversario",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "gl",
+"id": "b15",
+"group": "basic",
+"query": "xeado",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "gl",
+"id": "b16",
+"group": "basic",
+"query": "árbore de nadal",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "gl",
+"id": "p01",
+"group": "phrase",
+"query": "un can xogando na neve",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "gl",
+"id": "p02",
+"group": "phrase",
+"query": "vacas pacendo nun prado",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "gl",
+"id": "p03",
+"group": "phrase",
+"query": "o sol pondo sobre un lago",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "gl",
+"id": "p04",
+"group": "phrase",
+"query": "auroras boreais no ceo nocturno",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "gl",
+"id": "p05",
+"group": "phrase",
+"query": "unha cabana de madeira á beira do lago",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "gl",
+"id": "p06",
+"group": "phrase",
+"query": "dentro dunha igrexa",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "gl",
+"id": "p07",
+"group": "phrase",
+"query": "esquiando nun bosque nevado",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "gl",
+"id": "p08",
+"group": "phrase",
+"query": "nenos xogando ao hóckey sobre xeo",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "gl",
+"id": "p09",
+"group": "phrase",
+"query": "os noivos na súa voda",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "gl",
+"id": "p10",
+"group": "phrase",
+"query": "árbores con cores de outono",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "gl",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 vermello",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "gl",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 vello",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "gl",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na estrada",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "gl",
+"id": "b14t",
+"group": "typo",
+"query": "torta de aniveersario",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "gl",
+"id": "b01t",
+"group": "typo",
+"query": "can na praiia",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "gl",
+"id": "b10t",
+"group": "typo",
+"query": "arco da veella",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "gl",
+"id": "b03t",
+"group": "typo",
+"query": "trcator",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "gl",
+"id": "p02t",
+"group": "typo",
+"query": "vacas paacendo nun prado",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "gl",
+"id": "b15t",
+"group": "typo",
+"query": "xeaado",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "gl",
+"id": "b06t",
+"group": "typo",
+"query": "aivón",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "gl",
+"id": "b11t",
+"group": "typo",
+"query": "monatñas",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "gl",
+"id": "b05t",
+"group": "typo",
+"query": "veeliro",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "gl",
+"id": "p10t",
+"group": "typo",
+"query": "árborres con cores de outono",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "eu",
+"id": "b01",
+"group": "basic",
+"query": "txakurra hondartzan",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "eu",
+"id": "b02",
+"group": "basic",
+"query": "behia",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "eu",
+"id": "b03",
+"group": "basic",
+"query": "traktorea",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "eu",
+"id": "b04",
+"group": "basic",
+"query": "motozikleta",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "eu",
+"id": "b05",
+"group": "basic",
+"query": "belaontzia",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "eu",
+"id": "b06",
+"group": "basic",
+"query": "hegazkina",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "eu",
+"id": "b07",
+"group": "basic",
+"query": "autobusa",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "eu",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "eu",
+"id": "b09",
+"group": "basic",
+"query": "su handia",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "eu",
+"id": "b10",
+"group": "basic",
+"query": "ortzadarra",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "eu",
+"id": "b11",
+"group": "basic",
+"query": "mendiak",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "eu",
+"id": "b12",
+"group": "basic",
+"query": "lore sorta",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "eu",
+"id": "b13",
+"group": "basic",
+"query": "hanburgesa",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "eu",
+"id": "b14",
+"group": "basic",
+"query": "urtebetetze tarta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "eu",
+"id": "b15",
+"group": "basic",
+"query": "izozkia",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "eu",
+"id": "b16",
+"group": "basic",
+"query": "gabonetako zuhaitza",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "eu",
+"id": "p01",
+"group": "phrase",
+"query": "txakur bat elurretan jolasten",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "eu",
+"id": "p02",
+"group": "phrase",
+"query": "behiak larre batean bazkatzen",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "eu",
+"id": "p03",
+"group": "phrase",
+"query": "eguzkia aintzira baten gainean sartzen",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "eu",
+"id": "p04",
+"group": "phrase",
+"query": "iparraldeko argiak gaueko zeruan",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "eu",
+"id": "p05",
+"group": "phrase",
+"query": "egurrezko txabola bat aintziraren ondoan",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "eu",
+"id": "p06",
+"group": "phrase",
+"query": "eliza baten barruan",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "eu",
+"id": "p07",
+"group": "phrase",
+"query": "eskian elurtutako baso batean",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "eu",
+"id": "p08",
+"group": "phrase",
+"query": "haurrak izotz hockeyan jolasten",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "eu",
+"id": "p09",
+"group": "phrase",
+"query": "emaztegaia eta senargaia beren ezkontzan",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "eu",
+"id": "p10",
+"group": "phrase",
+"query": "zuhaitzak udazkeneko koloreekin",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "eu",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 gorria",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "eu",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 zaharra",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "eu",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 errepidean",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "eu",
+"id": "b08t",
+"group": "typo",
+"query": "saua",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "eu",
+"id": "p06t",
+"group": "typo",
+"query": "eliza baten baarruan",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "eu",
+"id": "b01t",
+"group": "typo",
+"query": "txakurra hondatzan",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "eu",
+"id": "b06t",
+"group": "typo",
+"query": "hegazina",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "eu",
+"id": "b07t",
+"group": "typo",
+"query": "auobusa",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "eu",
+"id": "b14t",
+"group": "typo",
+"query": "urtebeettze tarta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "eu",
+"id": "p05t",
+"group": "typo",
+"query": "egurrezko txabola bat ainntziraren ondoan",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "eu",
+"id": "b11t",
+"group": "typo",
+"query": "menndiak",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "eu",
+"id": "b15t",
+"group": "typo",
+"query": "izozkiia",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "eu",
+"id": "b04t",
+"group": "typo",
+"query": "motoziklea",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ga",
+"id": "b01",
+"group": "basic",
+"query": "madra ar an trá",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ga",
+"id": "b02",
+"group": "basic",
+"query": "bó",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ga",
+"id": "b03",
+"group": "basic",
+"query": "tarracóir",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ga",
+"id": "b04",
+"group": "basic",
+"query": "gluaisrothar",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ga",
+"id": "b05",
+"group": "basic",
+"query": "bád seoil",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "ga",
+"id": "b06",
+"group": "basic",
+"query": "eitleán",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ga",
+"id": "b07",
+"group": "basic",
+"query": "bus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "ga",
+"id": "b08",
+"group": "basic",
+"query": "sabhna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ga",
+"id": "b09",
+"group": "basic",
+"query": "tine chnámh",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ga",
+"id": "b10",
+"group": "basic",
+"query": "tuar ceatha",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "ga",
+"id": "b11",
+"group": "basic",
+"query": "sléibhte",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "ga",
+"id": "b12",
+"group": "basic",
+"query": "crobhaing bláthanna",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "ga",
+"id": "b13",
+"group": "basic",
+"query": "burgar",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "ga",
+"id": "b14",
+"group": "basic",
+"query": "cáca breithlae",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ga",
+"id": "b15",
+"group": "basic",
+"query": "uachtar reoite",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "ga",
+"id": "b16",
+"group": "basic",
+"query": "crann nollag",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ga",
+"id": "p01",
+"group": "phrase",
+"query": "madra ag súgradh sa sneachta",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ga",
+"id": "p02",
+"group": "phrase",
+"query": "ba ag innilt i móinéar",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ga",
+"id": "p03",
+"group": "phrase",
+"query": "an ghrian ag dul faoi os cionn locha",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "ga",
+"id": "p04",
+"group": "phrase",
+"query": "na saighneáin sa spéir san oíche",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ga",
+"id": "p05",
+"group": "phrase",
+"query": "bothán adhmaid cois locha",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ga",
+"id": "p06",
+"group": "phrase",
+"query": "taobh istigh d'eaglais",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ga",
+"id": "p07",
+"group": "phrase",
+"query": "ag sciáil i bhforaois shneachtúil",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "ga",
+"id": "p08",
+"group": "phrase",
+"query": "páistí ag imirt haca oighir",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ga",
+"id": "p09",
+"group": "phrase",
+"query": "brídeog agus grúm ag a bpósadh",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ga",
+"id": "p10",
+"group": "phrase",
+"query": "crainn i ndathanna an fhómhair",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "ga",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 dearg",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "ga",
+"id": "m02",
+"group": "model",
+"query": "sean volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "ga",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 ar an mbóthar",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "ga",
+"id": "b15t",
+"group": "typo",
+"query": "uachttar reoite",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "ga",
+"id": "b03t",
+"group": "typo",
+"query": "tarrcaóir",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ga",
+"id": "b14t",
+"group": "typo",
+"query": "cáca breitlhae",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ga",
+"id": "b09t",
+"group": "typo",
+"query": "tine chnáhm",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ga",
+"id": "p04t",
+"group": "typo",
+"query": "na saighnáin sa spéir san oíche",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ga",
+"id": "b01t",
+"group": "typo",
+"query": "maadra ar an trá",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ga",
+"id": "b08t",
+"group": "typo",
+"query": "sabnha",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ga",
+"id": "b06t",
+"group": "typo",
+"query": "eitlen",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ga",
+"id": "p03t",
+"group": "typo",
+"query": "an ghrrian ag dul faoi os cionn locha",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "ga",
+"id": "p01t",
+"group": "typo",
+"query": "madra ag súgradh sa sneachtta",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "mt",
+"id": "b01",
+"group": "basic",
+"query": "kelb fuq il-bajja",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "mt",
+"id": "b02",
+"group": "basic",
+"query": "baqra",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mt",
+"id": "b03",
+"group": "basic",
+"query": "trattur",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "mt",
+"id": "b04",
+"group": "basic",
+"query": "mutur",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "mt",
+"id": "b05",
+"group": "basic",
+"query": "dgħajsa bil-qlugħ",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "mt",
+"id": "b06",
+"group": "basic",
+"query": "ajruplan",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "mt",
+"id": "b07",
+"group": "basic",
+"query": "karozza tal-linja",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "mt",
+"id": "b08",
+"group": "basic",
+"query": "sawna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "mt",
+"id": "b09",
+"group": "basic",
+"query": "nar kbir",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "mt",
+"id": "b10",
+"group": "basic",
+"query": "qawsalla",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "mt",
+"id": "b11",
+"group": "basic",
+"query": "muntanji",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "mt",
+"id": "b12",
+"group": "basic",
+"query": "bukkett fjuri",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "mt",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "mt",
+"id": "b14",
+"group": "basic",
+"query": "kejk tal-għeluq snin",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "mt",
+"id": "b15",
+"group": "basic",
+"query": "ġelat",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "mt",
+"id": "b16",
+"group": "basic",
+"query": "siġra tal-milied",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "mt",
+"id": "p01",
+"group": "phrase",
+"query": "kelb jilgħab fis-silġ",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "mt",
+"id": "p02",
+"group": "phrase",
+"query": "baqar jirgħu f'mergħa",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mt",
+"id": "p03",
+"group": "phrase",
+"query": "ix-xemx tinżel fuq lag",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "mt",
+"id": "p04",
+"group": "phrase",
+"query": "dawl tat-tramuntana fis-sema tal-lejl",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "mt",
+"id": "p05",
+"group": "phrase",
+"query": "kabina tal-injam ħdejn il-lag",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "mt",
+"id": "p06",
+"group": "phrase",
+"query": "ġewwa knisja",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "mt",
+"id": "p07",
+"group": "phrase",
+"query": "skiing f'foresta miksija bis-silġ",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "mt",
+"id": "p08",
+"group": "phrase",
+"query": "tfal jilagħbu hockey fuq is-silġ",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "mt",
+"id": "p09",
+"group": "phrase",
+"query": "l-għarusa u l-għarus fit-tieġ tagħhom",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "mt",
+"id": "p10",
+"group": "phrase",
+"query": "siġar bil-kuluri tal-ħarifa",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "mt",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 aħmar",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "mt",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 qadim",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "mt",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 fit-triq",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "mt",
+"id": "b04t",
+"group": "typo",
+"query": "mutru",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "mt",
+"id": "p08t",
+"group": "typo",
+"query": "tfal jliagħbu hockey fuq is-silġ",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "mt",
+"id": "p03t",
+"group": "typo",
+"query": "ix-xemx tineżl fuq lag",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "mt",
+"id": "p09t",
+"group": "typo",
+"query": "l-għaursa u l-għarus fit-tieġ tagħhom",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "mt",
+"id": "p05t",
+"group": "typo",
+"query": "kabia tal-injam ħdejn il-lag",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "mt",
+"id": "b15t",
+"group": "typo",
+"query": "ġlat",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "mt",
+"id": "p07t",
+"group": "typo",
+"query": "skiing f'fresta miksija bis-silġ",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "mt",
+"id": "b10t",
+"group": "typo",
+"query": "qwsalla",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "mt",
+"id": "b16t",
+"group": "typo",
+"query": "siġra tal-mileid",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "mt",
+"id": "b11t",
+"group": "typo",
+"query": "muntannji",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "et",
+"id": "b01",
+"group": "basic",
+"query": "koer rannal",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "et",
+"id": "b02",
+"group": "basic",
+"query": "lehm",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "et",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "et",
+"id": "b04",
+"group": "basic",
+"query": "mootorratas",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "et",
+"id": "b05",
+"group": "basic",
+"query": "purjekas",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "et",
+"id": "b06",
+"group": "basic",
+"query": "lennuk",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "et",
+"id": "b07",
+"group": "basic",
+"query": "buss",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "et",
+"id": "b08",
+"group": "basic",
+"query": "saun",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "et",
+"id": "b09",
+"group": "basic",
+"query": "lõke",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "et",
+"id": "b10",
+"group": "basic",
+"query": "vikerkaar",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "et",
+"id": "b11",
+"group": "basic",
+"query": "mäed",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "et",
+"id": "b12",
+"group": "basic",
+"query": "lillekimp",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "et",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "et",
+"id": "b14",
+"group": "basic",
+"query": "sünnipäevatort",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "et",
+"id": "b15",
+"group": "basic",
+"query": "jäätis",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "et",
+"id": "b16",
+"group": "basic",
+"query": "jõulukuusk",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "et",
+"id": "p01",
+"group": "phrase",
+"query": "koer mängib lumes",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "et",
+"id": "p02",
+"group": "phrase",
+"query": "lehmad söövad karjamaal",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "et",
+"id": "p03",
+"group": "phrase",
+"query": "päike loojub järve kohal",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "et",
+"id": "p04",
+"group": "phrase",
+"query": "virmalised öötaevas",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "et",
+"id": "p05",
+"group": "phrase",
+"query": "puust onn järve ääres",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "et",
+"id": "p06",
+"group": "phrase",
+"query": "kiriku sees",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "et",
+"id": "p07",
+"group": "phrase",
+"query": "suusatamine lumises metsas",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "et",
+"id": "p08",
+"group": "phrase",
+"query": "lapsed mängivad jäähokit",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "et",
+"id": "p09",
+"group": "phrase",
+"query": "pruut ja peigmees oma pulmas",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "et",
+"id": "p10",
+"group": "phrase",
+"query": "puud sügisvärvides",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "et",
+"id": "m01",
+"group": "model",
+"query": "punane ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "et",
+"id": "m02",
+"group": "model",
+"query": "vana volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "et",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 teel",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "et",
+"id": "p02t",
+"group": "typo",
+"query": "lehmad söövad karamaal",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "et",
+"id": "b15t",
+"group": "typo",
+"query": "jääis",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "et",
+"id": "b04t",
+"group": "typo",
+"query": "motoorratas",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "et",
+"id": "b13t",
+"group": "typo",
+"query": "hambrger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "et",
+"id": "b01t",
+"group": "typo",
+"query": "koer rannnal",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "et",
+"id": "p05t",
+"group": "typo",
+"query": "puuust onn järve ääres",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "et",
+"id": "p07t",
+"group": "typo",
+"query": "susatamine lumises metsas",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "et",
+"id": "b10t",
+"group": "typo",
+"query": "vikkerkaar",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "et",
+"id": "p04t",
+"group": "typo",
+"query": "viralised öötaevas",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "et",
+"id": "b12t",
+"group": "typo",
+"query": "llilekimp",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "lv",
+"id": "b01",
+"group": "basic",
+"query": "suns pludmalē",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "lv",
+"id": "b02",
+"group": "basic",
+"query": "govs",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lv",
+"id": "b03",
+"group": "basic",
+"query": "traktors",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "lv",
+"id": "b04",
+"group": "basic",
+"query": "motocikls",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "lv",
+"id": "b05",
+"group": "basic",
+"query": "burulaiva",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "lv",
+"id": "b06",
+"group": "basic",
+"query": "lidmašīna",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "lv",
+"id": "b07",
+"group": "basic",
+"query": "autobuss",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "lv",
+"id": "b08",
+"group": "basic",
+"query": "pirts",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lv",
+"id": "b09",
+"group": "basic",
+"query": "ugunskurs",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "lv",
+"id": "b10",
+"group": "basic",
+"query": "varavīksne",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "lv",
+"id": "b11",
+"group": "basic",
+"query": "kalni",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "lv",
+"id": "b12",
+"group": "basic",
+"query": "ziedu pušķis",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "lv",
+"id": "b13",
+"group": "basic",
+"query": "hamburgers",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "lv",
+"id": "b14",
+"group": "basic",
+"query": "dzimšanas dienas torte",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "lv",
+"id": "b15",
+"group": "basic",
+"query": "saldējums",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "lv",
+"id": "b16",
+"group": "basic",
+"query": "ziemassvētku eglīte",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "lv",
+"id": "p01",
+"group": "phrase",
+"query": "suns spēlējas sniegā",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "lv",
+"id": "p02",
+"group": "phrase",
+"query": "govis ganās pļavā",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lv",
+"id": "p03",
+"group": "phrase",
+"query": "saule riet pār ezeru",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "lv",
+"id": "p04",
+"group": "phrase",
+"query": "ziemeļblāzma nakts debesīs",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "lv",
+"id": "p05",
+"group": "phrase",
+"query": "koka būda pie ezera",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "lv",
+"id": "p06",
+"group": "phrase",
+"query": "baznīcas iekšpusē",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "lv",
+"id": "p07",
+"group": "phrase",
+"query": "slēpošana sniegotā mežā",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "lv",
+"id": "p08",
+"group": "phrase",
+"query": "bērni spēlē hokeju",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "lv",
+"id": "p09",
+"group": "phrase",
+"query": "līgava un līgavainis savās kāzās",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "lv",
+"id": "p10",
+"group": "phrase",
+"query": "koki rudens krāsās",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "lv",
+"id": "m01",
+"group": "model",
+"query": "sarkans ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "lv",
+"id": "m02",
+"group": "model",
+"query": "vecs volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "lv",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 uz ceļa",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "lv",
+"id": "b09t",
+"group": "typo",
+"query": "ugunskus",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "lv",
+"id": "b08t",
+"group": "typo",
+"query": "prts",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lv",
+"id": "p09t",
+"group": "typo",
+"query": "līgava un līgavaiins savās kāzās",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "lv",
+"id": "p05t",
+"group": "typo",
+"query": "koka būda pie ezzera",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "lv",
+"id": "p08t",
+"group": "typo",
+"query": "bērni spēlē hoeju",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "lv",
+"id": "p01t",
+"group": "typo",
+"query": "suns spēēlējas sniegā",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "lv",
+"id": "b11t",
+"group": "typo",
+"query": "kaalni",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "lv",
+"id": "b14t",
+"group": "typo",
+"query": "dzimmšanas dienas torte",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "lv",
+"id": "b10t",
+"group": "typo",
+"query": "varavīksen",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "lv",
+"id": "b01t",
+"group": "typo",
+"query": "suns pudmalē",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "lt",
+"id": "b01",
+"group": "basic",
+"query": "šuo paplūdimyje",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "lt",
+"id": "b02",
+"group": "basic",
+"query": "karvė",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lt",
+"id": "b03",
+"group": "basic",
+"query": "traktorius",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "lt",
+"id": "b04",
+"group": "basic",
+"query": "motociklas",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "lt",
+"id": "b05",
+"group": "basic",
+"query": "burlaivis",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "lt",
+"id": "b06",
+"group": "basic",
+"query": "lėktuvas",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "lt",
+"id": "b07",
+"group": "basic",
+"query": "autobusas",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "lt",
+"id": "b08",
+"group": "basic",
+"query": "pirtis",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lt",
+"id": "b09",
+"group": "basic",
+"query": "laužas",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "lt",
+"id": "b10",
+"group": "basic",
+"query": "vaivorykštė",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "lt",
+"id": "b11",
+"group": "basic",
+"query": "kalnai",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "lt",
+"id": "b12",
+"group": "basic",
+"query": "gėlių puokštė",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "lt",
+"id": "b13",
+"group": "basic",
+"query": "mėsainis",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "lt",
+"id": "b14",
+"group": "basic",
+"query": "gimtadienio tortas",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "lt",
+"id": "b15",
+"group": "basic",
+"query": "ledai",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "lt",
+"id": "b16",
+"group": "basic",
+"query": "kalėdų eglutė",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "lt",
+"id": "p01",
+"group": "phrase",
+"query": "šuo žaidžia sniege",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "lt",
+"id": "p02",
+"group": "phrase",
+"query": "karvės ganosi pievoje",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "lt",
+"id": "p03",
+"group": "phrase",
+"query": "saulė leidžiasi virš ežero",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "lt",
+"id": "p04",
+"group": "phrase",
+"query": "šiaurės pašvaistė naktiniame danguje",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "lt",
+"id": "p05",
+"group": "phrase",
+"query": "medinė trobelė prie ežero",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "lt",
+"id": "p06",
+"group": "phrase",
+"query": "bažnyčios viduje",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "lt",
+"id": "p07",
+"group": "phrase",
+"query": "slidinėjimas apsnigtame miške",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "lt",
+"id": "p08",
+"group": "phrase",
+"query": "vaikai žaidžia ledo ritulį",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "lt",
+"id": "p09",
+"group": "phrase",
+"query": "nuotaka ir jaunikis savo vestuvėse",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "lt",
+"id": "p10",
+"group": "phrase",
+"query": "medžiai rudens spalvomis",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "lt",
+"id": "m01",
+"group": "model",
+"query": "raudonas ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "lt",
+"id": "m02",
+"group": "model",
+"query": "senas volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "lt",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 kelyje",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "lt",
+"id": "b09t",
+"group": "typo",
+"query": "lauužas",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "lt",
+"id": "b07t",
+"group": "typo",
+"query": "auobusas",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "lt",
+"id": "b12t",
+"group": "typo",
+"query": "gėlių pukštė",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "lt",
+"id": "b01t",
+"group": "typo",
+"query": "šuo paplūidmyje",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "lt",
+"id": "b14t",
+"group": "typo",
+"query": "gitmadienio tortas",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "lt",
+"id": "p04t",
+"group": "typo",
+"query": "šiaurės pašvaistė naktiniae danguje",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "lt",
+"id": "p09t",
+"group": "typo",
+"query": "nuotaka ir jaunikis savo vestuvėsse",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "lt",
+"id": "b08t",
+"group": "typo",
+"query": "prtis",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "lt",
+"id": "b10t",
+"group": "typo",
+"query": "vaivorykšė",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "lt",
+"id": "p06t",
+"group": "typo",
+"query": "bažnčios viduje",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "pl",
+"id": "b01",
+"group": "basic",
+"query": "pies na plaży",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "pl",
+"id": "b02",
+"group": "basic",
+"query": "krowa",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "pl",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "pl",
+"id": "b04",
+"group": "basic",
+"query": "motocykl",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "pl",
+"id": "b05",
+"group": "basic",
+"query": "żaglówka",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "pl",
+"id": "b06",
+"group": "basic",
+"query": "samolot",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "pl",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "pl",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "pl",
+"id": "b09",
+"group": "basic",
+"query": "ognisko",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "pl",
+"id": "b10",
+"group": "basic",
+"query": "tęcza",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "pl",
+"id": "b11",
+"group": "basic",
+"query": "góry",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "pl",
+"id": "b12",
+"group": "basic",
+"query": "bukiet kwiatów",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "pl",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "pl",
+"id": "b14",
+"group": "basic",
+"query": "tort urodzinowy",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "pl",
+"id": "b15",
+"group": "basic",
+"query": "lody",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "pl",
+"id": "b16",
+"group": "basic",
+"query": "choinka",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "pl",
+"id": "p01",
+"group": "phrase",
+"query": "pies bawiący się w śniegu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "pl",
+"id": "p02",
+"group": "phrase",
+"query": "krowy pasące się na łące",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "pl",
+"id": "p03",
+"group": "phrase",
+"query": "słońce zachodzące nad jeziorem",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "pl",
+"id": "p04",
+"group": "phrase",
+"query": "zorza polarna na nocnym niebie",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "pl",
+"id": "p05",
+"group": "phrase",
+"query": "drewniana chatka nad jeziorem",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "pl",
+"id": "p06",
+"group": "phrase",
+"query": "wnętrze kościoła",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "pl",
+"id": "p07",
+"group": "phrase",
+"query": "narciarstwo w zaśnieżonym lesie",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "pl",
+"id": "p08",
+"group": "phrase",
+"query": "dzieci grające w hokeja na lodzie",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "pl",
+"id": "p09",
+"group": "phrase",
+"query": "panna młoda i pan młody na swoim ślubie",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "pl",
+"id": "p10",
+"group": "phrase",
+"query": "drzewa w jesiennych kolorach",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "pl",
+"id": "m01",
+"group": "model",
+"query": "czerwone ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "pl",
+"id": "m02",
+"group": "model",
+"query": "stare volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "pl",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na drodze",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "pl",
+"id": "p05t",
+"group": "typo",
+"query": "dreniana chatka nad jeziorem",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "pl",
+"id": "b14t",
+"group": "typo",
+"query": "tort urodzinoowy",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "pl",
+"id": "b07t",
+"group": "typo",
+"query": "autobuus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "pl",
+"id": "b01t",
+"group": "typo",
+"query": "pies na plżay",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "pl",
+"id": "p09t",
+"group": "typo",
+"query": "panna młoda i pan młody na swoim ślubbie",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "pl",
+"id": "p10t",
+"group": "typo",
+"query": "drzewa w jesinenych kolorach",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "pl",
+"id": "b02t",
+"group": "typo",
+"query": "korwa",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "pl",
+"id": "p03t",
+"group": "typo",
+"query": "słońce zachodązce nad jeziorem",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "pl",
+"id": "p06t",
+"group": "typo",
+"query": "wnętrze koścoiła",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "pl",
+"id": "p04t",
+"group": "typo",
+"query": "zorza polana na nocnym niebie",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "cs",
+"id": "b01",
+"group": "basic",
+"query": "pes na pláži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "cs",
+"id": "b02",
+"group": "basic",
+"query": "kráva",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "cs",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "cs",
+"id": "b04",
+"group": "basic",
+"query": "motorka",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "cs",
+"id": "b05",
+"group": "basic",
+"query": "plachetnice",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "cs",
+"id": "b06",
+"group": "basic",
+"query": "letadlo",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "cs",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "cs",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "cs",
+"id": "b09",
+"group": "basic",
+"query": "táborák",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "cs",
+"id": "b10",
+"group": "basic",
+"query": "duha",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "cs",
+"id": "b11",
+"group": "basic",
+"query": "hory",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "cs",
+"id": "b12",
+"group": "basic",
+"query": "kytice květin",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "cs",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "cs",
+"id": "b14",
+"group": "basic",
+"query": "narozeninový dort",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "cs",
+"id": "b15",
+"group": "basic",
+"query": "zmrzlina",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "cs",
+"id": "b16",
+"group": "basic",
+"query": "vánoční stromeček",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "cs",
+"id": "p01",
+"group": "phrase",
+"query": "pes si hraje ve sněhu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "cs",
+"id": "p02",
+"group": "phrase",
+"query": "krávy se pasou na louce",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "cs",
+"id": "p03",
+"group": "phrase",
+"query": "slunce zapadá nad jezerem",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "cs",
+"id": "p04",
+"group": "phrase",
+"query": "polární záře na noční obloze",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "cs",
+"id": "p05",
+"group": "phrase",
+"query": "dřevěná chata u jezera",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "cs",
+"id": "p06",
+"group": "phrase",
+"query": "uvnitř kostela",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "cs",
+"id": "p07",
+"group": "phrase",
+"query": "lyžování v zasněženém lese",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "cs",
+"id": "p08",
+"group": "phrase",
+"query": "děti hrají lední hokej",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "cs",
+"id": "p09",
+"group": "phrase",
+"query": "nevěsta a ženich na své svatbě",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "cs",
+"id": "p10",
+"group": "phrase",
+"query": "stromy v podzimních barvách",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "cs",
+"id": "m01",
+"group": "model",
+"query": "červené ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "cs",
+"id": "m02",
+"group": "model",
+"query": "staré volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "cs",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na silnici",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "cs",
+"id": "b02t",
+"group": "typo",
+"query": "krva",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "cs",
+"id": "b03t",
+"group": "typo",
+"query": "trakotr",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "cs",
+"id": "b04t",
+"group": "typo",
+"query": "motrka",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "cs",
+"id": "p08t",
+"group": "typo",
+"query": "děti hraí lední hokej",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "cs",
+"id": "b01t",
+"group": "typo",
+"query": "pes na plážži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "cs",
+"id": "b08t",
+"group": "typo",
+"query": "saua",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "cs",
+"id": "p03t",
+"group": "typo",
+"query": "slunce zapadá nad jezeerm",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "cs",
+"id": "p01t",
+"group": "typo",
+"query": "pes si hrraje ve sněhu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "cs",
+"id": "b16t",
+"group": "typo",
+"query": "vánoční stormeček",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "cs",
+"id": "b09t",
+"group": "typo",
+"query": "tábork",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sk",
+"id": "b01",
+"group": "basic",
+"query": "pes na pláži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sk",
+"id": "b02",
+"group": "basic",
+"query": "krava",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sk",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sk",
+"id": "b04",
+"group": "basic",
+"query": "motorka",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sk",
+"id": "b05",
+"group": "basic",
+"query": "plachetnica",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sk",
+"id": "b06",
+"group": "basic",
+"query": "lietadlo",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sk",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sk",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sk",
+"id": "b09",
+"group": "basic",
+"query": "táborák",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sk",
+"id": "b10",
+"group": "basic",
+"query": "dúha",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sk",
+"id": "b11",
+"group": "basic",
+"query": "hory",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "sk",
+"id": "b12",
+"group": "basic",
+"query": "kytica kvetov",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sk",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sk",
+"id": "b14",
+"group": "basic",
+"query": "narodeninová torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sk",
+"id": "b15",
+"group": "basic",
+"query": "zmrzlina",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sk",
+"id": "b16",
+"group": "basic",
+"query": "vianočný stromček",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sk",
+"id": "p01",
+"group": "phrase",
+"query": "pes sa hrá v snehu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sk",
+"id": "p02",
+"group": "phrase",
+"query": "kravy sa pasú na lúke",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sk",
+"id": "p03",
+"group": "phrase",
+"query": "slnko zapadá nad jazerom",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sk",
+"id": "p04",
+"group": "phrase",
+"query": "polárna žiara na nočnej oblohe",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sk",
+"id": "p05",
+"group": "phrase",
+"query": "drevená chata pri jazere",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sk",
+"id": "p06",
+"group": "phrase",
+"query": "vnútri kostola",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sk",
+"id": "p07",
+"group": "phrase",
+"query": "lyžovanie v zasneženom lese",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sk",
+"id": "p08",
+"group": "phrase",
+"query": "deti hrajú hokej",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sk",
+"id": "p09",
+"group": "phrase",
+"query": "nevesta a ženích na svojej svadbe",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sk",
+"id": "p10",
+"group": "phrase",
+"query": "stromy v jesenných farbách",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sk",
+"id": "m01",
+"group": "model",
+"query": "červené ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "sk",
+"id": "m02",
+"group": "model",
+"query": "staré volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "sk",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na ceste",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "sk",
+"id": "p06t",
+"group": "typo",
+"query": "vnútri kosotla",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sk",
+"id": "p10t",
+"group": "typo",
+"query": "stromy v jesennných farbách",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sk",
+"id": "p07t",
+"group": "typo",
+"query": "lyžovanie v zasnežennom lese",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sk",
+"id": "p08t",
+"group": "typo",
+"query": "deti hrjaú hokej",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sk",
+"id": "b14t",
+"group": "typo",
+"query": "narodninová torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sk",
+"id": "b08t",
+"group": "typo",
+"query": "saunna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sk",
+"id": "p04t",
+"group": "typo",
+"query": "polána žiara na nočnej oblohe",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sk",
+"id": "b09t",
+"group": "typo",
+"query": "tbáorák",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sk",
+"id": "p02t",
+"group": "typo",
+"query": "kravvy sa pasú na lúke",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sk",
+"id": "p05t",
+"group": "typo",
+"query": "drevneá chata pri jazere",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "hu",
+"id": "b01",
+"group": "basic",
+"query": "kutya a tengerparton",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "hu",
+"id": "b02",
+"group": "basic",
+"query": "tehén",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "hu",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "hu",
+"id": "b04",
+"group": "basic",
+"query": "motor",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "hu",
+"id": "b05",
+"group": "basic",
+"query": "vitorlás",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "hu",
+"id": "b06",
+"group": "basic",
+"query": "repülőgép",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "hu",
+"id": "b07",
+"group": "basic",
+"query": "busz",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "hu",
+"id": "b08",
+"group": "basic",
+"query": "szauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "hu",
+"id": "b09",
+"group": "basic",
+"query": "tábortűz",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "hu",
+"id": "b10",
+"group": "basic",
+"query": "szivárvány",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "hu",
+"id": "b11",
+"group": "basic",
+"query": "hegyek",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "hu",
+"id": "b12",
+"group": "basic",
+"query": "virágcsokor",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "hu",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "hu",
+"id": "b14",
+"group": "basic",
+"query": "születésnapi torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "hu",
+"id": "b15",
+"group": "basic",
+"query": "fagylalt",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "hu",
+"id": "b16",
+"group": "basic",
+"query": "karácsonyfa",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "hu",
+"id": "p01",
+"group": "phrase",
+"query": "egy kutya játszik a hóban",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "hu",
+"id": "p02",
+"group": "phrase",
+"query": "tehenek legelnek a réten",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "hu",
+"id": "p03",
+"group": "phrase",
+"query": "a nap lemegy egy tó felett",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "hu",
+"id": "p04",
+"group": "phrase",
+"query": "sarki fény az éjszakai égen",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "hu",
+"id": "p05",
+"group": "phrase",
+"query": "faház a tó partján",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "hu",
+"id": "p06",
+"group": "phrase",
+"query": "egy templom belsejében",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "hu",
+"id": "p07",
+"group": "phrase",
+"query": "síelés egy havas erdőben",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "hu",
+"id": "p08",
+"group": "phrase",
+"query": "gyerekek jégkorongoznak",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "hu",
+"id": "p09",
+"group": "phrase",
+"query": "a menyasszony és a vőlegény az esküvőjükön",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "hu",
+"id": "p10",
+"group": "phrase",
+"query": "fák őszi színekben",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "hu",
+"id": "m01",
+"group": "model",
+"query": "piros ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "hu",
+"id": "m02",
+"group": "model",
+"query": "régi volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "hu",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 az úton",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "hu",
+"id": "b05t",
+"group": "typo",
+"query": "viorlás",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "hu",
+"id": "p03t",
+"group": "typo",
+"query": "a nap lemey egy tó felett",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "hu",
+"id": "p09t",
+"group": "typo",
+"query": "a menyasszoony és a vőlegény az esküvőjükön",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "hu",
+"id": "b08t",
+"group": "typo",
+"query": "szauan",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "hu",
+"id": "b10t",
+"group": "typo",
+"query": "szivrvány",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "hu",
+"id": "b01t",
+"group": "typo",
+"query": "kutya a tengerparrton",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "hu",
+"id": "b12t",
+"group": "typo",
+"query": "virágscokor",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "hu",
+"id": "p08t",
+"group": "typo",
+"query": "gyerekek jégkorrongoznak",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "hu",
+"id": "p05t",
+"group": "typo",
+"query": "faház a tó parjtán",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "hu",
+"id": "p10t",
+"group": "typo",
+"query": "fák őszi színnekben",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sl",
+"id": "b01",
+"group": "basic",
+"query": "pes na plaži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sl",
+"id": "b02",
+"group": "basic",
+"query": "krava",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sl",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sl",
+"id": "b04",
+"group": "basic",
+"query": "motor",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sl",
+"id": "b05",
+"group": "basic",
+"query": "jadrnica",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sl",
+"id": "b06",
+"group": "basic",
+"query": "letalo",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sl",
+"id": "b07",
+"group": "basic",
+"query": "avtobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sl",
+"id": "b08",
+"group": "basic",
+"query": "savna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sl",
+"id": "b09",
+"group": "basic",
+"query": "taborni ogenj",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sl",
+"id": "b10",
+"group": "basic",
+"query": "mavrica",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sl",
+"id": "b11",
+"group": "basic",
+"query": "gore",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "sl",
+"id": "b12",
+"group": "basic",
+"query": "šopek rož",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sl",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sl",
+"id": "b14",
+"group": "basic",
+"query": "rojstnodnevna torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sl",
+"id": "b15",
+"group": "basic",
+"query": "sladoled",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sl",
+"id": "b16",
+"group": "basic",
+"query": "novoletna jelka",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sl",
+"id": "p01",
+"group": "phrase",
+"query": "pes se igra v snegu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sl",
+"id": "p02",
+"group": "phrase",
+"query": "krave se pasejo na travniku",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sl",
+"id": "p03",
+"group": "phrase",
+"query": "sonce zahaja nad jezerom",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sl",
+"id": "p04",
+"group": "phrase",
+"query": "severni sij na nočnem nebu",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sl",
+"id": "p05",
+"group": "phrase",
+"query": "lesena koča ob jezeru",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sl",
+"id": "p06",
+"group": "phrase",
+"query": "v notranjosti cerkve",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sl",
+"id": "p07",
+"group": "phrase",
+"query": "smučanje v zasneženem gozdu",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sl",
+"id": "p08",
+"group": "phrase",
+"query": "otroci igrajo hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sl",
+"id": "p09",
+"group": "phrase",
+"query": "nevesta in ženin na svoji poroki",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sl",
+"id": "p10",
+"group": "phrase",
+"query": "drevesa v jesenskih barvah",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sl",
+"id": "m01",
+"group": "model",
+"query": "rdeč ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "sl",
+"id": "m02",
+"group": "model",
+"query": "star volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "sl",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na cesti",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "sl",
+"id": "p07t",
+"group": "typo",
+"query": "smučanje v zasnženem gozdu",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sl",
+"id": "p03t",
+"group": "typo",
+"query": "sonce zahaja nad jezeorm",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sl",
+"id": "p04t",
+"group": "typo",
+"query": "severin sij na nočnem nebu",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sl",
+"id": "b13t",
+"group": "typo",
+"query": "hmburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sl",
+"id": "b15t",
+"group": "typo",
+"query": "slaodled",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sl",
+"id": "p09t",
+"group": "typo",
+"query": "nevvesta in ženin na svoji poroki",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sl",
+"id": "b12t",
+"group": "typo",
+"query": "šopke rož",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sl",
+"id": "p06t",
+"group": "typo",
+"query": "v notrnajosti cerkve",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sl",
+"id": "p05t",
+"group": "typo",
+"query": "leena koča ob jezeru",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sl",
+"id": "p08t",
+"group": "typo",
+"query": "otrci igrajo hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "hr",
+"id": "b01",
+"group": "basic",
+"query": "pas na plaži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "hr",
+"id": "b02",
+"group": "basic",
+"query": "krava",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "hr",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "hr",
+"id": "b04",
+"group": "basic",
+"query": "motocikl",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "hr",
+"id": "b05",
+"group": "basic",
+"query": "jedrilica",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "hr",
+"id": "b06",
+"group": "basic",
+"query": "avion",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "hr",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "hr",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "hr",
+"id": "b09",
+"group": "basic",
+"query": "logorska vatra",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "hr",
+"id": "b10",
+"group": "basic",
+"query": "duga",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "hr",
+"id": "b11",
+"group": "basic",
+"query": "planine",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "hr",
+"id": "b12",
+"group": "basic",
+"query": "buket cvijeća",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "hr",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "hr",
+"id": "b14",
+"group": "basic",
+"query": "rođendanska torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "hr",
+"id": "b15",
+"group": "basic",
+"query": "sladoled",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "hr",
+"id": "b16",
+"group": "basic",
+"query": "božićno drvce",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "hr",
+"id": "p01",
+"group": "phrase",
+"query": "pas se igra u snijegu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "hr",
+"id": "p02",
+"group": "phrase",
+"query": "krave pasu na livadi",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "hr",
+"id": "p03",
+"group": "phrase",
+"query": "sunce zalazi nad jezerom",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "hr",
+"id": "p04",
+"group": "phrase",
+"query": "polarna svjetlost na noćnom nebu",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "hr",
+"id": "p05",
+"group": "phrase",
+"query": "drvena kućica uz jezero",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "hr",
+"id": "p06",
+"group": "phrase",
+"query": "unutrašnjost crkve",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "hr",
+"id": "p07",
+"group": "phrase",
+"query": "skijanje u zasniježenoj šumi",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "hr",
+"id": "p08",
+"group": "phrase",
+"query": "djeca igraju hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "hr",
+"id": "p09",
+"group": "phrase",
+"query": "mladenka i mladoženja na svom vjenčanju",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "hr",
+"id": "p10",
+"group": "phrase",
+"query": "drveće u jesenskim bojama",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "hr",
+"id": "m01",
+"group": "model",
+"query": "crveni ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "hr",
+"id": "m02",
+"group": "model",
+"query": "stari volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "hr",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na cesti",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "hr",
+"id": "b04t",
+"group": "typo",
+"query": "motoickl",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "hr",
+"id": "b12t",
+"group": "typo",
+"query": "buket cvijjeća",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "hr",
+"id": "p04t",
+"group": "typo",
+"query": "polarna svjettlost na noćnom nebu",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "hr",
+"id": "b01t",
+"group": "typo",
+"query": "pas na plai",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "hr",
+"id": "p10t",
+"group": "typo",
+"query": "drveće u jeesnskim bojama",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "hr",
+"id": "p02t",
+"group": "typo",
+"query": "krave pasu na lviadi",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "hr",
+"id": "p07t",
+"group": "typo",
+"query": "skijanje u zasnijženoj šumi",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "hr",
+"id": "p08t",
+"group": "typo",
+"query": "djeca irgaju hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "hr",
+"id": "b09t",
+"group": "typo",
+"query": "logroska vatra",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "hr",
+"id": "p09t",
+"group": "typo",
+"query": "mladenka i mlaodženja na svom vjenčanju",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "bs",
+"id": "b01",
+"group": "basic",
+"query": "pas na plaži",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "bs",
+"id": "b02",
+"group": "basic",
+"query": "krava",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bs",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "bs",
+"id": "b04",
+"group": "basic",
+"query": "motor",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "bs",
+"id": "b05",
+"group": "basic",
+"query": "jedrilica",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "bs",
+"id": "b06",
+"group": "basic",
+"query": "avion",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "bs",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "bs",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "bs",
+"id": "b09",
+"group": "basic",
+"query": "logorska vatra",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "bs",
+"id": "b10",
+"group": "basic",
+"query": "duga",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "bs",
+"id": "b11",
+"group": "basic",
+"query": "planine",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "bs",
+"id": "b12",
+"group": "basic",
+"query": "buket cvijeća",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "bs",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "bs",
+"id": "b14",
+"group": "basic",
+"query": "rođendanska torta",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "bs",
+"id": "b15",
+"group": "basic",
+"query": "sladoled",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "bs",
+"id": "b16",
+"group": "basic",
+"query": "novogodišnja jelka",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "bs",
+"id": "p01",
+"group": "phrase",
+"query": "pas se igra u snijegu",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "bs",
+"id": "p02",
+"group": "phrase",
+"query": "krave pasu na livadi",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bs",
+"id": "p03",
+"group": "phrase",
+"query": "sunce zalazi iznad jezera",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "bs",
+"id": "p04",
+"group": "phrase",
+"query": "polarna svjetlost na noćnom nebu",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "bs",
+"id": "p05",
+"group": "phrase",
+"query": "drvena kućica pored jezera",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "bs",
+"id": "p06",
+"group": "phrase",
+"query": "unutar crkve",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "bs",
+"id": "p07",
+"group": "phrase",
+"query": "skijanje u snijegom prekrivenoj šumi",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "bs",
+"id": "p08",
+"group": "phrase",
+"query": "djeca igraju hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "bs",
+"id": "p09",
+"group": "phrase",
+"query": "mlada i mladoženja na svom vjenčanju",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "bs",
+"id": "p10",
+"group": "phrase",
+"query": "drveće u jesenjim bojama",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "bs",
+"id": "m01",
+"group": "model",
+"query": "crveni ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "bs",
+"id": "m02",
+"group": "model",
+"query": "stari volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "bs",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 na putu",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "bs",
+"id": "p08t",
+"group": "typo",
+"query": "djeca iggraju hokej na ledu",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "bs",
+"id": "b03t",
+"group": "typo",
+"query": "taktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "bs",
+"id": "b12t",
+"group": "typo",
+"query": "buket cviejća",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "bs",
+"id": "b11t",
+"group": "typo",
+"query": "panine",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "bs",
+"id": "b16t",
+"group": "typo",
+"query": "novogodišnnja jelka",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "bs",
+"id": "p10t",
+"group": "typo",
+"query": "drveće u jesnejim bojama",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "bs",
+"id": "b05t",
+"group": "typo",
+"query": "jedriica",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "bs",
+"id": "b02t",
+"group": "typo",
+"query": "kava",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bs",
+"id": "b15t",
+"group": "typo",
+"query": "sladoed",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "bs",
+"id": "p05t",
+"group": "typo",
+"query": "drena kućica pored jezera",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sr",
+"id": "b01",
+"group": "basic",
+"query": "пас на плажи",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sr",
+"id": "b02",
+"group": "basic",
+"query": "крава",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sr",
+"id": "b03",
+"group": "basic",
+"query": "трактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sr",
+"id": "b04",
+"group": "basic",
+"query": "мотоцикл",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sr",
+"id": "b05",
+"group": "basic",
+"query": "једрилица",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sr",
+"id": "b06",
+"group": "basic",
+"query": "авион",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sr",
+"id": "b07",
+"group": "basic",
+"query": "аутобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sr",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sr",
+"id": "b09",
+"group": "basic",
+"query": "логорска ватра",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sr",
+"id": "b10",
+"group": "basic",
+"query": "дуга",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sr",
+"id": "b11",
+"group": "basic",
+"query": "планине",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "sr",
+"id": "b12",
+"group": "basic",
+"query": "букет цвећа",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sr",
+"id": "b13",
+"group": "basic",
+"query": "хамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sr",
+"id": "b14",
+"group": "basic",
+"query": "рођенданска торта",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sr",
+"id": "b15",
+"group": "basic",
+"query": "сладолед",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sr",
+"id": "b16",
+"group": "basic",
+"query": "новогодишња јелка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sr",
+"id": "p01",
+"group": "phrase",
+"query": "пас се игра у снегу",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sr",
+"id": "p02",
+"group": "phrase",
+"query": "краве пасу на ливади",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sr",
+"id": "p03",
+"group": "phrase",
+"query": "сунце залази изнад језера",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sr",
+"id": "p04",
+"group": "phrase",
+"query": "поларна светлост на ноћном небу",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sr",
+"id": "p05",
+"group": "phrase",
+"query": "дрвена кућица поред језера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sr",
+"id": "p06",
+"group": "phrase",
+"query": "унутрашњост цркве",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sr",
+"id": "p07",
+"group": "phrase",
+"query": "скијање у завејаној шуми",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sr",
+"id": "p08",
+"group": "phrase",
+"query": "деца играју хокеј на леду",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sr",
+"id": "p09",
+"group": "phrase",
+"query": "млада и младожења на свом венчању",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sr",
+"id": "p10",
+"group": "phrase",
+"query": "дрвеће у јесењим бојама",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sr",
+"id": "m01",
+"group": "model",
+"query": "црвени ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "sr",
+"id": "m02",
+"group": "model",
+"query": "стари volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "sr",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на путу",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "sr",
+"id": "p04t",
+"group": "typo",
+"query": "поларна свеетлост на ноћном небу",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sr",
+"id": "p05t",
+"group": "typo",
+"query": "двена кућица поред језера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sr",
+"id": "p01t",
+"group": "typo",
+"query": "пас се игра у сегу",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sr",
+"id": "p06t",
+"group": "typo",
+"query": "унуташњост цркве",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sr",
+"id": "b12t",
+"group": "typo",
+"query": "бует цвећа",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sr",
+"id": "p09t",
+"group": "typo",
+"query": "млада и младоења на свом венчању",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sr",
+"id": "p03t",
+"group": "typo",
+"query": "сунце залзи изнад језера",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sr",
+"id": "b14t",
+"group": "typo",
+"query": "рођендансска торта",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sr",
+"id": "b09t",
+"group": "typo",
+"query": "логоска ватра",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sr",
+"id": "b15t",
+"group": "typo",
+"query": "сладоолед",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "mk",
+"id": "b01",
+"group": "basic",
+"query": "куче на плажа",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "mk",
+"id": "b02",
+"group": "basic",
+"query": "крава",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mk",
+"id": "b03",
+"group": "basic",
+"query": "трактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "mk",
+"id": "b04",
+"group": "basic",
+"query": "мотоцикл",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "mk",
+"id": "b05",
+"group": "basic",
+"query": "едрилица",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "mk",
+"id": "b06",
+"group": "basic",
+"query": "авион",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "mk",
+"id": "b07",
+"group": "basic",
+"query": "автобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "mk",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "mk",
+"id": "b09",
+"group": "basic",
+"query": "логорски оган",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "mk",
+"id": "b10",
+"group": "basic",
+"query": "виножито",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "mk",
+"id": "b11",
+"group": "basic",
+"query": "планини",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "mk",
+"id": "b12",
+"group": "basic",
+"query": "букет цвеќиња",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "mk",
+"id": "b13",
+"group": "basic",
+"query": "хамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "mk",
+"id": "b14",
+"group": "basic",
+"query": "роденденска торта",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "mk",
+"id": "b15",
+"group": "basic",
+"query": "сладолед",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "mk",
+"id": "b16",
+"group": "basic",
+"query": "новогодишна елка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "mk",
+"id": "p01",
+"group": "phrase",
+"query": "куче си игра во снегот",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "mk",
+"id": "p02",
+"group": "phrase",
+"query": "крави пасат на ливада",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mk",
+"id": "p03",
+"group": "phrase",
+"query": "сонцето заоѓа над езеро",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "mk",
+"id": "p04",
+"group": "phrase",
+"query": "поларна светлина на ноќното небо",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "mk",
+"id": "p05",
+"group": "phrase",
+"query": "дрвена колиба покрај езерото",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "mk",
+"id": "p06",
+"group": "phrase",
+"query": "внатре во црква",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "mk",
+"id": "p07",
+"group": "phrase",
+"query": "скијање во снежна шума",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "mk",
+"id": "p08",
+"group": "phrase",
+"query": "деца играат хокеј на мраз",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "mk",
+"id": "p09",
+"group": "phrase",
+"query": "невестата и младоженецот на нивната свадба",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "mk",
+"id": "p10",
+"group": "phrase",
+"query": "дрвја во есенски бои",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "mk",
+"id": "m01",
+"group": "model",
+"query": "црвено ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "mk",
+"id": "m02",
+"group": "model",
+"query": "старо volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "mk",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на патот",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "mk",
+"id": "p05t",
+"group": "typo",
+"query": "дрвена колиба покрај езрото",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "mk",
+"id": "p01t",
+"group": "typo",
+"query": "куче си игра во сннегот",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "mk",
+"id": "p09t",
+"group": "typo",
+"query": "невестата и млаоженецот на нивната свадба",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "mk",
+"id": "b14t",
+"group": "typo",
+"query": "роеднденска торта",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "mk",
+"id": "p10t",
+"group": "typo",
+"query": "дрвја во есеннски бои",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "mk",
+"id": "b02t",
+"group": "typo",
+"query": "краав",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mk",
+"id": "p02t",
+"group": "typo",
+"query": "крави пасат на ливаада",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "mk",
+"id": "b16t",
+"group": "typo",
+"query": "новогодина елка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "mk",
+"id": "b08t",
+"group": "typo",
+"query": "суна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "mk",
+"id": "b03t",
+"group": "typo",
+"query": "тррактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "bg",
+"id": "b01",
+"group": "basic",
+"query": "куче на плажа",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "bg",
+"id": "b02",
+"group": "basic",
+"query": "крава",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bg",
+"id": "b03",
+"group": "basic",
+"query": "трактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "bg",
+"id": "b04",
+"group": "basic",
+"query": "мотоциклет",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "bg",
+"id": "b05",
+"group": "basic",
+"query": "платноходка",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "bg",
+"id": "b06",
+"group": "basic",
+"query": "самолет",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "bg",
+"id": "b07",
+"group": "basic",
+"query": "автобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "bg",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "bg",
+"id": "b09",
+"group": "basic",
+"query": "лагерен огън",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "bg",
+"id": "b10",
+"group": "basic",
+"query": "дъга",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "bg",
+"id": "b11",
+"group": "basic",
+"query": "планини",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "bg",
+"id": "b12",
+"group": "basic",
+"query": "букет цветя",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "bg",
+"id": "b13",
+"group": "basic",
+"query": "хамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "bg",
+"id": "b14",
+"group": "basic",
+"query": "торта за рожден ден",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "bg",
+"id": "b15",
+"group": "basic",
+"query": "сладолед",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "bg",
+"id": "b16",
+"group": "basic",
+"query": "коледна елха",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "bg",
+"id": "p01",
+"group": "phrase",
+"query": "куче си играе в снега",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "bg",
+"id": "p02",
+"group": "phrase",
+"query": "крави пасат на поляна",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bg",
+"id": "p03",
+"group": "phrase",
+"query": "слънцето залязва над езеро",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "bg",
+"id": "p04",
+"group": "phrase",
+"query": "северно сияние на нощното небе",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "bg",
+"id": "p05",
+"group": "phrase",
+"query": "дървена хижа край езерото",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "bg",
+"id": "p06",
+"group": "phrase",
+"query": "вътре в църква",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "bg",
+"id": "p07",
+"group": "phrase",
+"query": "ски в заснежена гора",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "bg",
+"id": "p08",
+"group": "phrase",
+"query": "деца играят хокей на лед",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "bg",
+"id": "p09",
+"group": "phrase",
+"query": "булката и младоженецът на сватбата си",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "bg",
+"id": "p10",
+"group": "phrase",
+"query": "дървета в есенни цветове",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "bg",
+"id": "m01",
+"group": "model",
+"query": "червено ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "bg",
+"id": "m02",
+"group": "model",
+"query": "старо volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "bg",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на пътя",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "bg",
+"id": "p06t",
+"group": "typo",
+"query": "вътре в църквва",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "bg",
+"id": "b16t",
+"group": "typo",
+"query": "коледнна елха",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "bg",
+"id": "p08t",
+"group": "typo",
+"query": "деца игарят хокей на лед",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "bg",
+"id": "b15t",
+"group": "typo",
+"query": "сладоолед",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "bg",
+"id": "b03t",
+"group": "typo",
+"query": "траактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "bg",
+"id": "b01t",
+"group": "typo",
+"query": "куче на палжа",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "bg",
+"id": "p03t",
+"group": "typo",
+"query": "слънцеето залязва над езеро",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "bg",
+"id": "p02t",
+"group": "typo",
+"query": "крави пасат на пооляна",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "bg",
+"id": "b13t",
+"group": "typo",
+"query": "хамббургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "bg",
+"id": "p01t",
+"group": "typo",
+"query": "куче си игаре в снега",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sq",
+"id": "b01",
+"group": "basic",
+"query": "qen në plazh",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sq",
+"id": "b02",
+"group": "basic",
+"query": "lopë",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sq",
+"id": "b03",
+"group": "basic",
+"query": "traktor",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sq",
+"id": "b04",
+"group": "basic",
+"query": "motoçikletë",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sq",
+"id": "b05",
+"group": "basic",
+"query": "varkë me vela",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sq",
+"id": "b06",
+"group": "basic",
+"query": "aeroplan",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sq",
+"id": "b07",
+"group": "basic",
+"query": "autobus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sq",
+"id": "b08",
+"group": "basic",
+"query": "saunë",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "sq",
+"id": "b09",
+"group": "basic",
+"query": "zjarr kampi",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sq",
+"id": "b10",
+"group": "basic",
+"query": "ylber",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "sq",
+"id": "b11",
+"group": "basic",
+"query": "male",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "sq",
+"id": "b12",
+"group": "basic",
+"query": "buqetë me lule",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "sq",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sq",
+"id": "b14",
+"group": "basic",
+"query": "tortë ditëlindjeje",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "sq",
+"id": "b15",
+"group": "basic",
+"query": "akullore",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "sq",
+"id": "b16",
+"group": "basic",
+"query": "pemë krishtlindjesh",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sq",
+"id": "p01",
+"group": "phrase",
+"query": "një qen që luan në borë",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "sq",
+"id": "p02",
+"group": "phrase",
+"query": "lopë që kullotin në një livadh",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "sq",
+"id": "p03",
+"group": "phrase",
+"query": "dielli perëndon mbi një liqen",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "sq",
+"id": "p04",
+"group": "phrase",
+"query": "dritat veriore në qiellin e natës",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "sq",
+"id": "p05",
+"group": "phrase",
+"query": "një kasolle druri pranë liqenit",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "sq",
+"id": "p06",
+"group": "phrase",
+"query": "brenda një kishe",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "sq",
+"id": "p07",
+"group": "phrase",
+"query": "ski në një pyll me borë",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "sq",
+"id": "p08",
+"group": "phrase",
+"query": "fëmijë që luajnë hokej në akull",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "sq",
+"id": "p09",
+"group": "phrase",
+"query": "nusja dhe dhëndri në dasmën e tyre",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "sq",
+"id": "p10",
+"group": "phrase",
+"query": "pemë në ngjyrat e vjeshtës",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "sq",
+"id": "m01",
+"group": "model",
+"query": "ferrari f40 e kuqe",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "sq",
+"id": "m02",
+"group": "model",
+"query": "volvo 240 e vjetër",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "sq",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 në rrugë",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "sq",
+"id": "b01t",
+"group": "typo",
+"query": "qen në pazh",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "sq",
+"id": "b06t",
+"group": "typo",
+"query": "aerroplan",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "sq",
+"id": "b09t",
+"group": "typo",
+"query": "zajrr kampi",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "sq",
+"id": "b16t",
+"group": "typo",
+"query": "pemë krishtlindjeh",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "sq",
+"id": "b04t",
+"group": "typo",
+"query": "motoçikkletë",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "sq",
+"id": "b07t",
+"group": "typo",
+"query": "autobuus",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "sq",
+"id": "b03t",
+"group": "typo",
+"query": "trator",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "sq",
+"id": "b05t",
+"group": "typo",
+"query": "vakrë me vela",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "sq",
+"id": "b13t",
+"group": "typo",
+"query": "hmaburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "sq",
+"id": "b10t",
+"group": "typo",
+"query": "ylbre",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "el",
+"id": "b01",
+"group": "basic",
+"query": "σκύλος στην παραλία",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "el",
+"id": "b02",
+"group": "basic",
+"query": "αγελάδα",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "el",
+"id": "b03",
+"group": "basic",
+"query": "τρακτέρ",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "el",
+"id": "b04",
+"group": "basic",
+"query": "μηχανή",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "el",
+"id": "b05",
+"group": "basic",
+"query": "ιστιοφόρο",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "el",
+"id": "b06",
+"group": "basic",
+"query": "αεροπλάνο",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "el",
+"id": "b07",
+"group": "basic",
+"query": "λεωφορείο",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "el",
+"id": "b08",
+"group": "basic",
+"query": "σάουνα",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "el",
+"id": "b09",
+"group": "basic",
+"query": "φωτιά κατασκήνωσης",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "el",
+"id": "b10",
+"group": "basic",
+"query": "ουράνιο τόξο",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "el",
+"id": "b11",
+"group": "basic",
+"query": "βουνά",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "el",
+"id": "b12",
+"group": "basic",
+"query": "ανθοδέσμη",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "el",
+"id": "b13",
+"group": "basic",
+"query": "χάμπουργκερ",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "el",
+"id": "b14",
+"group": "basic",
+"query": "τούρτα γενεθλίων",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "el",
+"id": "b15",
+"group": "basic",
+"query": "παγωτό",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "el",
+"id": "b16",
+"group": "basic",
+"query": "χριστουγεννιάτικο δέντρο",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "el",
+"id": "p01",
+"group": "phrase",
+"query": "ένας σκύλος παίζει στο χιόνι",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "el",
+"id": "p02",
+"group": "phrase",
+"query": "αγελάδες βόσκουν σε ένα λιβάδι",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "el",
+"id": "p03",
+"group": "phrase",
+"query": "ο ήλιος δύει πάνω από μια λίμνη",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "el",
+"id": "p04",
+"group": "phrase",
+"query": "βόρειο σέλας στον νυχτερινό ουρανό",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "el",
+"id": "p05",
+"group": "phrase",
+"query": "μια ξύλινη καλύβα δίπλα στη λίμνη",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "el",
+"id": "p06",
+"group": "phrase",
+"query": "μέσα σε μια εκκλησία",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "el",
+"id": "p07",
+"group": "phrase",
+"query": "σκι σε ένα χιονισμένο δάσος",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "el",
+"id": "p08",
+"group": "phrase",
+"query": "παιδιά παίζουν χόκεϊ επί πάγου",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "el",
+"id": "p09",
+"group": "phrase",
+"query": "η νύφη και ο γαμπρός στον γάμο τους",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "el",
+"id": "p10",
+"group": "phrase",
+"query": "δέντρα σε φθινοπωρινά χρώματα",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "el",
+"id": "m01",
+"group": "model",
+"query": "κόκκινη ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "el",
+"id": "m02",
+"group": "model",
+"query": "παλιό volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "el",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 στον δρόμο",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "el",
+"id": "b05t",
+"group": "typo",
+"query": "ιστιφοόρο",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "el",
+"id": "p04t",
+"group": "typo",
+"query": "βόρειο σέλας στον νυτερινό ουρανό",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "el",
+"id": "b01t",
+"group": "typo",
+"query": "σκύλος στην πααραλία",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "el",
+"id": "p09t",
+"group": "typo",
+"query": "η νύφη και ο γαμπρς στον γάμο τους",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "el",
+"id": "p05t",
+"group": "typo",
+"query": "μια ξύινη καλύβα δίπλα στη λίμνη",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "el",
+"id": "b14t",
+"group": "typo",
+"query": "τούρτα γενεθλίν",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "el",
+"id": "b09t",
+"group": "typo",
+"query": "φωτιά κατασκήωσης",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "el",
+"id": "b13t",
+"group": "typo",
+"query": "χάμπουργεκρ",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "el",
+"id": "b10t",
+"group": "typo",
+"query": "ουυράνιο τόξο",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "el",
+"id": "p06t",
+"group": "typo",
+"query": "μέσα σε μια εκκλσία",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "uk",
+"id": "b01",
+"group": "basic",
+"query": "собака на пляжі",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "uk",
+"id": "b02",
+"group": "basic",
+"query": "корова",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "uk",
+"id": "b03",
+"group": "basic",
+"query": "трактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "uk",
+"id": "b04",
+"group": "basic",
+"query": "мотоцикл",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "uk",
+"id": "b05",
+"group": "basic",
+"query": "вітрильник",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "uk",
+"id": "b06",
+"group": "basic",
+"query": "літак",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "uk",
+"id": "b07",
+"group": "basic",
+"query": "автобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "uk",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "uk",
+"id": "b09",
+"group": "basic",
+"query": "багаття",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "uk",
+"id": "b10",
+"group": "basic",
+"query": "веселка",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "uk",
+"id": "b11",
+"group": "basic",
+"query": "гори",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "uk",
+"id": "b12",
+"group": "basic",
+"query": "букет квітів",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "uk",
+"id": "b13",
+"group": "basic",
+"query": "гамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "uk",
+"id": "b14",
+"group": "basic",
+"query": "торт на день народження",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "uk",
+"id": "b15",
+"group": "basic",
+"query": "морозиво",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "uk",
+"id": "b16",
+"group": "basic",
+"query": "новорічна ялинка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "uk",
+"id": "p01",
+"group": "phrase",
+"query": "собака грається в снігу",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "uk",
+"id": "p02",
+"group": "phrase",
+"query": "корови пасуться на лузі",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "uk",
+"id": "p03",
+"group": "phrase",
+"query": "сонце сідає над озером",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "uk",
+"id": "p04",
+"group": "phrase",
+"query": "північне сяйво в нічному небі",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "uk",
+"id": "p05",
+"group": "phrase",
+"query": "дерев'яна хатинка біля озера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "uk",
+"id": "p06",
+"group": "phrase",
+"query": "всередині церкви",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "uk",
+"id": "p07",
+"group": "phrase",
+"query": "катання на лижах у засніженому лісі",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "uk",
+"id": "p08",
+"group": "phrase",
+"query": "діти грають у хокей",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "uk",
+"id": "p09",
+"group": "phrase",
+"query": "наречена і наречений на своєму весіллі",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "uk",
+"id": "p10",
+"group": "phrase",
+"query": "дерева в осінніх кольорах",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "uk",
+"id": "m01",
+"group": "model",
+"query": "червоний ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "uk",
+"id": "m02",
+"group": "model",
+"query": "старий volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "uk",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на дорозі",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "uk",
+"id": "p09t",
+"group": "typo",
+"query": "наречена і нареченний на своєму весіллі",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "uk",
+"id": "p06t",
+"group": "typo",
+"query": "всередиін церкви",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "uk",
+"id": "b02t",
+"group": "typo",
+"query": "коррова",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "uk",
+"id": "p03t",
+"group": "typo",
+"query": "сонце сідає над озеом",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "uk",
+"id": "p04t",
+"group": "typo",
+"query": "півнчіне сяйво в нічному небі",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "uk",
+"id": "b10t",
+"group": "typo",
+"query": "весела",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "uk",
+"id": "b01t",
+"group": "typo",
+"query": "собакка на пляжі",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "uk",
+"id": "b09t",
+"group": "typo",
+"query": "бгааття",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "uk",
+"id": "b05t",
+"group": "typo",
+"query": "вітрильнки",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "uk",
+"id": "p02t",
+"group": "typo",
+"query": "корови пасутьься на лузі",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "be",
+"id": "b01",
+"group": "basic",
+"query": "сабака на пляжы",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "be",
+"id": "b02",
+"group": "basic",
+"query": "карова",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "be",
+"id": "b03",
+"group": "basic",
+"query": "трактар",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "be",
+"id": "b04",
+"group": "basic",
+"query": "матацыкл",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "be",
+"id": "b05",
+"group": "basic",
+"query": "ветразнік",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "be",
+"id": "b06",
+"group": "basic",
+"query": "самалёт",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "be",
+"id": "b07",
+"group": "basic",
+"query": "аўтобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "be",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "be",
+"id": "b09",
+"group": "basic",
+"query": "вогнішча",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "be",
+"id": "b10",
+"group": "basic",
+"query": "вясёлка",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "be",
+"id": "b11",
+"group": "basic",
+"query": "горы",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "be",
+"id": "b12",
+"group": "basic",
+"query": "букет кветак",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "be",
+"id": "b13",
+"group": "basic",
+"query": "гамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "be",
+"id": "b14",
+"group": "basic",
+"query": "торт на дзень нараджэння",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "be",
+"id": "b15",
+"group": "basic",
+"query": "марожанае",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "be",
+"id": "b16",
+"group": "basic",
+"query": "навагодняя елка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "be",
+"id": "p01",
+"group": "phrase",
+"query": "сабака гуляе ў снезе",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "be",
+"id": "p02",
+"group": "phrase",
+"query": "каровы пасуцца на лузе",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "be",
+"id": "p03",
+"group": "phrase",
+"query": "сонца заходзіць над возерам",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "be",
+"id": "p04",
+"group": "phrase",
+"query": "паўночнае ззянне ў начным небе",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "be",
+"id": "p05",
+"group": "phrase",
+"query": "драўляная хаціна каля возера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "be",
+"id": "p06",
+"group": "phrase",
+"query": "унутры царквы",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "be",
+"id": "p07",
+"group": "phrase",
+"query": "катанне на лыжах у заснежаным лесе",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "be",
+"id": "p08",
+"group": "phrase",
+"query": "дзеці гуляюць у хакей",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "be",
+"id": "p09",
+"group": "phrase",
+"query": "нявеста і жаніх на сваім вяселлі",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "be",
+"id": "p10",
+"group": "phrase",
+"query": "дрэвы ў восеньскіх фарбах",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "be",
+"id": "m01",
+"group": "model",
+"query": "чырвоны ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "be",
+"id": "m02",
+"group": "model",
+"query": "стары volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "be",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на дарозе",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "be",
+"id": "p10t",
+"group": "typo",
+"query": "дрэвы ў восенььскіх фарбах",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "be",
+"id": "p08t",
+"group": "typo",
+"query": "дзеці гулюяць у хакей",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "be",
+"id": "p01t",
+"group": "typo",
+"query": "саака гуляе ў снезе",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "be",
+"id": "b16t",
+"group": "typo",
+"query": "навагодяя елка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "be",
+"id": "p04t",
+"group": "typo",
+"query": "паўноочнае ззянне ў начным небе",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "be",
+"id": "b09t",
+"group": "typo",
+"query": "вонішча",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "be",
+"id": "p03t",
+"group": "typo",
+"query": "сонца заходзіь над возерам",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "be",
+"id": "b10t",
+"group": "typo",
+"query": "вясёлак",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "be",
+"id": "b03t",
+"group": "typo",
+"query": "тактар",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "be",
+"id": "b14t",
+"group": "typo",
+"query": "торт на дзень нараждэння",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ru",
+"id": "b01",
+"group": "basic",
+"query": "собака на пляже",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "ru",
+"id": "b02",
+"group": "basic",
+"query": "корова",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ru",
+"id": "b03",
+"group": "basic",
+"query": "трактор",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "ru",
+"id": "b04",
+"group": "basic",
+"query": "мотоцикл",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ru",
+"id": "b05",
+"group": "basic",
+"query": "парусник",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "ru",
+"id": "b06",
+"group": "basic",
+"query": "самолёт",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "ru",
+"id": "b07",
+"group": "basic",
+"query": "автобус",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "ru",
+"id": "b08",
+"group": "basic",
+"query": "сауна",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ru",
+"id": "b09",
+"group": "basic",
+"query": "костёр",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ru",
+"id": "b10",
+"group": "basic",
+"query": "радуга",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "ru",
+"id": "b11",
+"group": "basic",
+"query": "горы",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "ru",
+"id": "b12",
+"group": "basic",
+"query": "букет цветов",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "ru",
+"id": "b13",
+"group": "basic",
+"query": "гамбургер",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "ru",
+"id": "b14",
+"group": "basic",
+"query": "торт на день рождения",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "ru",
+"id": "b15",
+"group": "basic",
+"query": "мороженое",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "ru",
+"id": "b16",
+"group": "basic",
+"query": "новогодняя ёлка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ru",
+"id": "p01",
+"group": "phrase",
+"query": "собака играет в снегу",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ru",
+"id": "p02",
+"group": "phrase",
+"query": "коровы пасутся на лугу",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "ru",
+"id": "p03",
+"group": "phrase",
+"query": "солнце садится над озером",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "ru",
+"id": "p04",
+"group": "phrase",
+"query": "северное сияние в ночном небе",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ru",
+"id": "p05",
+"group": "phrase",
+"query": "деревянная хижина у озера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ru",
+"id": "p06",
+"group": "phrase",
+"query": "внутри церкви",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ru",
+"id": "p07",
+"group": "phrase",
+"query": "катание на лыжах в заснеженном лесу",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "ru",
+"id": "p08",
+"group": "phrase",
+"query": "дети играют в хоккей",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "ru",
+"id": "p09",
+"group": "phrase",
+"query": "невеста и жених на своей свадьбе",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "ru",
+"id": "p10",
+"group": "phrase",
+"query": "деревья в осенних красках",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "ru",
+"id": "m01",
+"group": "model",
+"query": "красный ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "ru",
+"id": "m02",
+"group": "model",
+"query": "старый volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "ru",
+"id": "m03",
+"group": "model",
+"query": "porsche 911 на дороге",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "ru",
+"id": "p04t",
+"group": "typo",
+"query": "северноое сияние в ночном небе",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "ru",
+"id": "b08t",
+"group": "typo",
+"query": "сана",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "ru",
+"id": "p06t",
+"group": "typo",
+"query": "внуутри церкви",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "ru",
+"id": "b16t",
+"group": "typo",
+"query": "новогодяня ёлка",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "ru",
+"id": "p01t",
+"group": "typo",
+"query": "собка играет в снегу",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "ru",
+"id": "b10t",
+"group": "typo",
+"query": "радуаг",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "ru",
+"id": "b09t",
+"group": "typo",
+"query": "костёёр",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "ru",
+"id": "b04t",
+"group": "typo",
+"query": "мотоцилк",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "ru",
+"id": "p05t",
+"group": "typo",
+"query": "деревяянная хижина у озера",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "ru",
+"id": "p07t",
+"group": "typo",
+"query": "катание на лыжах в заснееженном лесу",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "tr",
+"id": "b01",
+"group": "basic",
+"query": "sahilde köpek",
+"relevant": [
+"dog on beach"
+]
+},
+{
+"lang": "tr",
+"id": "b02",
+"group": "basic",
+"query": "inek",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "tr",
+"id": "b03",
+"group": "basic",
+"query": "traktör",
+"relevant": [
+"tractor"
+]
+},
+{
+"lang": "tr",
+"id": "b04",
+"group": "basic",
+"query": "motosiklet",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "tr",
+"id": "b05",
+"group": "basic",
+"query": "yelkenli",
+"relevant": [
+"sailboat"
+]
+},
+{
+"lang": "tr",
+"id": "b06",
+"group": "basic",
+"query": "uçak",
+"relevant": [
+"airplane"
+]
+},
+{
+"lang": "tr",
+"id": "b07",
+"group": "basic",
+"query": "otobüs",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "tr",
+"id": "b08",
+"group": "basic",
+"query": "sauna",
+"relevant": [
+"sauna"
+]
+},
+{
+"lang": "tr",
+"id": "b09",
+"group": "basic",
+"query": "kamp ateşi",
+"relevant": [
+"bonfire"
+]
+},
+{
+"lang": "tr",
+"id": "b10",
+"group": "basic",
+"query": "gökkuşağı",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "tr",
+"id": "b11",
+"group": "basic",
+"query": "dağlar",
+"relevant": [
+"mountains"
+]
+},
+{
+"lang": "tr",
+"id": "b12",
+"group": "basic",
+"query": "çiçek buketi",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "tr",
+"id": "b13",
+"group": "basic",
+"query": "hamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "tr",
+"id": "b14",
+"group": "basic",
+"query": "doğum günü pastası",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "tr",
+"id": "b15",
+"group": "basic",
+"query": "dondurma",
+"relevant": [
+"ice cream"
+]
+},
+{
+"lang": "tr",
+"id": "b16",
+"group": "basic",
+"query": "yılbaşı ağacı",
+"relevant": [
+"Christmas tree"
+]
+},
+{
+"lang": "tr",
+"id": "p01",
+"group": "phrase",
+"query": "karda oynayan bir köpek",
+"relevant": [
+"dog in snow"
+]
+},
+{
+"lang": "tr",
+"id": "p02",
+"group": "phrase",
+"query": "çayırda otlayan inekler",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "tr",
+"id": "p03",
+"group": "phrase",
+"query": "bir gölün üzerinde batan güneş",
+"relevant": [
+"sunset over lake"
+]
+},
+{
+"lang": "tr",
+"id": "p04",
+"group": "phrase",
+"query": "gece gökyüzünde kuzey ışıkları",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "tr",
+"id": "p05",
+"group": "phrase",
+"query": "göl kenarında ahşap bir kulübe",
+"relevant": [
+"wooden cottage by a lake"
+]
+},
+{
+"lang": "tr",
+"id": "p06",
+"group": "phrase",
+"query": "bir kilisenin içi",
+"relevant": [
+"church interior"
+]
+},
+{
+"lang": "tr",
+"id": "p07",
+"group": "phrase",
+"query": "karlı bir ormanda kayak",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "tr",
+"id": "p08",
+"group": "phrase",
+"query": "buz hokeyi oynayan çocuklar",
+"relevant": [
+"ice hockey"
+]
+},
+{
+"lang": "tr",
+"id": "p09",
+"group": "phrase",
+"query": "düğünlerinde gelin ve damat",
+"relevant": [
+"wedding couple"
+]
+},
+{
+"lang": "tr",
+"id": "p10",
+"group": "phrase",
+"query": "sonbahar renklerinde ağaçlar",
+"relevant": [
+"autumn forest"
+]
+},
+{
+"lang": "tr",
+"id": "m01",
+"group": "model",
+"query": "kırmızı ferrari f40",
+"relevant": [
+"Ferrari F40"
+]
+},
+{
+"lang": "tr",
+"id": "m02",
+"group": "model",
+"query": "eski volvo 240",
+"relevant": [
+"Volvo 240"
+]
+},
+{
+"lang": "tr",
+"id": "m03",
+"group": "model",
+"query": "yolda porsche 911",
+"relevant": [
+"Porsche 911"
+]
+},
+{
+"lang": "tr",
+"id": "b10t",
+"group": "typo",
+"query": "gökkuşaı",
+"relevant": [
+"rainbow"
+]
+},
+{
+"lang": "tr",
+"id": "p07t",
+"group": "typo",
+"query": "karlı bir omranda kayak",
+"relevant": [
+"cross-country skiing",
+"snowy forest"
+]
+},
+{
+"lang": "tr",
+"id": "b04t",
+"group": "typo",
+"query": "motosiket",
+"relevant": [
+"motorcycle"
+]
+},
+{
+"lang": "tr",
+"id": "p02t",
+"group": "typo",
+"query": "çaıyrda otlayan inekler",
+"relevant": [
+"cow"
+]
+},
+{
+"lang": "tr",
+"id": "b13t",
+"group": "typo",
+"query": "haamburger",
+"relevant": [
+"hamburger"
+]
+},
+{
+"lang": "tr",
+"id": "p04t",
+"group": "typo",
+"query": "gece gökyüüzünde kuzey ışıkları",
+"relevant": [
+"aurora borealis"
+]
+},
+{
+"lang": "tr",
+"id": "b12t",
+"group": "typo",
+"query": "çiçek buuketi",
+"relevant": [
+"bouquet of flowers"
+]
+},
+{
+"lang": "tr",
+"id": "b07t",
+"group": "typo",
+"query": "oobüs",
+"relevant": [
+"bus"
+]
+},
+{
+"lang": "tr",
+"id": "b14t",
+"group": "typo",
+"query": "doğum günü pastassı",
+"relevant": [
+"birthday cake"
+]
+},
+{
+"lang": "tr",
+"id": "b01t",
+"group": "typo",
+"query": "shailde köpek",
+"relevant": [
+"dog on beach"
+]
+}
+]

@@ -295,6 +295,29 @@ class Proxy(unittest.TestCase):
         finally:
             self.immich.fail = False
 
+    def test_delegated_language_goes_unchanged_to_other_proxy(self):
+        other = FakeImmich()
+        self.server.DELEGATE = {"fi": other.url}
+        try:
+            self.search({"query": "koira rannalla", "language": "fi", "size": 3})
+            self.assertEqual(self.immich.requests, [])
+            self.assertEqual(other.requests[0][1], {"query": "koira rannalla", "language": "fi", "size": 3})
+            self.assertEqual(other.requests[0][2], "k1")
+            self.search({"query": "perro en la playa", "language": "es"})  # other languages: not delegated
+            self.assertEqual(len(other.requests), 1)
+        finally:
+            self.server.DELEGATE = {}
+            other.server.shutdown()
+
+    def test_delegate_down_falls_back_to_immich(self):
+        self.server.DELEGATE = {"fi": "http://127.0.0.1:9"}
+        try:
+            st, out = self.search({"query": "koira rannalla", "language": "fi"})
+        finally:
+            self.server.DELEGATE = {}
+        self.assertEqual(st, 200)
+        self.assertEqual([b["query"] for _, b, _ in self.immich.requests], ["koira rannalla"])
+
     def test_internal_error_falls_back_to_original_request(self):
         orig = self.server.MODELS.translate
         self.server.MODELS.translate = lambda *a: 1 / 0

@@ -37,6 +37,9 @@ USE_SPELL = os.environ.get("SPELL", "1") != "0"
 USE_PLACES = os.environ.get("PLACES", "1") != "0"
 USE_DETECT = os.environ.get("DETECT", "1") != "0"
 RRF_K = 60
+# Languages handed to another search proxy unchanged, e.g. "fi=http://127.0.0.1:2295" (immich-suomihaku)
+DELEGATE = {normalize(k): v.strip().rstrip("/") for k, _, v in
+            (x.partition("=") for x in os.environ.get("DELEGATE", "").split(",") if "=" in x) if normalize(k)}
 AUTH = ("cookie", "authorization", "x-api-key", "x-immich-user-token", "x-immich-session-token")
 
 MODELS = Models()
@@ -60,6 +63,7 @@ class Plan:
     ocr: str = None
     alts: list = dataclasses.field(default_factory=list)  # other likely translations (short queries)
     passthrough: str = None     # untranslated language (e.g. Luxembourgish, Japanese): Immich gets it as sent
+    delegate: str = None        # URL of another search proxy that gets the request unchanged (DELEGATE)
 
 
 def after_brand(prefix):
@@ -69,10 +73,10 @@ def after_brand(prefix):
 
 def resolve_language(query, requested):
     lang = normalize(requested) or DEFAULT_LANGUAGE
-    if lang in ENABLED and MODELS.available(lang):
+    if lang in DELEGATE or (lang in ENABLED and MODELS.available(lang)):
         return lang
     if USE_DETECT and plain_english(requested):  # app in English but the user typed in another language
-        cands = [l for l in ENABLED if MODELS.available(l)]
+        cands = [l for l in ENABLED if MODELS.available(l) and l not in DELEGATE] + list(DELEGATE)
         guess = spell.detect(query, cands, preferred=DEFAULT_LANGUAGE)
         if guess:
             return guess
@@ -89,6 +93,9 @@ def make_plan(query, requested_lang, place_names=None):
     if m:
         p.ocr = m.group(1).strip()
     p.lang = resolve_language(query, requested_lang)
+    if p.lang in DELEGATE:
+        p.delegate = DELEGATE[p.lang]
+        return p
     text = query.strip()
     if p.lang:
         if USE_SPELL:
@@ -129,13 +136,13 @@ class Handler(BaseHTTPRequestHandler):
     def auth_headers(self):
         return {k: v for k, v in self.headers.items() if k.lower() in AUTH}
 
-    def upstream(self, path, body):
+    def upstream(self, path, body, base=None):
         h = {k: v for k, v in self.headers.items()
              if k.lower() not in ("host", "content-length", "connection", "accept-encoding", "transfer-encoding")}
         h["Content-Length"] = str(len(body))
         h["Content-Type"] = "application/json"
         try:
-            r = urllib.request.urlopen(urllib.request.Request(IMMICH + path, data=body, headers=h, method="POST"), timeout=120)
+            r = urllib.request.urlopen(urllib.request.Request((base or IMMICH) + path, data=body, headers=h, method="POST"), timeout=120)
             return r.status, r.read(), dict(r.headers)
         except urllib.error.HTTPError as e:
             return e.code, e.read(), dict(e.headers)
@@ -178,6 +185,10 @@ class Handler(BaseHTTPRequestHandler):
         try:
             names = places.load(IMMICH, self.auth_headers()) if USE_PLACES else None
             plan = make_plan(q, data.get("language"), names)
+            if plan.delegate:  # if that proxy is down, the except below sends the request to Immich
+                st, body, h = self.upstream(self.path, raw, plan.delegate)
+                print(f"[{plan.lang}] {q!r} -> {plan.delegate} ({st}, {time.time() - t0:.2f}s)", flush=True)
+                return self.send(st, body, h)
             if plan.ocr and self.ocr_search(data, plan.ocr):
                 print(f"{q!r} -> OCR {plan.ocr!r} ({time.time() - t0:.2f}s)", flush=True)
                 return

@@ -8,6 +8,8 @@
 	handle @smartsearch {
 		reverse_proxy eurosearch:3011 immich-server:2283 {
 			lb_policy first
+			# keep the request body so a failed first try can be repeated on Immich (Caddy 2.7+)
+			request_buffers 64KiB
 			lb_try_duration 3s
 			fail_duration 30s
 		}

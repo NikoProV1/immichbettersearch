@@ -127,6 +127,7 @@ Put them in Immich's `.env` with the prefix `EUROSEARCH_` (e.g. `EUROSEARCH_FUSE
 | `FUSE_WEIGHT` | 0.5 | weight of the extra search with the untranslated text (0 = off) |
 | `ALT_WEIGHT` | 0.5 | weight of alternative translations of 1–2 word queries (0 = off) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | set to 0 to turn typo correction, language detection or place filters off |
+| `DELEGATE` | – | languages handed unchanged to another search proxy, e.g. `fi=http://immich-suomihaku:2295` for [immich-suomihaku](https://github.com/NikoProV1/immich-suomihaku); if it is down, Immich gets the query |
 | `MAX_LOADED_MODELS` | 8 | translation models kept in memory (about 100–300 MB each) |
 
 ## Limitations

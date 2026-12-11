@@ -127,6 +127,7 @@ Lisää asetukset Immichin `.env`-tiedostoon etuliitteellä `EUROSEARCH_` (esim.
 | `FUSE_WEIGHT` | 0.5 | alkuperäisellä tekstillä tehdyn lisähaun paino (0 = pois) |
 | `ALT_WEIGHT` | 0.5 | 1–2 sanan hakujen vaihtoehtoisten käännösten paino (0 = pois) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | arvo 0 kytkee pois kirjoitusvirheiden korjauksen, kielen tunnistuksen tai paikkasuodattimet |
+| `DELEGATE` | – | kielet, jotka välitetään muuttamattomina toiselle hakupalvelulle, esim. `fi=http://immich-suomihaku:2295` ([immich-suomihaku](https://github.com/NikoProV1/immich-suomihaku)); jos se ei vastaa, haku menee Immichille |
 | `MAX_LOADED_MODELS` | 8 | muistissa pidettävien käännösmallien määrä (kukin noin 100–300 Mt) |
 
 ## Rajoitukset

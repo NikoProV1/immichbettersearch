@@ -1,0 +1,46 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Spell checkers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y hunspell hunspell-en-us hunspell-de-de hunspell-sv hunspell-ru hunspell-uk \
+            myspell-es hunspell-fr python3-libvoikko voikko-fi
+      - name: Syntax check
+        run: for f in $(git ls-files '*.py'); do /usr/bin/python3 -m py_compile "$f"; done
+      - name: Unit tests
+        run: /usr/bin/python3 -m unittest discover -s tests -v
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate compose file against a minimal Immich compose
+        run: |
+          mkdir -p /tmp/immich && cd /tmp/immich
+          ln -s "$GITHUB_WORKSPACE" eurosearch
+          printf 'services:\n  immich-server:\n    image: busybox\n    ports: ["2283:2283"]\n' > docker-compose.yml
+          docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml config -q
+      - name: Validate Caddyfile
+        run: docker run --rm -v "$GITHUB_WORKSPACE/docker/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2 caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
+      - name: Build images
+        run: |
+          docker build -f docker/Dockerfile -t eurosearch-test .
+          docker build -f docker/Dockerfile.models -t eurosearch-models-test .
+      - name: Build two models and translate end to end
+        run: |
+          docker volume create m
+          docker run --rm -v m:/models -e LANGUAGES=de,fi eurosearch-models-test
+          OUT=$(docker run --rm -v m:/models:ro -e LANGUAGES=de,fi eurosearch-test \
+                /venv/bin/python -m eurosearch.server --try de "Hnud am Stradn" "Bäume im Herbst")
+          echo "$OUT"
+          echo "$OUT" | grep -qi "dog" && echo "$OUT" | grep -qi "beach" && echo "$OUT" | grep -qi "tree"
+          OUT=$(docker run --rm -v m:/models:ro -e LANGUAGES=de,fi eurosearch-test \
+                /venv/bin/python -m eurosearch.server --try fi "koira lumessa")
+          echo "$OUT"
+          echo "$OUT" | grep -qi "dog" && echo "$OUT" | grep -qi "snow"

@@ -1,0 +1,18 @@
+# Only smart search goes through eurosearch; everything else (web, app, uploads, websockets) goes straight to Immich.
+# If eurosearch is not running (first start while models are built, or a crash), smart search goes to Immich directly.
+:2283 {
+	@smartsearch {
+		method POST
+		path /api/search/smart
+	}
+	handle @smartsearch {
+		reverse_proxy eurosearch:3011 immich-server:2283 {
+			lb_policy first
+			lb_try_duration 3s
+			fail_duration 30s
+		}
+	}
+	handle {
+		reverse_proxy immich-server:2283
+	}
+}

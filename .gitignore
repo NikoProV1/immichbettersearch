@@ -1,5 +1,8 @@
 __pycache__/
 *.pyc
 models/
-benchmark/results/raw/
+benchmark/results/raw/*
 .DS_Store
+benchmark/photos.local.json
+benchmark/photos/
+*.apikey

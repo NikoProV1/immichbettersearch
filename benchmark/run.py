@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Benchmark runner (runs next to a test Immich with the CC0 benchmark photos).
+"""Benchmark runner (runs next to a test Immich with the CC0 benchmark photos, see setup_photos.py).
 
     run.py SET MODEL CONFIG [CONFIG ...]
       SET     dev | validation
@@ -9,7 +9,8 @@
 Switches Immich to MODEL, reindexes all photos (checks that every photo got an embedding), runs every
 query and writes results/raw/SET|MODEL|CONFIG.json. Metrics: P@5 (relevant photos in the top 5,
 divided by min(5, relevant photos available)) and reciprocal rank of the first relevant photo (top 10).
-Env: IMMICH_URL (direct), EURO_URL, API_KEY_FILE, TOPICS (photo id -> topic json), PSQL (command), TAG.
+Env: IMMICH_URL (direct), EURO_URL, API_KEY_FILE (required), TOPICS (default photos.local.json),
+PSQL (command that runs SQL in the Immich database), TAG (suffix for the result name).
 """
 import json
 import os
@@ -21,7 +22,7 @@ import urllib.request
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-KEY = open(os.environ.get("API_KEY_FILE", "/root/demo-apikey.txt")).read().strip()
+KEY = open(os.environ["API_KEY_FILE"]).read().strip()
 IMMICH = os.environ.get("IMMICH_URL", "http://127.0.0.1:2283") + "/api"
 EURO = os.environ.get("EURO_URL", "http://127.0.0.1:3011") + "/api"
 PSQL = os.environ.get("PSQL", "docker exec immich_postgres psql -U postgres -d immich -tAc").split()
@@ -84,8 +85,8 @@ def main():
         sys.exit(__doc__)
     split, model, configs = sys.argv[1], sys.argv[2], sys.argv[3:]
     queries = json.load(open(os.path.join(HERE, "queries", f"{split}.json")))
-    topic = json.load(open(os.environ.get("TOPICS", "/root/kuvat/lahteet.json")))
-    topic = {t["id"]: t["aihe"] for t in topic if "id" in t} if isinstance(topic, list) else topic
+    topic = json.load(open(os.environ.get("TOPICS", os.path.join(HERE, "photos.local.json"))))
+    topic = {t["id"]: t.get("topic") or t["aihe"] for t in topic if "id" in t} if isinstance(topic, list) else topic
     have = Counter(topic.values())
     missing = sorted({r for q in queries for r in q["relevant"] if not have[r]})
     if missing:  # a query that cannot have a right answer is left out, not scored as a miss

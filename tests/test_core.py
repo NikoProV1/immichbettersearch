@@ -120,10 +120,6 @@ class TranslateGuard(unittest.TestCase):
         self.assertTrue(runaway("Federalhealth Garlic Amnesty Grooming Greatest slap irresponsible MG", 1))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Scripts(unittest.TestCase):
     def test_scripts_of(self):
         self.assertEqual(spell.scripts_of("cows graing in a meadow"), {"latn"})
@@ -149,6 +145,26 @@ class EnglishTypos(unittest.TestCase):
         self.assertEqual(spell.typing_cost("Hund", "Hind"), 1.0)
 
 
+class GermanNouns(unittest.TestCase):
+    """German capitalises every noun: a capitalised word mid-sentence may be a typo, not a name."""
+
+    def test_only_cheap_typos_in_capitalised_words(self):
+        class D:
+            known = {"Hund", "am", "Strand", "mit"}
+            sugg = {"Stradn": ["Strand"], "Kati": ["Kate", "Kat"]}
+
+            def check(self, w):
+                return (w in self.known, self.sugg.get(w, []))
+        orig = spell.dictionary
+        spell.dictionary = lambda lang, text=None: D() if lang == "de" else None
+        try:
+            self.assertEqual(spell.correct("Hund am Stradn", "de"), ("Hund am Strand", [("Stradn", "Strand")]))
+            self.assertEqual(spell.correct("Hund mit Kati", "de"), ("Hund mit Kati", []))  # a name stays
+            self.assertEqual(spell.correct("dog with Stradn", "fi")[1], [])  # other languages: names are protected
+        finally:
+            spell.dictionary = orig
+
+
 class Passthrough(unittest.TestCase):
     def test_plain_english(self):
         from eurosearch.server import plain_english
@@ -162,3 +178,133 @@ class Passthrough(unittest.TestCase):
         p = server.make_plan("e Glas kaalt Béier", "lb")
         self.assertEqual((p.lang, p.passthrough, p.english, p.fixes), (None, "lb", "e Glas kaalt Béier", []))
 
+
+class FakeImmich:
+    """Minimal Immich: smart search returns photos named after the query words; records every request."""
+
+    def __init__(self):
+        import http.server
+        import json
+        import threading
+        self.requests = []
+        outer = self
+
+        class H(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])) or b"{}")
+                outer.requests.append((self.path, body, self.headers.get("x-api-key")))
+                if outer.fail:
+                    self.send_response(500)
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                    return
+                q = str(body.get("query", "")).lower()
+                items = [{"id": f"{q}-{i}"} for i in range(5)]
+                out = json.dumps({"assets": {"items": items, "total": 5, "count": 5, "nextPage": None}}).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(out)))
+                self.end_headers()
+                self.wfile.write(out)
+
+        self.fail = False
+        self.server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.url = f"http://127.0.0.1:{self.server.server_port}"
+
+
+class Proxy(unittest.TestCase):
+    """The HTTP proxy end to end, with a fake Immich and a fake translation model."""
+
+    @classmethod
+    def setUpClass(cls):
+        import http.server
+        import threading
+        from eurosearch import server
+
+        class M:
+            def available(self, lang):
+                return lang == "es"
+
+            def translate(self, text, lang):
+                return {"faro": "Headlight", "perro en la playa": "dog on the beach"}.get(text, text), "model"
+
+            def alternatives(self, text, lang):
+                return ["Lighthouse"] if text == "faro" else []
+
+        cls.server = server
+        cls.saved = (server.IMMICH, server.MODELS, server.USE_PLACES, server.USE_SPELL, server.FUSE_WEIGHT, server.ALT_WEIGHT)
+        cls.immich = FakeImmich()
+        server.IMMICH, server.MODELS, server.USE_PLACES, server.USE_SPELL = cls.immich.url, M(), False, False
+        server.FUSE_WEIGHT, server.ALT_WEIGHT = 0.5, 0.5
+        cls.proxy = http.server.ThreadingHTTPServer(("127.0.0.1", 0), server.Handler)
+        threading.Thread(target=cls.proxy.serve_forever, daemon=True).start()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.proxy.shutdown()
+        cls.immich.server.shutdown()
+        s = cls.server
+        s.IMMICH, s.MODELS, s.USE_PLACES, s.USE_SPELL, s.FUSE_WEIGHT, s.ALT_WEIGHT = cls.saved
+
+    def search(self, body):
+        import json
+        import urllib.request
+        self.immich.requests.clear()
+        r = urllib.request.Request(f"http://127.0.0.1:{self.proxy.server_port}/api/search/smart",
+                                   data=json.dumps(body).encode(), method="POST",
+                                   headers={"Content-Type": "application/json", "x-api-key": "k1"})
+        with urllib.request.urlopen(r, timeout=10) as resp:
+            return resp.status, json.loads(resp.read())
+
+    def test_translated_and_fused(self):
+        st, out = self.search({"query": "perro en la playa", "language": "es", "size": 4})
+        sent = [(b["query"], b["language"]) for _, b, _ in self.immich.requests]
+        self.assertEqual(sent, [("dog on the beach", "en"), ("perro en la playa", "es")])
+        self.assertTrue(all(k == "k1" for _, _, k in self.immich.requests))  # the user's own credentials
+        ids = [a["id"] for a in out["assets"]["items"]]
+        self.assertEqual(len(ids), 4)
+        self.assertEqual(ids[0], "dog on the beach-0")  # the English search has the highest weight
+
+    def test_alternative_translations_are_searched(self):
+        st, out = self.search({"query": "faro", "language": "es", "size": 10})
+        sent = {b["query"] for _, b, _ in self.immich.requests}
+        self.assertEqual(sent, {"Headlight", "Lighthouse", "faro"})
+        ids = [a["id"] for a in out["assets"]["items"]]
+        self.assertEqual(ids[:5], [f"headlight-{i}" for i in range(5)])  # main translation first (weight 1)
+        self.assertEqual(ids[5], "lighthouse-0")  # then the alternative, ahead of the untranslated word
+
+    def test_english_passes_straight_through(self):
+        st, out = self.search({"query": "red car", "language": "en"})
+        self.assertEqual([(b["query"], b["language"]) for _, b, _ in self.immich.requests], [("red car", "en")])
+
+    def test_image_search_untouched(self):
+        st, out = self.search({"queryAssetId": "abc"})
+        self.assertEqual(self.immich.requests[0][1], {"queryAssetId": "abc"})
+
+    def test_error_from_immich_is_returned(self):
+        import urllib.error
+        self.immich.fail = True
+        try:
+            with self.assertRaises(urllib.error.HTTPError) as e:
+                self.search({"query": "perro en la playa", "language": "es"})
+            self.assertEqual(e.exception.code, 500)
+        finally:
+            self.immich.fail = False
+
+    def test_internal_error_falls_back_to_original_request(self):
+        orig = self.server.MODELS.translate
+        self.server.MODELS.translate = lambda *a: 1 / 0
+        try:
+            st, out = self.search({"query": "perro en la playa", "language": "es"})
+        finally:
+            self.server.MODELS.translate = orig
+        self.assertEqual(st, 200)
+        self.assertEqual([b["query"] for _, b, _ in self.immich.requests], ["perro en la playa"])
+
+
+if __name__ == "__main__":
+    unittest.main()

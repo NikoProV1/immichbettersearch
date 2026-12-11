@@ -1,0 +1,12 @@
+# One-shot job: downloads the OPUS-MT models for $LANGUAGES and converts them to CTranslate2 int8 in /models.
+# Runs as root so it can write the fresh volume; the proxy reads it read-only as an unprivileged user.
+# Needs PyTorch only here; the search proxy itself runs without it. Models that already exist are skipped.
+FROM python:3.13-slim
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch==2.15.0" \
+ && pip install --no-cache-dir "transformers==5.27.0" "sentencepiece==0.2.3" "ctranslate2==4.9.2" \
+      "huggingface_hub==2.7.0" "safetensors==0.8.0"
+COPY eurosearch /app/eurosearch
+COPY tools /app/tools
+WORKDIR /app
+ENV HF_HUB_DISABLE_TELEMETRY=1 HOME=/tmp
+CMD ["sh", "-c", "python tools/build_models.py /models $(echo \"${LANGUAGES:-}\" | tr ',' ' ')"]

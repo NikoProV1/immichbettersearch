@@ -29,7 +29,10 @@ IMMICH = os.environ.get("IMMICH_URL", "http://immich-server:2283").rstrip("/")
 PORT = int(os.environ.get("PORT", "3011"))
 LISTEN = os.environ.get("LISTEN", "0.0.0.0")
 DEFAULT_LANGUAGE = normalize(os.environ.get("DEFAULT_LANGUAGE", "")) or None
-FUSE_WEIGHT = float(os.environ.get("FUSE_WEIGHT", "1.0"))
+FUSE_WEIGHT = float(os.environ.get("FUSE_WEIGHT", "0.5"))  # tuned on the dev set (SigLIP2)
+ALT_WEIGHT = float(os.environ.get("ALT_WEIGHT", "0.5"))   # other translations of 1-2 word queries
+ALT_MAX_WORDS = int(os.environ.get("ALT_MAX_WORDS", "2"))
+FUSE_SINGLE = os.environ.get("FUSE_SINGLE", "1") != "0"  # also search the untranslated text of one-word queries
 USE_SPELL = os.environ.get("SPELL", "1") != "0"
 USE_PLACES = os.environ.get("PLACES", "1") != "0"
 USE_DETECT = os.environ.get("DETECT", "1") != "0"
@@ -55,6 +58,7 @@ class Plan:
     months: set = dataclasses.field(default_factory=set)
     place: dict = None
     ocr: str = None
+    alts: list = dataclasses.field(default_factory=list)  # other likely translations (short queries)
     passthrough: str = None     # untranslated language (e.g. Luxembourgish, Japanese): Immich gets it as sent
 
 
@@ -91,6 +95,8 @@ def make_plan(query, requested_lang, place_names=None):
             text, p.fixes = spell.correct(text, p.lang)
         p.native = text
         p.english, p.how = MODELS.translate(text, p.lang)
+        if ALT_WEIGHT > 0 and p.how == "model" and len(text.split()) <= ALT_MAX_WORDS:
+            p.alts = [a for a in MODELS.alternatives(text, p.lang) if a.lower() != p.english.lower()]
     else:
         p.passthrough = requested_lang if not plain_english(requested_lang) else None
         if USE_SPELL and not p.passthrough and spell.scripts_of(text) == {"latn"}:  # English typos hurt CLIP just as much
@@ -206,25 +212,28 @@ class Handler(BaseHTTPRequestHandler):
         if after and not (data.get("takenAfter") or data.get("takenBefore")):
             base["takenAfter"], base["takenBefore"] = after, before
         fuse = (FUSE_WEIGHT > 0 and plan.lang and plan.native and plan.how != "none"
+                and (FUSE_SINGLE or len(plan.native.split()) > 1)
                 and plan.native.lower() != plan.english.lower() and not (plan.years or plan.months or plan.place))
         need = 1000 if plan.months else min(1000, page * size)
         lang = plan.passthrough or "en"  # a language we do not translate keeps its code (multilingual models use it)
-        queries = [dict(base, query=plan.english, language=lang, page=1, size=need)]
+        alts = plan.alts if not (plan.years or plan.months or plan.place) else []
+        queries = [(dict(base, query=plan.english, language=lang, page=1, size=need), 1.0)]
+        queries += [(dict(base, query=a, language="en", page=1, size=need), ALT_WEIGHT) for a in alts]
         if fuse:
-            queries.append(dict(base, query=plan.native, language=plan.lang, page=1, size=need))
-        if not plan.months and not fuse:  # simple case: let Immich page itself
+            queries.append((dict(base, query=plan.native, language=plan.lang, page=1, size=need), FUSE_WEIGHT))
+        if not plan.months and len(queries) == 1:  # simple case: let Immich page itself
             st, body, h = self.upstream("/api/search/smart", json.dumps(dict(base, query=plan.english, language=lang)).encode())
             self.send(st, body, h)
             return self.log(plan, st, t0)
         results = []
-        for qd in queries:
+        for qd, _ in queries:
             st, v, h = self.search(qd)
             if st != 200:
                 self.send(st, v if isinstance(v, bytes) else json.dumps(v).encode(), h)
                 return self.log(plan, st, t0)
             results.append(v)
         score, items = {}, {}
-        for w, v in zip((1.0, FUSE_WEIGHT), results):
+        for (_, w), v in zip(queries, results):
             for rank, a in enumerate(v["assets"]["items"]):
                 score[a["id"]] = score.get(a["id"], 0) + w / (RRF_K + rank)
                 items.setdefault(a["id"], a)
@@ -246,6 +255,8 @@ class Handler(BaseHTTPRequestHandler):
             extra.append(f"years={sorted(plan.years)} months={sorted(plan.months)}")
         if plan.place:
             extra.append(f"place={plan.place}")
+        if plan.alts:
+            extra.append("alts " + " | ".join(plan.alts))
         if fused:
             extra.append(f"+ {plan.native!r} [{plan.lang}]")
         if plan.how == "words":
@@ -267,7 +278,7 @@ def main():
         lang = sys.argv[2]
         for q in sys.argv[3:]:
             p = make_plan(q, lang)
-            print(f"{q!r} -> {p.english!r} lang={p.lang} fixes={p.fixes} years={sorted(p.years)} months={sorted(p.months)} how={p.how}")
+            print(f"{q!r} -> {p.english!r} lang={p.lang} fixes={p.fixes} years={sorted(p.years)} months={sorted(p.months)} how={p.how} alts={p.alts}")
         return
     langs = [l for l in ENABLED if MODELS.available(l)]
     missing = [l for l in ENABLED if not MODELS.available(l)]

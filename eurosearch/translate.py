@@ -78,6 +78,34 @@ class Models:
                     self.cache[(lang, t)] = out[t] = s
         return [out[t] for t in texts]
 
+    def alternatives(self, text, lang, n=3, margin=0.7):
+        """Other likely translations of a short query ("faro" -> Headlight, Lighthouse, Light): single words
+        are ambiguous and the model's first choice is often the wrong sense. Distinct (case-insensitive),
+        within `margin` of the best log-probability, best first, without the best one itself."""
+        k = (lang, text, "alt")
+        if k in self.cache:
+            return self.cache[k]
+        tr, src, tgt, lock = self._get(lang)
+        with lock:
+            r = tr.translate_batch([src.encode(text, out_type=str) + ["</s>"]], beam_size=6, num_hypotheses=n + 3,
+                                   return_scores=True, max_decoding_length=16)[0]
+        seen, out = set(), []
+        for i, (h, sc) in enumerate(zip(r.hypotheses, r.scores)):
+            t = PUNCT.sub("", tgt.decode(h)).strip()
+            key = " ".join(sorted(content_words(t))) or t.lower()
+            if i == 0:  # the best one is the main translation, searched anyway
+                seen.add(key)
+                continue
+            if not t or key in seen or runaway(t, len(text.split())):
+                continue
+            seen.add(key)
+            if sc >= r.scores[0] - margin:
+                out.append(t)
+        out = out[:n - 1]
+        with self.clock:
+            self.cache[k] = out
+        return out
+
     def translate(self, text, lang):
         """Returns (english, how) where how is 'model' or 'words' (word-by-word fallback)."""
         text = " ".join(text.split())

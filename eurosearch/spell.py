@@ -173,33 +173,53 @@ def is_protected(word):
     return w in PROTECTED or strip_accents(w) in PROTECTED
 
 
+NOUN_CAPS = {"de"}  # languages that capitalise every noun
+
+
 def correct(text, lang, max_cost=None):
-    """Returns (corrected_text, [(wrong, right), ...]). max_cost limits fixes to cheap typos (see typing_cost)."""
+    """Returns (corrected_text, [(wrong, right), ...]). max_cost limits fixes to cheap typos (see typing_cost).
+    Languages without a dictionary (Irish, Maltese, ...) only get cheap fixes towards English words
+    ("laaptop" -> "laptop"), since photo queries are full of English loanwords."""
     d = dictionary(lang, text)
-    if d is None:
-        return text, []
     en = dictionary("en")
+    if d is None and en is None:
+        return text, []
     fixes = []
 
     def fix(m):
         w = m.group(0)
-        if len(w) < 4 or is_protected(w) or (w[0].isupper() and not text.istitle() and w != text.split()[0]):
+        capital = w[0].isupper() and not text.istitle() and w != text.split()[0]
+        if len(w) < 4 or is_protected(w) or (capital and lang not in NOUN_CAPS):
             return w  # short words, brands, Proper Names typed in the middle of a sentence
-        known, sugg = d.check(w)
-        if known or not sugg:
+        known, sugg = d.check(w) if d is not None else (False, [])
+        if known:
             return w
-        if en is not None and en.check(w)[0]:
+        en_known, en_sugg = en.check(w) if en is not None else (False, [])
+        if en_known:
             return w  # English loanword ("laptop", "sushi")
-        if any(s.lower() == w.lower() for s in sugg):
-            return w  # only the capitalisation differs (proper names typed in lower case)
+        if d is None:
+            sugg, cap = en_sugg, 0.5
+        else:
+            cap = max_cost
+        if capital:  # German noun or a proper name: only the cheapest typos ("Stradn" -> "Strand")
+            cap = 0.5 if cap is None else min(cap, 0.5)
+        en_set = {x.lower() for x in en_sugg}
         limit = 1 if len(w) < 6 else 2
-        cands = [(typing_cost(w, s), i, s) for i, s in enumerate(sugg[:6])
-                 if not (" " in s or ("-" in s and "-" not in w)) and edit_distance(w, s) <= limit]
-        if max_cost is not None:
-            cands = [c for c in cands if c[0] <= max_cost]
+        cands = []
+        for i, s in enumerate(sugg[:10]):
+            if " " in s or ("-" in s and "-" not in w) or s.lower() == w.lower():
+                continue
+            dist = edit_distance(w, s)
+            if dist > limit:
+                continue
+            cost = typing_cost(w, s) - (0.25 if d is not None and s.lower() in en_set else 0)  # loanword hint
+            if cap is None or cost <= cap:
+                cands.append((cost, dist, i, s))  # cheapest typo, then plain distance, then dictionary order
+        if any(s.lower() == w.lower() for s in sugg) and (not cands or min(cands)[0] > 0.5):
+            return w  # only the capitalisation differs (proper names typed in lower case)
         if not cands:
             return w
-        s = min(cands)[2]  # cheapest typo, then the dictionary's own order
+        s = min(cands)[3]
         s = s.lower() if w.islower() else s
         fixes.append((w, s))
         return s

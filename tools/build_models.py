@@ -39,6 +39,14 @@ def build(model_id, out_root):
         shutil.rmtree(cache, ignore_errors=True)
 
 
+def make_readable(root):
+    """The proxy runs as an unprivileged user; Hugging Face downloads can be 0600 and shutil.copy keeps that."""
+    for d, _, files in os.walk(root):
+        os.chmod(d, 0o755)
+        for f in files:
+            os.chmod(os.path.join(d, f), 0o644)
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -54,6 +62,7 @@ def main():
         except Exception as e:  # keep going: one broken model must not stop the others
             print(f"{model_id}: FAILED {e}", flush=True)
             failed.append(model_id)
+    make_readable(out_root)
     if failed:
         sys.exit(f"failed: {failed}")
 

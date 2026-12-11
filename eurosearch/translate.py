@@ -20,6 +20,11 @@ under near some any very his her their my your our there here photo picture imag
 PUNCT = re.compile(r"[\"“”„«»]|[.!?;:]+$")
 
 
+def runaway(out, n_in):
+    """A broken or hallucinating model returns far more words than it was given."""
+    return len(out.split()) > 3 * n_in + 3
+
+
 def content_words(s):
     return {w for w in re.findall(r"[a-z]+", s.lower()) if w not in STOP and len(w) > 2}
 
@@ -80,10 +85,11 @@ class Models:
             return text, "empty"
         words = text.split()
         if len(words) == 1:
-            return self.raw([text], lang)[0], "model"
+            out = self.raw([text], lang)[0]
+            return (text, "untranslated") if runaway(out, 1) else (out, "model")
         whole, *parts = self.raw([text] + words, lang)
-        n_in = len(words)
-        suspicious = len(whole.split()) > 3 * n_in + 3
+        parts = [w if runaway(p, 1) else p for w, p in zip(words, parts)]
+        suspicious = runaway(whole, len(words))
         if not suspicious:
             cw = content_words(whole)
             cp = set().union(*(content_words(p) for p in parts))

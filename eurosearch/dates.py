@@ -18,7 +18,7 @@ RE_MONTH_YEAR = re.compile(rf"\b(?:{PREP}\s+)?({M})(?:\s+of)?\s+({YEAR})\b", re.
 RE_MONTH = re.compile(rf"\b{PREP}\s+(?:the\s+month\s+of\s+)?({M})\b", re.I)
 RE_SEASON_YEAR = re.compile(rf"\b(?:{PREP}\s+)?(?:the\s+)?({S})(?:time)?\s+(?:of\s+)?({YEAR})\b", re.I)
 # "in winter" only when nothing descriptive follows: "trees in autumn colours" is not a date
-RE_SEASON = re.compile(rf"\b{PREP}\s+(?:the\s+)?({S})(?:time)?\b(?=\s*$|\s*[,;]|\s+(?:and|or|with|at|in|on|near)\b)", re.I)
+RE_SEASON = re.compile(rf"\b(?:{PREP}|for)\s+(?:the\s+)?({S})(?:time)?\b(?=\s*$|\s*[,;]|\s+(?:and|or|with|at|in|on|near)\b)", re.I)
 RE_YEAR = re.compile(rf"\b{PREP}\s+(?:the\s+year\s+)?({YEAR})\b", re.I)
 RE_YEAR_END = re.compile(rf"(?:^|\s)({YEAR})\s*$")
 RE_CHRISTMAS = re.compile(r"\b(?:at|on|during|over)\s+christmas\b", re.I)

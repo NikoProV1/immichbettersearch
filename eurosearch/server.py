@@ -262,6 +262,10 @@ def main():
     missing = [l for l in ENABLED if not MODELS.available(l)]
     print(f"eurosearch on {LISTEN}:{PORT} -> {IMMICH}; languages: {','.join(langs)}"
           + (f"; no model for: {','.join(missing)}" if missing else ""), flush=True)
+    if USE_DETECT or USE_SPELL:  # before listening: the first search must not wait for 38 dictionaries
+        t = time.time()
+        spell.warm_up(langs)
+        print(f"dictionaries ready in {time.time() - t:.1f}s", flush=True)
     threading.Thread(target=warm_up, daemon=True).start()
     ThreadingHTTPServer((LISTEN, PORT), Handler).serve_forever()
 

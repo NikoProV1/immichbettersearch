@@ -5,6 +5,7 @@ Finnish uses Voikko when available. A word is only corrected when it is unknown 
 unknown in English (loanwords like "laptop", "pizza"), not a protected brand/model, and the best suggestion
 is within a small edit distance. Anything uncertain is left as typed.
 """
+import concurrent.futures
 import os
 import re
 import subprocess
@@ -45,6 +46,25 @@ def edit_distance(a, b):
             d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c)
             if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
                 d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def typing_cost(typed, word):
+    """Edit distance where the most common phone typos are cheaper: a missing or extra doubled letter
+    ("lumesa" -> "lumessa") and two swapped neighbours ("kiora" -> "koira") cost 0.5 instead of 1."""
+    a, b = typed.lower(), word.lower()
+    d = [[0.0] * (len(b) + 1) for _ in range(len(a) + 1)]
+    for i in range(len(a) + 1):
+        d[i][0] = float(i)
+    for j in range(len(b) + 1):
+        d[0][j] = float(j)
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            dele = 0.5 if (i > 1 and a[i - 1] == a[i - 2]) or (i < len(a) and a[i - 1] == a[i]) else 1.0
+            ins = 0.5 if (j > 1 and b[j - 1] == b[j - 2]) or (j < len(b) and b[j - 1] == b[j]) else 1.0
+            d[i][j] = min(d[i - 1][j] + dele, d[i][j - 1] + ins, d[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 0.5)
     return d[-1][-1]
 
 
@@ -112,6 +132,17 @@ class Voikko:
 
 
 _dicts, _dlock = {}, threading.Lock()
+_POOL = concurrent.futures.ThreadPoolExecutor(max_workers=16, thread_name_prefix="dict")
+
+
+def warm_up(langs):
+    """Start every dictionary process now, so the first search does not pay for it."""
+    def start(lang, text):
+        d = dictionary(lang, text)
+        if d is not None:
+            d.check("test")
+    jobs = [(l, "") for l in list(langs) + ["en"]] + ([("sr", "ш")] if "sr" in langs else [])
+    list(_POOL.map(lambda j: start(*j), jobs))
 
 
 def available(name):
@@ -159,17 +190,28 @@ def correct(text, lang):
             return w
         if en is not None and en.check(w)[0]:
             return w  # English loanword ("laptop", "sushi")
+        if any(s.lower() == w.lower() for s in sugg):
+            return w  # only the capitalisation differs (proper names typed in lower case)
         limit = 1 if len(w) < 6 else 2
-        for s in sugg[:5]:
-            if " " in s or "-" in s and "-" not in w:
-                continue
-            if edit_distance(w, s) <= limit:
-                s = s if not w.islower() else s.lower()
-                fixes.append((w, s))
-                return s
-        return w
+        cands = [(typing_cost(w, s), i, s) for i, s in enumerate(sugg[:6])
+                 if not (" " in s or ("-" in s and "-" not in w)) and edit_distance(w, s) <= limit]
+        if not cands:
+            return w
+        s = min(cands)[2]  # cheapest typo, then the dictionary's own order
+        s = s.lower() if w.islower() else s
+        fixes.append((w, s))
+        return s
 
     return WORD.sub(fix, text), fixes
+
+
+GREEK = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
+LATIN = re.compile(r"[a-zA-Z\u00c0-\u024f]")
+SCRIPTS = {"ru": "cyrl", "uk": "cyrl", "be": "cyrl", "bg": "cyrl", "mk": "cyrl", "el": "grek", "sr": "cyrl latn"}
+
+
+def scripts_of(text):
+    return {n for n, r in (("cyrl", CYRILLIC), ("grek", GREEK), ("latn", LATIN)) if r.search(text)}
 
 
 def detect(text, candidates, preferred=None):
@@ -179,14 +221,27 @@ def detect(text, candidates, preferred=None):
     words = [w for w in WORD.findall(text) if len(w) >= 3 and not is_protected(w)]
     if not words:
         return None
-    scores = {}
-    for lang in list(candidates) + ["en"]:
+    have = scripts_of(text)
+    # a dictionary may list foreign words ("cows" in Ukrainian): only languages written in the query's script count
+    candidates = [l for l in candidates if have & set(SCRIPTS.get(l, "latn").split())]
+    def score(lang):
         d = dictionary(lang, text)
-        if d is not None:
-            scores[lang] = sum(1 for w in words if d.check(w)[0]) / len(words)
+        return None if d is None else sum(1 for w in words if d.check(w)[0]) / len(words)
+
+    en = score("en")
+    if en == 1.0:
+        return None  # every word is English: no other language can win (see the rule below)
+    scores = {"en": en} if en is not None else {}
+    # each dictionary is its own process: ask them all at once
+    for lang, v in zip(candidates, _POOL.map(score, candidates)):
+        if v is not None:
+            scores[lang] = v
     if not scores:
         return None
     best = max(scores, key=lambda l: (scores[l], l == preferred))
     if best == "en" or scores[best] < 0.5 or scores[best] <= scores.get("en", 0):
         return None
+    tied = [l for l in scores if l != "en" and scores[l] == scores[best]]
+    if len(tied) > 1 and preferred not in tied:
+        return None  # "Hund am Strand" is valid German, Swedish and Danish: a wrong guess is worse than none
     return best

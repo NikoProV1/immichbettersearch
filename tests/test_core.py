@@ -35,6 +35,7 @@ class Dates(unittest.TestCase):
         self.assertEqual(self.p("summer cottage"), ("summer cottage", set(), set()))
         self.assertEqual(self.p("trees in autumn colours"), ("trees in autumn colours", set(), set()))
         self.assertEqual(self.p("dog in the snow in winter"), ("dog in the snow", set(), {12, 1, 2}))
+        self.assertEqual(self.p("Dog in Paris for Winter"), ("Dog in Paris", set(), {12, 1, 2}))
 
     def test_month_and_year(self):
         self.assertEqual(self.p("beach in July 2023"), ("beach", {2023}, {7}))
@@ -79,6 +80,10 @@ class Spell(unittest.TestCase):
         self.assertEqual(spell.edit_distance("lumesa", "lumessa"), 1)
         self.assertEqual(spell.edit_distance("abc", "xyz"), 3)
 
+    def test_typing_cost_prefers_doubled_letters(self):
+        self.assertLess(spell.typing_cost("lumesa", "lumessa"), spell.typing_cost("lumesa", "lumensa"))
+        self.assertLess(spell.typing_cost("kiora", "koira"), spell.typing_cost("kiora", "kiosk"))
+
     def test_protected(self):
         self.assertTrue(spell.is_protected("Škoda"))
         self.assertTrue(spell.is_protected("porsche"))
@@ -108,5 +113,32 @@ class Translate(unittest.TestCase):
         self.assertEqual(FakeModels(root="/nonexistent").translate("koira lumessa", "fi"), ("dog in the snow", "model"))
 
 
+class TranslateGuard(unittest.TestCase):
+    def test_runaway(self):
+        from eurosearch.translate import runaway
+        self.assertFalse(runaway("a dog on the beach", 3))
+        self.assertTrue(runaway("Federalhealth Garlic Amnesty Grooming Greatest slap irresponsible MG", 1))
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class Scripts(unittest.TestCase):
+    def test_scripts_of(self):
+        self.assertEqual(spell.scripts_of("cows graing in a meadow"), {"latn"})
+        self.assertEqual(spell.scripts_of("собака на пляжі"), {"cyrl"})
+        self.assertEqual(spell.scripts_of("σκύλος"), {"grek"})
+
+    def test_latin_query_never_detected_as_cyrillic(self):
+        class AllWords:
+            def check(self, w):
+                return (True,)
+        orig = spell.dictionary
+        spell.dictionary = lambda lang, text: AllWords() if lang == "uk" else None
+        try:
+            self.assertIsNone(spell.detect("cows graing in a meadow", ["uk"]))
+            self.assertEqual(spell.detect("собака на пляжі", ["uk"]), "uk")
+        finally:
+            spell.dictionary = orig
+

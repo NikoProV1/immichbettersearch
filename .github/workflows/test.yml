@@ -6,7 +6,7 @@ jobs:
   unit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Spell checkers
         run: |
           sudo apt-get update
@@ -19,7 +19,7 @@ jobs:
   docker:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Validate compose file against a minimal Immich compose
         run: |
           mkdir -p /tmp/immich && cd /tmp/immich
@@ -34,13 +34,13 @@ jobs:
           docker build -f docker/Dockerfile.models -t eurosearch-models-test .
       - name: Build two models and translate end to end
         run: |
-          docker volume create m
-          docker run --rm -v m:/models -e LANGUAGES=de,fi eurosearch-models-test
-          OUT=$(docker run --rm -v m:/models:ro -e LANGUAGES=de,fi eurosearch-test \
+          docker volume create es-models
+          docker run --rm -v es-models:/models -e LANGUAGES=de,fi eurosearch-models-test
+          OUT=$(docker run --rm -v es-models:/models:ro -e LANGUAGES=de,fi eurosearch-test \
                 /venv/bin/python -m eurosearch.server --try de "Hnud am Stradn" "Bäume im Herbst")
           echo "$OUT"
           echo "$OUT" | grep -qi "dog" && echo "$OUT" | grep -qi "beach" && echo "$OUT" | grep -qi "tree"
-          OUT=$(docker run --rm -v m:/models:ro -e LANGUAGES=de,fi eurosearch-test \
+          OUT=$(docker run --rm -v es-models:/models:ro -e LANGUAGES=de,fi eurosearch-test \
                 /venv/bin/python -m eurosearch.server --try fi "koira lumessa")
           echo "$OUT"
           echo "$OUT" | grep -qi "dog" && echo "$OUT" | grep -qi "snow"

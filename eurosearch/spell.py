@@ -173,8 +173,8 @@ def is_protected(word):
     return w in PROTECTED or strip_accents(w) in PROTECTED
 
 
-def correct(text, lang):
-    """Returns (corrected_text, [(wrong, right), ...])."""
+def correct(text, lang, max_cost=None):
+    """Returns (corrected_text, [(wrong, right), ...]). max_cost limits fixes to cheap typos (see typing_cost)."""
     d = dictionary(lang, text)
     if d is None:
         return text, []
@@ -195,6 +195,8 @@ def correct(text, lang):
         limit = 1 if len(w) < 6 else 2
         cands = [(typing_cost(w, s), i, s) for i, s in enumerate(sugg[:6])
                  if not (" " in s or ("-" in s and "-" not in w)) and edit_distance(w, s) <= limit]
+        if max_cost is not None:
+            cands = [c for c in cands if c[0] <= max_cost]
         if not cands:
             return w
         s = min(cands)[2]  # cheapest typo, then the dictionary's own order
@@ -212,6 +214,18 @@ SCRIPTS = {"ru": "cyrl", "uk": "cyrl", "be": "cyrl", "bg": "cyrl", "mk": "cyrl",
 
 def scripts_of(text):
     return {n for n, r in (("cyrl", CYRILLIC), ("grek", GREEK), ("latn", LATIN)) if r.search(text)}
+
+
+def mostly_english(text):
+    """More than half of the longer words are English: then a remaining unknown word is likely a typo,
+    not a word of a language we could not detect (which must not be "corrected" into English)."""
+    if scripts_of(text) != {"latn"}:
+        return False
+    d = dictionary("en")
+    words = [w for w in WORD.findall(text) if len(w) >= 3 and not is_protected(w)]
+    if d is None or not words:
+        return False
+    return sum(1 for w in words if d.check(w)[0]) * 2 > len(words)
 
 
 def detect(text, candidates, preferred=None):

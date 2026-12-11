@@ -11,7 +11,7 @@ from eurosearch.translate import Models, content_words  # noqa: E402
 
 class Languages(unittest.TestCase):
     def test_count_and_no_arabic(self):
-        self.assertEqual(len(LANGUAGES), 37)  # + English as pass-through = 38
+        self.assertEqual(len(LANGUAGES), 36)  # translated; English and Luxembourgish pass through = 38
         self.assertNotIn("ar", LANGUAGES)
 
     def test_normalize(self):
@@ -141,4 +141,24 @@ class Scripts(unittest.TestCase):
             self.assertEqual(spell.detect("собака на пляжі", ["uk"]), "uk")
         finally:
             spell.dictionary = orig
+
+
+class EnglishTypos(unittest.TestCase):
+    def test_cheap_typos_only(self):
+        self.assertEqual(spell.typing_cost("motorrcycle", "motorcycle"), 0.5)
+        self.assertEqual(spell.typing_cost("Hund", "Hind"), 1.0)
+
+
+class Passthrough(unittest.TestCase):
+    def test_plain_english(self):
+        from eurosearch.server import plain_english
+        self.assertTrue(plain_english(None))
+        self.assertTrue(plain_english("en-GB"))
+        self.assertFalse(plain_english("lb"))
+        self.assertFalse(plain_english("ja"))
+
+    def test_untranslated_language_keeps_its_code(self):
+        from eurosearch import server
+        p = server.make_plan("e Glas kaalt Béier", "lb")
+        self.assertEqual((p.lang, p.passthrough, p.english, p.fixes), (None, "lb", "e Glas kaalt Béier", []))
 

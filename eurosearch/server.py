@@ -55,6 +55,7 @@ class Plan:
     months: set = dataclasses.field(default_factory=set)
     place: dict = None
     ocr: str = None
+    passthrough: str = None     # untranslated language (e.g. Luxembourgish, Japanese): Immich gets it as sent
 
 
 def after_brand(prefix):
@@ -66,12 +67,16 @@ def resolve_language(query, requested):
     lang = normalize(requested) or DEFAULT_LANGUAGE
     if lang in ENABLED and MODELS.available(lang):
         return lang
-    if USE_DETECT:  # app in English (or a language we do not translate) but the user typed in another language
+    if USE_DETECT and plain_english(requested):  # app in English but the user typed in another language
         cands = [l for l in ENABLED if MODELS.available(l)]
         guess = spell.detect(query, cands, preferred=DEFAULT_LANGUAGE)
         if guess:
             return guess
     return None
+
+
+def plain_english(requested):
+    return normalize(requested) in (None, "en") and (not requested or str(requested).lower().startswith("en"))
 
 
 def make_plan(query, requested_lang, place_names=None):
@@ -87,6 +92,11 @@ def make_plan(query, requested_lang, place_names=None):
         p.native = text
         p.english, p.how = MODELS.translate(text, p.lang)
     else:
+        p.passthrough = requested_lang if not plain_english(requested_lang) else None
+        if USE_SPELL and not p.passthrough and spell.scripts_of(text) == {"latn"}:  # English typos hurt CLIP just as much
+            # an undetected other language ("Hund am Strand") must not be "corrected" into English words,
+            # so unless the query is clearly English only a doubled letter or swapped neighbours is fixed
+            text, p.fixes = spell.correct(text, "en", None if spell.mostly_english(text) else 0.5)
         p.native, p.english, p.how = text, text, "none"
     p.english, p.years, p.months = dates.parse(p.english, after_brand)
     if USE_PLACES and place_names:
@@ -198,11 +208,12 @@ class Handler(BaseHTTPRequestHandler):
         fuse = (FUSE_WEIGHT > 0 and plan.lang and plan.native and plan.how != "none"
                 and plan.native.lower() != plan.english.lower() and not (plan.years or plan.months or plan.place))
         need = 1000 if plan.months else min(1000, page * size)
-        queries = [dict(base, query=plan.english, language="en", page=1, size=need)]
+        lang = plan.passthrough or "en"  # a language we do not translate keeps its code (multilingual models use it)
+        queries = [dict(base, query=plan.english, language=lang, page=1, size=need)]
         if fuse:
             queries.append(dict(base, query=plan.native, language=plan.lang, page=1, size=need))
         if not plan.months and not fuse:  # simple case: let Immich page itself
-            st, body, h = self.upstream("/api/search/smart", json.dumps(dict(base, query=plan.english, language="en")).encode())
+            st, body, h = self.upstream("/api/search/smart", json.dumps(dict(base, query=plan.english, language=lang)).encode())
             self.send(st, body, h)
             return self.log(plan, st, t0)
         results = []

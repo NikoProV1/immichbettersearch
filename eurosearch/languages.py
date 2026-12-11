@@ -13,7 +13,6 @@ LANGUAGES = {
     "is": ("Icelandic", "Helsinki-NLP/opus-mt-is-en", "is_IS"),
     "de": ("German", "Helsinki-NLP/opus-mt-de-en", "de_DE"),
     "nl": ("Dutch", "Helsinki-NLP/opus-mt-nl-en", "nl"),
-    "lb": ("Luxembourgish", "Helsinki-NLP/opus-mt-gmw-en", None),
     "fr": ("French", "Helsinki-NLP/opus-mt-tc-big-fr-en", "fr_FR"),
     "es": ("Spanish", "Helsinki-NLP/opus-mt-es-en", "es_ES"),
     "pt": ("Portuguese", "Helsinki-NLP/opus-mt-roa-en", "pt_PT"),

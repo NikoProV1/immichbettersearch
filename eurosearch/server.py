@@ -36,6 +36,9 @@ FUSE_SINGLE = os.environ.get("FUSE_SINGLE", "1") != "0"  # also search the untra
 USE_SPELL = os.environ.get("SPELL", "1") != "0"
 USE_PLACES = os.environ.get("PLACES", "1") != "0"
 USE_DETECT = os.environ.get("DETECT", "1") != "0"
+# When detection ties between languages (Swedish / Danish / Norwegian), up to this many are translated and
+# the query is used if they all agree (0 = off)
+MAX_TIED = int(os.environ.get("MAX_TIED", "3"))
 RRF_K = 60
 # Languages handed to another search proxy unchanged, e.g. "fi=http://127.0.0.1:2295"
 DELEGATE = {normalize(k): v.strip().rstrip("/") for k, _, v in
@@ -77,10 +80,28 @@ def resolve_language(query, requested):
         return lang
     if USE_DETECT and plain_english(requested):  # app in English but the user typed in another language
         cands = [l for l in ENABLED if MODELS.available(l) and l not in DELEGATE] + list(DELEGATE)
-        guess = spell.detect(query, cands, preferred=DEFAULT_LANGUAGE)
-        if guess:
-            return guess
+        tied = spell.detect_tied(query, cands, preferred=DEFAULT_LANGUAGE)
+        if len(tied) == 1:
+            return tied[0]
+        if 1 < len(tied) <= MAX_TIED and not set(tied) & set(DELEGATE) and agree(query, tied):
+            return tied[0]  # "hund på stranden": Swedish, Danish and Norwegian all say "dog on the beach"
     return None
+
+
+def agree(query, langs):
+    """True when every tied language translates the query the same way, so the choice does not matter."""
+    seen = set()
+    for lang in langs:
+        try:
+            english, how = MODELS.translate(query, lang)
+        except Exception:
+            return False
+        if how != "model":
+            return False
+        seen.add(re.sub(r"[^\w ]+", "", english.lower()).strip())
+        if len(seen) > 1:
+            return False
+    return True
 
 
 def plain_english(requested):

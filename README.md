@@ -25,7 +25,7 @@ Immich's CLIP models understand English far better than other languages, and a s
 | Dates and seasons (after translation) | `koira pariisissa talvella` → "dog in Paris" + Dec–Feb filter |
 | Places from your own library | `dog in Paris` → city filter, if Paris is in your photos' GPS data |
 | Search with the original text too, merged (reciprocal rank fusion) | helps when the translation loses a nuance |
-| Language detection when the app is in English | `perro en la playa` typed in an English app → Spanish |
+| Language detection when the app is in English | `perro en la playa` typed in an English app → Spanish; `hund på stranden` (Swedish, Danish and Norwegian tie) is used because all three translate it the same way |
 
 - Works in the **mobile app, web UI and API**, because it runs in front of Immich.
 - Every search runs with the user's own session: each user only sees their own photos.
@@ -131,6 +131,7 @@ Put them in Immich's `.env` with the prefix `EUROSEARCH_` (e.g. `EUROSEARCH_FUSE
 | `FUSE_WEIGHT` | 0.5 | weight of the extra search with the untranslated text (0 = off) |
 | `ALT_WEIGHT` | 0.5 | weight of alternative translations of 1–2 word queries (0 = off) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | set to 0 to turn typo correction, language detection or place filters off |
+| `MAX_TIED` | 3 | when up to this many languages tie in detection, all are translated and the query is used if they agree (0 = off) |
 | `DELEGATE` | – | languages handed unchanged to another search proxy, e.g. `fi=http://my-finnish-search:2295`; if it is down, Immich gets the query |
 | `VERSION` | `0.1` | image version to pull (`0.1` follows 0.1.x fixes, `latest` follows every release) |
 | `MAX_LOADED_MODELS` | 8 | translation models kept in memory (about 100–300 MB each) |

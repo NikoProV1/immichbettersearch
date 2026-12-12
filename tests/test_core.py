@@ -139,6 +139,45 @@ class Scripts(unittest.TestCase):
             spell.dictionary = orig
 
 
+class ScandinavianTie(unittest.TestCase):
+    """Swedish, Danish and Norwegian share most words: a tie is resolved only if all translations agree."""
+
+    def setUp(self):
+        from eurosearch import server
+        self.server = server
+
+        class Known:
+            def check(self, w):
+                return (w in {"hund", "på", "stranden", "katt"},)
+
+        class M:
+            out = {"sv": "Dog on the beach.", "da": "dog on the beach", "no": "Dog on the beach"}
+
+            def available(self, lang):
+                return lang in ("sv", "da", "no")
+
+            def translate(self, text, lang):
+                return (self.out[lang] if text == "hund på stranden" else lang + " cat"), "model"
+        self.saved = (spell.dictionary, server.MODELS, server.ENABLED, server.DELEGATE, server.DEFAULT_LANGUAGE)
+        spell.dictionary = lambda lang, text=None: Known() if lang in ("sv", "da", "no") else None
+        server.MODELS, server.ENABLED, server.DELEGATE, server.DEFAULT_LANGUAGE = M(), ["sv", "da", "no"], {}, None
+
+    def tearDown(self):
+        spell.dictionary, s = self.saved[0], self.server
+        s.MODELS, s.ENABLED, s.DELEGATE, s.DEFAULT_LANGUAGE = self.saved[1:]
+
+    def test_agreeing_translations_pick_a_language(self):
+        self.assertEqual(spell.detect("hund på stranden", ["sv", "da", "no"]), None)
+        self.assertIn(self.server.resolve_language("hund på stranden", "en"), ("sv", "da", "no"))
+
+    def test_disagreeing_translations_stay_undetected(self):
+        self.assertIsNone(self.server.resolve_language("hund katt", "en"))
+
+    def test_delegated_language_in_tie_is_not_guessed(self):
+        self.server.DELEGATE = {"no": "http://x"}
+        self.assertIsNone(self.server.resolve_language("hund på stranden", "en"))
+
+
 class EnglishTypos(unittest.TestCase):
     def test_cheap_typos_only(self):
         self.assertEqual(spell.typing_cost("motorrcycle", "motorcycle"), 0.5)

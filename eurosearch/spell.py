@@ -251,10 +251,17 @@ def mostly_english(text):
 def detect(text, candidates, preferred=None):
     """Picks the language among `candidates` whose dictionary knows the most words of `text`.
     Used when the app language is English (or missing) but the query is typed in another language.
-    Returns None when the evidence is weak; never overrides a clear English query."""
+    Returns None when the evidence is weak or several languages tie; never overrides a clear English query."""
+    tied = detect_tied(text, candidates, preferred)
+    return tied[0] if len(tied) == 1 else None
+
+
+def detect_tied(text, candidates, preferred=None):
+    """Like detect(), but returns every language that ties for the best score ([] = no guess).
+    The preferred language wins a tie on its own; otherwise the caller decides (see server.resolve_language)."""
     words = [w for w in WORD.findall(text) if len(w) >= 3 and not is_protected(w)]
     if not words:
-        return None
+        return []
     have = scripts_of(text)
     # a dictionary may list foreign words ("cows" in Ukrainian): only languages written in the query's script count
     candidates = [l for l in candidates if have & set(SCRIPTS.get(l, "latn").split())]
@@ -264,18 +271,18 @@ def detect(text, candidates, preferred=None):
 
     en = score("en")
     if en == 1.0:
-        return None  # every word is English: no other language can win (see the rule below)
+        return []  # every word is English: no other language can win (see the rule below)
     scores = {"en": en} if en is not None else {}
     # each dictionary is its own process: ask them all at once
     for lang, v in zip(candidates, _POOL.map(score, candidates)):
         if v is not None:
             scores[lang] = v
     if not scores:
-        return None
+        return []
     best = max(scores, key=lambda l: (scores[l], l == preferred))
     if best == "en" or scores[best] < 0.5 or scores[best] <= scores.get("en", 0):
-        return None
-    tied = [l for l in scores if l != "en" and scores[l] == scores[best]]
-    if len(tied) > 1 and preferred not in tied:
-        return None  # "Hund am Strand" is valid German, Swedish and Danish: a wrong guess is worse than none
-    return best
+        return []
+    if best == preferred:
+        return [best]
+    # "Hund am Strand" is valid German, Swedish and Danish: a wrong guess is worse than none
+    return [l for l in scores if l != "en" and scores[l] == scores[best]]

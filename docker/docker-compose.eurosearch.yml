@@ -47,6 +47,7 @@ services:
       # 0 turns typo correction, language detection or place filters off
       SPELL: ${EUROSEARCH_SPELL:-1}
       DETECT: ${EUROSEARCH_DETECT:-1}
+      MAX_TIED: ${EUROSEARCH_MAX_TIED:-3}
       PLACES: ${EUROSEARCH_PLACES:-1}
     volumes:
       - eurosearch-models:/models:ro

@@ -25,7 +25,7 @@ Immichin CLIP-mallit ymmärtävät englantia paljon paremmin kuin muita kieliä,
 | Päivämäärät ja vuodenajat | `koira pariisissa talvella` → "dog in Paris" + suodatin joulu–helmikuulle |
 | Paikat omasta kirjastosta | `koira pariisissa` → kaupunkisuodatin, jos kuvien GPS-tiedoissa on Pariisi |
 | Haku myös alkuperäisellä tekstillä, tulokset yhdistetään (reciprocal rank fusion) | auttaa, kun käännöksestä katoaa vivahde |
-| Kielen tunnistus, kun sovellus on englanniksi | `perro en la playa` englanninkielisessä sovelluksessa → espanja |
+| Kielen tunnistus, kun sovellus on englanniksi | `perro en la playa` englanninkielisessä sovelluksessa → espanja; `hund på stranden` (ruotsi, tanska ja norja tasan) kelpaa, koska kaikki kolme kääntävät sen samoin |
 
 - Lisäosa toimii **mobiilisovelluksessa, verkkokäyttöliittymässä ja API:ssa**, koska se on Immichin edessä.
 - Jokainen haku tehdään käyttäjän omalla istunnolla, joten kukin näkee vain omat kuvansa.
@@ -131,6 +131,7 @@ Lisää asetukset Immichin `.env`-tiedostoon etuliitteellä `EUROSEARCH_` (esim.
 | `FUSE_WEIGHT` | 0.5 | alkuperäisellä tekstillä tehdyn lisähaun paino (0 = pois) |
 | `ALT_WEIGHT` | 0.5 | 1–2 sanan hakujen vaihtoehtoisten käännösten paino (0 = pois) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | arvo 0 kytkee pois kirjoitusvirheiden korjauksen, kielen tunnistuksen tai paikkasuodattimet |
+| `MAX_TIED` | 3 | jos tunnistus menee tasan enintään näin monen kielen kesken, kaikki käännetään ja haku hyväksytään, jos käännökset ovat samat (0 = pois) |
 | `DELEGATE` | – | kielet, jotka välitetään muuttamattomina toiselle hakupalvelulle, esim. `fi=http://oma-hakupalvelu:2295`; jos se ei vastaa, haku menee Immichille |
 | `VERSION` | `0.1` | haettava image-versio (`0.1` saa 0.1.x-korjaukset, `latest` jokaisen julkaisun) |
 | `MAX_LOADED_MODELS` | 8 | muistissa pidettävien käännösmallien määrä (kukin noin 100–300 Mt) |

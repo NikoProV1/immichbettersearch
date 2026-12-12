@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problem with Immich itself
+    url: https://github.com/immich-app/immich/discussions
+    about: If search is also wrong without eurosearch, the problem is in Immich. Please ask there.
+  - name: Security vulnerability
+    url: https://github.com/NikoProV1/immichbettersearch/security/advisories/new
+    about: Report vulnerabilities privately, not as public issues.

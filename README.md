@@ -1,6 +1,6 @@
 # Immich eurosearch — smart search in 38 European languages
 
-[![tests](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml/badge.svg)](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml) [![release](https://img.shields.io/github/v/release/NikoProV1/immichbettersearch)](https://github.com/NikoProV1/immichbettersearch/releases) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![tests](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml/badge.svg)](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml) [![release](https://img.shields.io/github/v/release/NikoProV1/immichbettersearch)](https://github.com/NikoProV1/immichbettersearch/releases) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![listed on awesome.immich.app](https://img.shields.io/badge/awesome-immich-4250af)](https://awesome.immich.app)
 
 **🇬🇧 English** · [🇫🇮 Suomeksi](README.fi.md)
 
@@ -150,6 +150,7 @@ python3 -m eurosearch.server --try de "Hnud am Stradn" "Bäume im Herbst"   # ne
 ```
 
 Benchmark scripts and locked query sets: [`benchmark/`](benchmark/). Models: `tools/build_models.py`.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help, and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
 ## License
 

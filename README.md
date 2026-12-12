@@ -1,5 +1,7 @@
 # Immich eurosearch — smart search in 38 European languages
 
+[![tests](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml/badge.svg)](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml) [![release](https://img.shields.io/github/v/release/NikoProV1/immichbettersearch)](https://github.com/NikoProV1/immichbettersearch/releases) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **🇬🇧 English** · [🇫🇮 Suomeksi](README.fi.md)
 
 An add-on for self-hosted [Immich](https://immich.app) that makes **smart search work in your own language**. It sits in front of Immich, fixes typos, translates the query to English with a small local model and turns dates and places into filters. The Immich apps need no changes.

@@ -1,5 +1,7 @@
 # Immich eurosearch — älykäs haku 38 eurooppalaisella kielellä
 
+[![tests](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml/badge.svg)](https://github.com/NikoProV1/immichbettersearch/actions/workflows/test.yml) [![release](https://img.shields.io/github/v/release/NikoProV1/immichbettersearch)](https://github.com/NikoProV1/immichbettersearch/releases) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 [🇬🇧 English](README.md) · **🇫🇮 Suomeksi**
 
 Lisäosa itse ylläpidettyyn [Immichiin](https://immich.app). Sen avulla **älykäs haku toimii omalla kielelläsi**. Lisäosa toimii Immichin edessä: se korjaa kirjoitusvirheet, kääntää haun englanniksi pienellä paikallisella mallilla ja muuttaa päivämäärät ja paikat suodattimiksi. Immich-sovelluksiin ei tarvitse tehdä muutoksia.

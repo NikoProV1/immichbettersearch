@@ -109,10 +109,12 @@ cd /polku/immichiin           # kansio, jossa on Immichin docker-compose.yml
 git clone https://github.com/NikoProV1/immichbettersearch eurosearch
 # valinnainen: vain tarvitsemasi kielet (oletuksena kaikki)
 echo "EUROSEARCH_LANGUAGES=fi,sv,de" >> .env
-docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d --build
+docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d
 docker logs -f eurosearch_models      # ensimmäisellä kerralla lataa ja muuntaa mallit, sitten sammuu
 docker logs -f eurosearch             # "eurosearch on 0.0.0.0:3011 ... languages: fi,sv,de"
 ```
+
+Komento hakee valmiit imaget (amd64 ja arm64) GitHubista. Lisää `--build`, jos haluat rakentaa ne itse kloonatusta kansiosta. Päivitys: `git -C eurosearch pull`, sitten sama komento sanalla `pull` sanan `up -d` tilalla, ja lopuksi `up -d`.
 
 Portti 2283 siirtyy pienelle Caddy-välityspalvelimelle. Se ohjaa `POST /api/search/smart` -pyynnöt eurosearchille ja kaiken muun suoraan Immichille. Kun eurosearch ei ole käynnissä (esimerkiksi mallien ensimmäisen rakennuksen aikana), älykäs haku menee suoraan Immichille, joten Immich pysyy käytettävänä. Jos sinulla on jo oma reverse proxy, ohjaa vain tämä yksi polku osoitteeseen `eurosearch:3011` ja jätä Caddy-palvelu pois.
 
@@ -130,6 +132,7 @@ Lisää asetukset Immichin `.env`-tiedostoon etuliitteellä `EUROSEARCH_` (esim.
 | `ALT_WEIGHT` | 0.5 | 1–2 sanan hakujen vaihtoehtoisten käännösten paino (0 = pois) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | arvo 0 kytkee pois kirjoitusvirheiden korjauksen, kielen tunnistuksen tai paikkasuodattimet |
 | `DELEGATE` | – | kielet, jotka välitetään muuttamattomina toiselle hakupalvelulle, esim. `fi=http://immich-suomihaku:2295` ([immich-suomihaku](https://github.com/NikoProV1/immich-suomihaku)); jos se ei vastaa, haku menee Immichille |
+| `VERSION` | `0.1` | haettava image-versio (`0.1` saa 0.1.x-korjaukset, `latest` jokaisen julkaisun) |
 | `MAX_LOADED_MODELS` | 8 | muistissa pidettävien käännösmallien määrä (kukin noin 100–300 Mt) |
 
 ## Rajoitukset

@@ -1,6 +1,7 @@
 # Add-on for the official Immich docker-compose.yml.
 # Clone this repository into a folder called "eurosearch" next to Immich's docker-compose.yml, then run:
-#   docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d --build
+#   docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d
+# This pulls prebuilt images (amd64 and arm64). Add --build to build them from this folder instead.
 # The first start downloads and converts the translation models (about 5-15 min, 100-300 MB per language).
 # Paths below are relative to Immich's folder (the first compose file).
 
@@ -25,6 +26,7 @@ services:
 
   eurosearch:
     container_name: eurosearch
+    image: ghcr.io/nikoprov1/immichbettersearch:${EUROSEARCH_VERSION:-0.1}
     build:
       context: ./eurosearch
       dockerfile: docker/Dockerfile
@@ -55,6 +57,7 @@ services:
 
   eurosearch-models:
     container_name: eurosearch_models
+    image: ghcr.io/nikoprov1/immichbettersearch-models:${EUROSEARCH_VERSION:-0.1}
     build:
       context: ./eurosearch
       dockerfile: docker/Dockerfile.models

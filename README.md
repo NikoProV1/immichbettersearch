@@ -109,10 +109,12 @@ cd /path/to/immich            # the folder with Immich's docker-compose.yml
 git clone https://github.com/NikoProV1/immichbettersearch eurosearch
 # optional: only the languages you need (default: all)
 echo "EUROSEARCH_LANGUAGES=fi,sv,de" >> .env
-docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d --build
+docker compose -f docker-compose.yml -f eurosearch/docker/docker-compose.eurosearch.yml up -d
 docker logs -f eurosearch_models      # first start: downloads and converts the models, then exits
 docker logs -f eurosearch             # "eurosearch on 0.0.0.0:3011 ... languages: fi,sv,de"
 ```
+
+This pulls prebuilt images for amd64 and arm64 from GitHub. Add `--build` to build them from the cloned folder instead. To update: `git -C eurosearch pull`, then run the same command with `pull` instead of `up -d`, and then `up -d`.
 
 Port 2283 now belongs to a small Caddy proxy that sends `POST /api/search/smart` to eurosearch and everything else straight to Immich. While eurosearch is not running (for example during the first model build), smart search goes straight to Immich, so Immich stays usable. If you already run a reverse proxy, route only that one path to `eurosearch:3011` instead and skip the Caddy service.
 
@@ -130,6 +132,7 @@ Put them in Immich's `.env` with the prefix `EUROSEARCH_` (e.g. `EUROSEARCH_FUSE
 | `ALT_WEIGHT` | 0.5 | weight of alternative translations of 1–2 word queries (0 = off) |
 | `SPELL`, `DETECT`, `PLACES` | 1 | set to 0 to turn typo correction, language detection or place filters off |
 | `DELEGATE` | – | languages handed unchanged to another search proxy, e.g. `fi=http://immich-suomihaku:2295` for [immich-suomihaku](https://github.com/NikoProV1/immich-suomihaku); if it is down, Immich gets the query |
+| `VERSION` | `0.1` | image version to pull (`0.1` follows 0.1.x fixes, `latest` follows every release) |
 | `MAX_LOADED_MODELS` | 8 | translation models kept in memory (about 100–300 MB each) |
 
 ## Limitations

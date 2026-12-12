@@ -19,4 +19,6 @@ ENV MODELS_DIR=/models \
     PYTHONUNBUFFERED=1
 USER eurosearch
 EXPOSE 3011
+HEALTHCHECK --interval=30s --timeout=5s --start-period=2m --retries=3 \
+  CMD ["/venv/bin/python", "-c", "import os,urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.environ.get(\"PORT\", \"3011\")}/health', timeout=4)"]
 CMD ["/venv/bin/python", "-m", "eurosearch.server"]

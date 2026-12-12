@@ -12,6 +12,10 @@
 			request_buffers 64KiB
 			lb_try_duration 3s
 			fail_duration 30s
+			# a hung eurosearch is taken out of use within ~10 s; both upstreams answer this path
+			health_uri /api/server/ping
+			health_interval 5s
+			health_timeout 2s
 		}
 	}
 	handle {

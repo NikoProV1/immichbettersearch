@@ -37,7 +37,7 @@ USE_SPELL = os.environ.get("SPELL", "1") != "0"
 USE_PLACES = os.environ.get("PLACES", "1") != "0"
 USE_DETECT = os.environ.get("DETECT", "1") != "0"
 RRF_K = 60
-# Languages handed to another search proxy unchanged, e.g. "fi=http://127.0.0.1:2295" (immich-suomihaku)
+# Languages handed to another search proxy unchanged, e.g. "fi=http://127.0.0.1:2295"
 DELEGATE = {normalize(k): v.strip().rstrip("/") for k, _, v in
             (x.partition("=") for x in os.environ.get("DELEGATE", "").split(",") if "=" in x) if normalize(k)}
 AUTH = ("cookie", "authorization", "x-api-key", "x-immich-user-token", "x-immich-session-token")

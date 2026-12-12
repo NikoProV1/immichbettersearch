@@ -42,7 +42,7 @@ services:
       # Weight of alternative translations of 1-2 word queries (0 = off; 0 for nllb-clip models)
       ALT_WEIGHT: ${EUROSEARCH_ALT_WEIGHT:-0.5}
       MAX_LOADED_MODELS: ${EUROSEARCH_MAX_LOADED_MODELS:-8}
-      # Hand languages to another search proxy unchanged, e.g. fi=http://suomihaku:2295
+      # Hand languages to another search proxy unchanged, e.g. fi=http://my-finnish-search:2295
       DELEGATE: ${EUROSEARCH_DELEGATE:-}
       # 0 turns typo correction, language detection or place filters off
       SPELL: ${EUROSEARCH_SPELL:-1}

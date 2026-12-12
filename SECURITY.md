@@ -16,6 +16,6 @@ Only the latest release gets fixes.
 ## Design notes
 
 - Each search is sent to Immich with the requesting user's own session; the add-on has no admin key of its own.
-- Tokens are never written to disk or logs. They are kept in memory only as the key of a 30-minute cache of the user's place names.
+- Tokens are never written to disk or logs. A SHA-256 hash of them is kept in memory as the key of a 30-minute cache of the user's place names.
 - Only `POST /api/search/smart` is routed to the add-on (see [`docker/Caddyfile`](docker/Caddyfile)); everything else goes straight to Immich.
 - Nothing leaves your server: translation and spell checking run locally.

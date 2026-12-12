@@ -5,6 +5,7 @@ names into one form ("Pariisissa", "à Paris", "в Париже" -> "in Paris").
 as a place after a preposition or when capitalised mid-sentence, so "a nice view" never becomes Nice.
 The place list comes from the user's own library (Immich search suggestions), refreshed every 30 min.
 """
+import hashlib
 import json
 import re
 import threading
@@ -13,6 +14,8 @@ import urllib.request
 
 from .spell import strip_accents
 
+TTL = 1800
+AUTH = ("cookie", "authorization", "x-api-key", "x-immich-user-token", "x-immich-session-token")
 PREPS = {"in", "at", "near", "from", "to", "around", "outside", "inside", "on"}
 _cache, _lock = {}, threading.Lock()
 
@@ -21,12 +24,18 @@ def norm(s):
     return re.sub(r"\s+", " ", strip_accents(s.lower())).strip()
 
 
+def cache_key(headers):
+    """One key per set of credentials, whichever header carries them; a hash, so no token is kept."""
+    auth = sorted((k.lower(), v) for k, v in headers.items() if k.lower() in AUTH)
+    return hashlib.sha256(json.dumps(auth).encode()).hexdigest()
+
+
 def load(immich_url, headers):
     """{normalised name: ("city"|"country", original)} for this user's library."""
-    key = headers.get("Authorization") or headers.get("x-api-key") or headers.get("Cookie") or ""
+    key = cache_key(headers)
     with _lock:
         hit = _cache.get(key)
-        if hit and time.time() - hit[0] < 1800:
+        if hit and time.time() - hit[0] < TTL:
             return hit[1]
     names = {}
     for kind in ("country", "city"):
@@ -37,8 +46,11 @@ def load(immich_url, headers):
                     names[norm(v)] = (kind, v)
         except Exception:
             pass
+    now = time.time()
     with _lock:
-        _cache[key] = (time.time(), names)
+        for k in [k for k, (t, _) in _cache.items() if now - t >= TTL]:  # forget logged-out sessions
+            del _cache[k]
+        _cache[key] = (now, names)
     return names
 
 

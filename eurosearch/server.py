@@ -43,7 +43,7 @@ RRF_K = 60
 # Languages handed to another search proxy unchanged, e.g. "fi=http://127.0.0.1:2295"
 DELEGATE = {normalize(k): v.strip().rstrip("/") for k, _, v in
             (x.partition("=") for x in os.environ.get("DELEGATE", "").split(",") if "=" in x) if normalize(k)}
-AUTH = ("cookie", "authorization", "x-api-key", "x-immich-user-token", "x-immich-session-token")
+AUTH = places.AUTH
 
 MODELS = Models()
 _enabled = os.environ.get("LANGUAGES", "").replace(" ", "")
@@ -174,15 +174,24 @@ class Handler(BaseHTTPRequestHandler):
             if k.lower() not in ("content-length", "connection", "transfer-encoding", "keep-alive", "content-encoding"):
                 self.send_header(k, v)
         self.send_header("Content-Length", str(len(body)))
+        if self.close_connection:
+            self.send_header("Connection", "close")
         self.end_headers()
         self.wfile.write(body)
 
     def error(self, status, msg):
+        self.close_connection = True  # the request body may be unread: never reuse this connection
         self.send(status, json.dumps({"message": f"eurosearch: {msg}"}).encode())
 
     def search(self, data):
         st, body, h = self.upstream("/api/search/smart", json.dumps(data).encode())
         return st, (json.loads(body) if st == 200 else body), h
+
+    def do_GET(self):
+        # Same path as Immich's own ping, so one health check in Caddy works for both upstreams
+        if self.path.split("?")[0] in ("/api/server/ping", "/health"):
+            return self.send(200, b'{"res":"pong"}')
+        self.error(404, "only POST /api/search/smart is handled here")
 
     def do_POST(self):
         if self.path.split("?")[0] != "/api/search/smart":

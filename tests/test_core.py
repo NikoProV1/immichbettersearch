@@ -74,6 +74,29 @@ class Places(unittest.TestCase):
         self.assertEqual(places.extract("sauna in Italy", self.names), ("sauna", {"city": [], "country": ["Italy"]}))
 
 
+class PlacesCache(unittest.TestCase):
+    def test_each_user_has_own_key_whatever_the_header(self):
+        k = places.cache_key
+        self.assertNotEqual(k({"x-immich-user-token": "a"}), k({"x-immich-user-token": "b"}))
+        self.assertNotEqual(k({"x-immich-session-token": "a"}), k({}))
+        self.assertEqual(k({"Authorization": "Bearer a"}), k({"authorization": "Bearer a"}))
+        self.assertEqual(k({"x-api-key": "a", "Accept": "x"}), k({"x-api-key": "a"}))
+        self.assertNotIn("secret", k({"x-api-key": "secret"}))
+
+    def test_expired_entries_are_dropped(self):
+        import time
+        saved = dict(places._cache)
+        places._cache.clear()
+        places._cache["old"] = (time.time() - places.TTL - 1, {})
+        try:
+            places.load("http://127.0.0.1:9", {"x-api-key": "k"})
+            self.assertNotIn("old", places._cache)
+            self.assertIn(places.cache_key({"x-api-key": "k"}), places._cache)
+        finally:
+            places._cache.clear()
+            places._cache.update(saved)
+
+
 class Spell(unittest.TestCase):
     def test_edit_distance(self):
         self.assertEqual(spell.edit_distance("kiora", "koira"), 1)  # transposition
@@ -366,6 +389,21 @@ class Proxy(unittest.TestCase):
             self.server.MODELS.translate = orig
         self.assertEqual(st, 200)
         self.assertEqual([b["query"] for _, b, _ in self.immich.requests], ["perro en la playa"])
+
+    def test_health(self):
+        import urllib.request
+        for path in ("/health", "/api/server/ping"):
+            with urllib.request.urlopen(f"http://127.0.0.1:{self.proxy.server_port}{path}", timeout=5) as r:
+                self.assertEqual((r.status, r.read()), (200, b'{"res":"pong"}'))
+
+    def test_error_closes_connection(self):
+        import http.client
+        c = http.client.HTTPConnection("127.0.0.1", self.proxy.server_port, timeout=5)
+        c.request("POST", "/api/other", body=b"x" * 100)
+        r = c.getresponse()
+        r.read()
+        self.assertEqual((r.status, r.getheader("Connection")), (404, "close"))
+        c.close()
 
 
 if __name__ == "__main__":

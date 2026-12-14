@@ -4,6 +4,8 @@
 
 [🇬🇧 English](README.md) · **🇫🇮 Suomeksi**
 
+![immichbettersearch: kirjoitusvirheiden korjaus, käännös sekä päivämäärä- ja paikkasuodattimet Immichin hakuun](docs/social-preview.png)
+
 Lisäosa itse ylläpidettyyn [Immichiin](https://immich.app). Sen avulla **älykäs haku toimii omalla kielelläsi**. Lisäosa toimii Immichin edessä: se korjaa kirjoitusvirheet, kääntää haun englanniksi pienellä paikallisella mallilla ja muuttaa päivämäärät ja paikat suodattimiksi. Immich-sovelluksiin ei tarvitse tehdä muutoksia.
 Kaikki toimii omalla palvelimellasi. Kuvat tai haut eivät lähde minnekään.
 

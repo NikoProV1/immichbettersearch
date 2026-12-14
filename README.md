@@ -4,6 +4,8 @@
 
 **🇬🇧 English** · [🇫🇮 Suomeksi](README.fi.md)
 
+![immichbettersearch: typo fix, translation and date/place filters for Immich smart search, +15 pts P@5](docs/social-preview.png)
+
 An add-on for self-hosted [Immich](https://immich.app) that makes **smart search work in your own language**. It sits in front of Immich, fixes typos, translates the query to English with a small local model and turns dates and places into filters. The Immich apps need no changes.
 Everything runs on your own server. No photos or queries leave it.
 
